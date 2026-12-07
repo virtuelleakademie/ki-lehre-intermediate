@@ -78,7 +78,7 @@ Akademische Fähigkeiten profitieren typischerweise stark von expliziter Anleitu
 
 <!-- ## Biologisch primär vs. sekundär
 
-{{< include ../../resources/figures/fig-primaer-sekundaer.qmd >}} --> -->
+{{< include ../../resources/figures/fig-primaer-sekundaer.qmd >}} -->
 
 
 ## Experten vs. Anfänger
@@ -172,7 +172,7 @@ lernrelevante Verarbeitung, die Schemata aufbaut -->
 
 ## Verteilung der kognitiven Belastung
 
-{{< include ../../resources/figures/fig-cognitive-load.qmd >}}
+{{< include ../../resources/figures/fig-cognitive-load-design.qmd >}}
 
 
 ## Das Lerndilemma
@@ -189,7 +189,7 @@ Aber: Lernrelevante Verarbeitung (*germane processing*) ist **essentiell** für 
 :::
 
 :::{.column width="50%"}
-![](../../assets/images/fig-cognitive-load.png)
+{{< include ../../resources/figures/fig-cognitive-load-design.qmd >}}
 :::
 ::::
 :::{.fragment}
