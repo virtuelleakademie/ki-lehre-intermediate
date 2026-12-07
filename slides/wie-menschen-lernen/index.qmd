@@ -46,7 +46,7 @@ Was ist, wenn der **kognitive Prozess** beim Lernen wichtiger ist als das **Erge
 :::
 
 
-## Warum existieren Schulen?
+<!-- ## Warum existieren Schulen?
 
 Wir unterscheiden zwischen [@gearyEvolutionarilyInformedEducation2008; @swellerDevelopmentCognitiveLoad2023]:
 
@@ -78,16 +78,15 @@ Akademische Fähigkeiten profitieren typischerweise stark von expliziter Anleitu
 
 <!-- ## Biologisch primär vs. sekundär
 
-{{< include ../../resources/figures/fig-primaer-sekundaer.qmd >}} -->
+{{< include ../../resources/figures/fig-primaer-sekundaer.qmd >}} --> -->
 
 
 ## Experten vs. Anfänger
-<!-- #TODO: we haven't introduced the concept of working memory yet -->
 :::: {.columns}
 
 ::: {.column width="50%"}
 ::: {.callout-important}
-Experten haben **besser organisierte Wissensstrukturen (Schemata)**, die Anfänger erst aufbauen müssen. Die kognitive Architektur (Arbeitsgedächtnis, Langzeitgedächtnis) ist bei allen Menschen gleich [@swellerDevelopmentCognitiveLoad2023].
+Experten haben **besser organisierte Wissensstrukturen (Schemata)**, die Anfänger erst aufbauen müssen. Die kognitive Architektur ist bei allen Menschen gleich [@swellerDevelopmentCognitiveLoad2023].
 :::
 :::
 
