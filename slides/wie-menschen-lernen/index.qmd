@@ -198,7 +198,7 @@ Aber: Lernrelevante Verarbeitung (*germane processing*) ist **essentiell** für 
 :::
 :::
 
-## Schwierig ≠ Komplex {.smaller}
+<!-- ## Schwierig ≠ Komplex {.smaller}
 <!-- Here we use the terms offloading and outsourcing, but these haven't been
 properly introduced yet -->
 Nicht jede schwierige Aufgabe ist komplex [@chenCognitiveLoadTheory2023]
@@ -215,7 +215,7 @@ Nicht jede schwierige Aufgabe ist komplex [@chenCognitiveLoadTheory2023]
 **Die Konsequenz:** Schütze die *komplexen* Aufgabenanteile (hohe Elementinteraktivität) vor KI-Outsourcing. Die *schwierigen* Routineanteile (niedrige Elementinteraktivität) können delegiert werden.
 :::
 :::
-<!-- We need an example here -->
+We need an example here -->
 
 ## Der Expertise Reversal Effect {.smaller}
 
