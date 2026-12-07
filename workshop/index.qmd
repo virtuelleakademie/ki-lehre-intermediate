@@ -6,21 +6,22 @@ title: "Ablauf"
 
 | Zeit               | Thema                                                                   | Dauer  |
 |--------------------|-------------------------------------------------------------------------|--------|
-| **09:00 - 09:05**  | **Einstieg**                                                            |        |
-|                    | [Generierungsaktivität](einstieg/index.qmd)                            | 5 min  |
-| **09:05 - 09:50**  | **Teil 1: Lernen verstehen**                                            |        |
+| **13:00 - 13:20**  | **Einstieg**                                                            |        |
+|                    | [Generierungsaktivität](einstieg/index.qmd)                             | 20 min |
+| **13:20 - 14:05**  | **Teil 1: Lernen verstehen**                                            |        |
 |                    | [Wie Menschen lernen](../01-lernen-verstehen/index.qmd)                 | 45 min |
-| **09:50 - 10:05**  | *Pause*                                                                 | 15 min |
-| **10:05 - 10:10**  | **Gedächtnis-Aktivierung** (Übergang)                                   |        |
-|                    | Abrufpraxis: 3 Konzepte ohne Notizen                                   | 5 min  |
-| **10:10 - 10:40**  | **Teil 2: KI & Lernen**                                                 |        |
-|                    | [Was bedeutet das für KI?](../02-ki-und-lernen/index.qmd)              | 30 min |
-| **10:40 - 10:50**  | *Flexible Zeit*                                                         | 10 min |
-| **10:50 - 11:25**  | **Teil 3: Vom Wissen zum Handeln**                                      |        |
-|                    | [Aufgaben analysieren & Peer-Diagnose](../03-praxis/index.qmd)         | 35 min |
-| **11:25 - 11:45**  | *Flexible Zeit*                                                         | 20 min |
-| **11:45 - 12:00**  | **Transfer & Abschluss**                                                |        |
-|                    | [Umsetzung & nächste Schritte](diskussion/index.qmd)                   | 15 min |
+| **14:05 - 14:20**  | *Pause*                                                                 | 15 min |
+| **14:20 - 14:30**  | **Gedächtnis-Aktivierung** (Übergang)                                   |        |
+|                    | Abrufpraxis: 3 Konzepte ohne Notizen                                    | 10 min |
+| **14:30 - 15:00**  | **Teil 2: KI & Lernen**                                                 |        |
+|                    | [Was bedeutet das für KI?](../02-ki-und-lernen/index.qmd)               | 30 min |
+| **15:00 - 15:10**  | *Flexible Zeit*                                                         | 10 min |
+| **15:10 - 15:30**  | *Pause*                                                                 | 20 min |
+| **15:30 - 16:30**  | **Teil 3: Vom Wissen zum Handeln**                                      |        |
+|                    | [Aufgaben analysieren & Peer-Diagnose](../03-praxis/index.qmd)          | 60 min |
+| **16:30 - 16:40**  | *Flexible Zeit*                                                         | 10 min |
+| **16:40 - 17:00**  | **Transfer & Abschluss**                                                |        |
+|                    | [Umsetzung & nächste Schritte](diskussion/index.qmd)                    | 20 min |
 
 
 ## Lernziele
