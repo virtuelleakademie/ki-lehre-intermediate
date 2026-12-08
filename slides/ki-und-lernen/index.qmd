@@ -43,7 +43,7 @@ Lernrelevante Verarbeitung: **erhalten**
 
 Tool übernimmt das Denken
 
-*Beispiel:* KI schreibt den Aufsatz
+*Beispiel:* Taschenrechner beim Erlernen des Kopfrechnens
 
 Lernrelevante Verarbeitung: **eliminiert**
 :::
@@ -52,7 +52,7 @@ Lernrelevante Verarbeitung: **eliminiert**
 
 :::{.fragment}
 ::: {.callout-warning}
-Die Frage ist nicht *"Dürfen Studierende KI nutzen?"*, sondern: **Wird das Denken ausgelagert oder nur unterstützt?**
+Die Frage ist nicht *"Dürfen Studierende KI nutzen?"*, sondern: Wird das Denken **ausgelagert** oder nur **untrstützt?**. Dies hängt vom **Lernziel** ab.
 :::
 :::
 
