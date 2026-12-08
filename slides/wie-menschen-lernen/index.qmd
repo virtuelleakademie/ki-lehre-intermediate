@@ -18,14 +18,18 @@ KI verbessert Leistung bei kognitiven Aufgaben
 ::: aside
 @cuiEffectsGenerativeAI2024; @dellacquaNavigatingJaggedTechnological2023
 :::
-
+Beispiele:
+- Mathematiker lésen mit KI-Hilfe Jahrtausendprobleme
+- Informatiker identifizieren & nutzen mit KI Schwarstellen in IT-Infrastruktur
+- Cui: Software-Entwickler in realen unternehmen mit KI produktiver
+- 
 ::: {.notes}
 Beispiele: 
 
 :::
 
 
-## Aber es gibt Nebenwirkungen
+## Aber es gibt Hinweise auf Nebenwirkungen
 
 :::{.fragment}
 Fähigkeitsatrophie: Eigene Fähigkeiten verkümmern bei dauerhafter KI-Nutzung
@@ -36,20 +40,27 @@ Ohne Training setzen Menschen KI für ungeeignete Aufgaben ein
 :::
 
 ::: aside
-@dellacquaNavigatingJaggedTechnological2023; @toner-rodgersArtificialIntelligenceScientific2025; @shenHowAIImpacts2026
+@dellacquaNavigatingJaggedTechnological2023; @shenHowAIImpacts2026
+:::
+
+:::{.notes}
+- Shen & Tamkin: Entwickler lernen Python-Bibliothek mit und ohne KI - mit schlechter im Verständnistest
+- Dell'Acqua: Jagged Frontier - scher vorherzusagen, was KI kann und was nicht
+*CAVE*: Dies ist anekdotisch. Es gibt noch keine gesicherte Evidenz (O'Neill 2026; Bartos et al. 2026)
 :::
 
 
 ## {.center}
 
-:::{.fragment}
 ### Sollten **Lernende** überhaupt produktiver sein?
-:::
 
 :::{.fragment}
 Was ist, wenn der **kognitive Prozess** beim Lernen wichtiger ist als das **Ergebnis**?
 :::
 
+::: {.notes}
+T: Was ist lernen?
+:::
 
 <!-- ## Warum existieren Schulen?
 
@@ -99,6 +110,14 @@ Experten haben **besser organisierte Wissensstrukturen (Schemata)**, die Anfäng
 ![](../../assets/images/chess.png){width=30% fig-align="center"}
 :::
 
+:::{.notes}
+Studie: Konstellationen memorieren.
+Experten vs. Novizen; reale vs. nicht-reale Konstellationen. 
+Experten merken nur reale Konstellationen besser.
+--> Keine bessere Hadware.
+T: Wenn nicht Hardware, was dann?
+:::
+
 ::::
 
 
@@ -112,6 +131,14 @@ Experten haben **besser organisierte Wissensstrukturen (Schemata)**, die Anfäng
 
 <!-- Here I need an example for step-by -step processing, weak methods,
 means-end analysis, etc -->
+
+::: {.notes}
+Aussensicht.
+Beispiele:
+- Schach: Anfänger merken sich einzelne Figuren, Experten Muster
+- Chi, Feltovich & Glaser 1981: Physik-Textaufaben: Anfänger kategoriesieren nach Oberflächenmerkmalen (z.B. "schiefe Ebene", "Feder", ...), Experten nach Tiefenstruktur (z.B. 2. Newtonsches Gesetz,...)
+T: Schemata sind hier das Zentrale.
+:::
 
 ## Gleiche Hardware, unterschiedliche Software
 
@@ -132,6 +159,10 @@ Anfänger sehen **Oberflächenmerkmale**. Experten erkennen die **Tiefenstruktur
 :::
 :::
 
+::: {.notes}
+T: Wenn sie so zentral sind - 
+wie erwerben wir Schemata?
+:::
 
 ## Das Nadelöhr des Lernens {.smaller}
 
@@ -143,7 +174,15 @@ Anfänger sehen **Oberflächenmerkmale**. Experten erkennen die **Tiefenstruktur
 **Kernprinzip**: Lernen erfordert Transfer vom Arbeits- ins Langzeitgedächtnis durch Schemabildung.
 :::
 
-<!-- This figure needs explaining -->
+::: {.notes}
+Kognitive Architektur anschauen. 
+Sensorisches, Arbeits- und Langzeitgedächtnis.
+Arbeitsgedächtnis:
+1. filtert (informationen von aussen)
+2. ordnet & verknüpft (von beiden Seiten)
+Wichtig: Arbeitsgedächtnis ist **kapazitätsbegrenzt**.
+T: Was bedeutet das für Lernen?
+:::
 
 ## Zwei Quellen kognitiver Belastung
 
@@ -172,6 +211,10 @@ lernrelevante Verarbeitung, die Schemata aufbaut -->
 ::: {.callout-tip}
 **Das Ziel:** Raum schaffen für *germane processing*, die lernrelevante Verarbeitung, die Schemata aufbaut.
 :::
+:::
+
+::: {.notes}
+Cognitive Load Theory (Sweller)
 :::
 
 
@@ -203,10 +246,15 @@ Aber: Lernrelevante Verarbeitung (*germane processing*) ist **essentiell** für 
 :::
 :::
 
+::: {.notes}
+T: Was ist also die richtige Belastung?
+Und: Wie wird sie erzeugt? 
+:::
+
 <!-- ## Schwierig ≠ Komplex {.smaller}
 <!-- Here we use the terms offloading and outsourcing, but these haven't been
 properly introduced yet -->
-Nicht jede schwierige Aufgabe ist komplex [@chenCognitiveLoadTheory2023]
+<!-- Nicht jede schwierige Aufgabe ist komplex [@chenCognitiveLoadTheory2023]
 
 | | **Schwierig, nicht komplex** | **Komplex** |
 |---|---|---|
@@ -220,7 +268,7 @@ Nicht jede schwierige Aufgabe ist komplex [@chenCognitiveLoadTheory2023]
 **Die Konsequenz:** Schütze die *komplexen* Aufgabenanteile (hohe Elementinteraktivität) vor KI-Outsourcing. Die *schwierigen* Routineanteile (niedrige Elementinteraktivität) können delegiert werden.
 :::
 :::
-We need an example here -->
+We need an example here --> -->
 
 ## Der Expertise Reversal Effect {.smaller}
 
@@ -245,6 +293,10 @@ We need an example here -->
 ::: {.callout-important}
 **Praktische Regel**: Beginne mit hoher Unterstützung und reduziere sie graduell mit wachsender Expertise (Fading).
 :::
+:::
+
+::: {...}
+- Richtige Belastung hängt vom Vorwissen der Lernenden ab.
 :::
 
 ## Wie Expertise entwickelt wird {.smaller}
@@ -389,6 +441,11 @@ Wenn es sich anstrengend anfühlt, ist das meistens ein gutes Zeichen.
 :::
 ::::
 
+::: {.notes}
+Die Crux für die Lehre: nicht unproduktives Kämpfen mit Problem,
+sondern "productive Struggle"
+:::
+
 
 ## Was wir jetzt wissen {.center}
 
@@ -402,6 +459,10 @@ Ziel: **Transfer**, also Wissen auf neue Situationen anwenden können
 
 :::{.fragment}
 ### Jetzt die Frage: Was macht KI mit diesen Prozessen?
+:::
+
+::: {.notes}
+Fallstudien-Aktivität nicht vergessen!
 :::
 
 
