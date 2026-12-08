@@ -49,7 +49,7 @@ Wer outsourct, hat auf Frage 2 keine Antwort: Es gab keine spezifischen Erwartun
 ::: {.pair collapse="true"}
 ### Die 3 Diagnose-Fragen ausprobieren (5 Min)
 
-Wähle eine der 3 Fragen. Wie würdest du sie in deiner Lehre konkret einsetzen? Formuliere eine Beispielfrage für dein Fach und tausche sie mit deinem Nachbarn aus.
+Wähle eine der 3 Fragen. Wie würdest du sie in deiner Lehre konkret einsetzen? Formuliere ein Beispiel für dein Fach und tausche sie mit deinem Nachbarn aus.
 :::
 
 <!-- ::: {.active-processing collapse="true"}
