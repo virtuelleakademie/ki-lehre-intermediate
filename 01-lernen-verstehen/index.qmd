@@ -24,9 +24,9 @@ Präsentiere die Slides (Richtwert: 25 Min). Zwei Mikropausen einbauen (je 30 Se
 
 **Zeitcheck nach den Slides:**
 
-- **Vor 13:50 fertig?** Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Vertrautheit ≠ Verständnis (1 Min) + Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)
-- **Um 13:55 fertig?** Arbeitsgedächtnis-Übung (3 Min) + Fallstudien-Analyse (10 Min) + Vertrautheit ≠ Verständnis (1 Min) + Wichtigste Erkenntnis (1 Min)
-- **Nach 13:55 fertig?** Nur Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)
+- **Vor 13:45 fertig?** Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Vertrautheit ≠ Verständnis (1 Min) + Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)
+- **Um 13:50 fertig?** Arbeitsgedächtnis-Übung (3 Min) + Fallstudien-Analyse (15 Min) + Vertrautheit ≠ Verständnis (1 Min) + Wichtigste Erkenntnis (1 Min)
+- **Nach 13:50 fertig?** Nur Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)
 
 Die Fallstudien-Analyse ist die zentrale Transferaktivität und darf nicht gekürzt werden.
 :::
@@ -106,7 +106,7 @@ Die Lücke zwischen deiner Einschätzung und deiner tatsächlichen Erklärfähig
 ## {{< bi megaphone >}} Fallstudien
 
 ::: {.pair}
-### Fallstudien-Analyse (10 Min)
+### Fallstudien-Analyse (15 Min)
 
 Bildet 2er oder 3er-Gruppen für die Bearbeitung dieser Aufgabe.
 Entscheidet euch zunächst anhand der Themenübersicht für ein Fallstudien-Thema. 
@@ -131,7 +131,7 @@ Nutzt die Konzepte aus Teil 1:
 ::: {.facilitator}
 ### Ergebnissicherung ohne Plenum
 
-Nach ca. 8 Min an den Vergleich mit der Musterlösung erinnern (1 Min). Dann in 30 Sekunden das gemeinsame Muster über alle Fallstudien benennen: "In A, C und D übernimmt die KI genau den Prozess, der Schemata aufbaut. Die effektiven Szenarien lassen KI erst nach dem eigenen Versuch zu. B zeigt die Kehrseite: Wo die Schemata schon da sind, darf KI die Routine übernehmen."
+Nach ca. 13 Min an den Vergleich mit der Musterlösung erinnern (1 Min). Dann in 30 Sekunden das gemeinsame Muster über alle Fallstudien benennen: "In A, C und D übernimmt die KI genau den Prozess, der Schemata aufbaut. Die effektiven Szenarien lassen KI erst nach dem eigenen Versuch zu. B zeigt die Kehrseite: Wo die Schemata schon da sind, darf KI die Routine übernehmen."
 :::
 
 ::: {.individual}
