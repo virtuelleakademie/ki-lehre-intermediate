@@ -94,7 +94,7 @@ Bevor ihr die Leitfragen auf eure eigenen Aufgaben anwendet, schauen wir uns gem
 
 ### Die Aufgabe: "Annotierte Bibliografie"
 
-> Studierende suchen 5 relevante Quellen zu einem vorgegebenen Thema, fassen jede in 150 Wörtern zusammen und verfassen eine einseitige Synthese zum aktuellen Forschungsstand.
+> Studierende sollen als Heimarbeit 5 relevante Quellen zu einem vorgegebenen Thema suchen, jede in 150 Wörtern zusammenfassen und eine Synthese zum aktuellen Forschungsstand (ca. 1 Seite) verfassen.
 
 Eine Aufgabe, die in vielen Disziplinen vorkommt, von Sozialarbeit über Wirtschaft bis Informatik.
 
@@ -110,7 +110,7 @@ Zuerst die Lernziele. Was sollen Studierende bei dieser Aufgabe eigentlich lerne
 
 Was hier **kein** Lernziel ist: *Formal* korrekt zitieren (APA-Format, Seitenzahlen, Kursivierung). Das sind mechanische Konventionen, die Werkzeuge wie Zotero seit Jahren übernehmen. Die eigentliche intellektuelle Leistung beim Zitieren ist die *Entscheidung*, was zitiert wird und warum.
 
-Analysieren wir die Aufgabe jetzt mit den 5 Leitfragen.
+Nehmen wir nun an, einige Studierende würden für die Bearbeitung der Aufgabe KI verwenden. Wir analysieren die Aufgabe daher mit den 5 Leitfragen.
 
 ---
 
@@ -127,7 +127,7 @@ Ja. Es ist eine Kursaufgabe, kein professionelles Produkt. Die kognitive Arbeit 
 
 - **Abrufen**: Suchstrategie aus dem Gedächtnis aktivieren (welche Datenbanken? welche Suchbegriffe? welche Eingrenzungskriterien?)
 - **Generieren**: Für jede Quelle eine eigene Zusammenfassung *und* Bewertung produzieren. Zusammenfassen (Kernargument in eigenen Worten extrahieren) und Bewerten (Qualität beurteilen) sind zwei verschiedene Anforderungen, die beide eigene kognitive Arbeit verlangen
-- **Verknüpfen**: Quellen zu einer Synthese integrieren (hohe Elementinteraktivität: mehrere Argumente, Methoden und Befunde gleichzeitig in Beziehung setzen). Dazu gehört auch die intellektuelle Seite des Zitierens: entscheiden, welche Behauptungen Belege brauchen und welche Vorarbeiten das eigene Argument stützen
+- **Verknüpfen**: Quellen zu einer Synthese integrieren (mehrere Argumente, Methoden und Befunde gleichzeitig in Beziehung setzen). Dazu gehört auch die intellektuelle Seite des Zitierens: entscheiden, welche Behauptungen Belege brauchen und welche Vorarbeiten das eigene Argument stützen
 - **Überwachen**: Eigene Bewertungskriterien hinterfragen, Vollständigkeit der Recherche prüfen
 :::
 
