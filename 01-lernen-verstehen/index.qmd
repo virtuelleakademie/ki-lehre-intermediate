@@ -24,9 +24,8 @@ Präsentiere die Slides (Richtwert: 25 Min). Zwei Mikropausen einbauen (je 30 Se
 
 **Zeitcheck nach den Slides:**
 
-- **Vor 13:45 fertig?** Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Vertrautheit ≠ Verständnis (1 Min) + Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)
-- **Um 13:50 fertig?** Arbeitsgedächtnis-Übung (3 Min) + Fallstudien-Analyse (15 Min) + Vertrautheit ≠ Verständnis (1 Min) + Wichtigste Erkenntnis (1 Min)
-- **Nach 13:50 fertig?** Nur Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)
+- **Bis 13:45 fertig?** Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)
+- **Später fertig?** Nur Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)
 
 Die Fallstudien-Analyse ist die zentrale Transferaktivität und darf nicht gekürzt werden.
 :::
@@ -86,20 +85,6 @@ Diese Übung demonstriert **Elementinteraktivität**, das zentrale Konzept der C
 **Versuche aus dem Gedächtnis:** Was ist der Expertise Reversal Effect in einem Satz? Warum ist er für KI in der Lehre relevant?
 
 *Das ist keine Prüfung. Lücken sind willkommen: Sie zeigen dir, worauf du beim Weiterhören besonders achten kannst.*
-:::
-
-::: {.active-processing}
-### Vertrautheit ≠ Verständnis (1 Min)
-
-Schätze ehrlich: Wie gut hast du die Cognitive Load Theory verstanden? (1 = gar nicht, 5 = könnte sie erklären)
-
-Jetzt: Erkläre deinem Nachbarn in 30 Sekunden den Unterschied zwischen intrinsischer und extrinsischer Last, ohne in die Slides zu schauen.
-:::
-
-::: {.pro-tip collapse="true"}
-### Die Pointe: Metakognitive Falle
-
-Die Lücke zwischen deiner Einschätzung und deiner tatsächlichen Erklärfähigkeit ist die **metakognitive Falle**. Fliessend zuhören erzeugt Vertrautheit, nicht Verständnis. Eure Studierenden erleben das nach jeder Vorlesung.
 :::
 
 

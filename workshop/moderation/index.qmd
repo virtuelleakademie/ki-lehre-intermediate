@@ -90,14 +90,6 @@ Kommt nach dem Slide-Abschnitt über Arbeitsgedächtnis. Wähle eine der beiden 
 - "Versuche aus dem Gedächtnis: Expertise Reversal Effect in einem Satz?"
 - Nicht auflösen, nur generieren lassen. Lücken normalisieren: "Lücken sind willkommen, sie zeigen, worauf ihr beim Weiterhören achten könnt."
 
-### Vertrautheit ≠ Verständnis (1 Min) — Raphael
-
-1. "Schätzt ehrlich: Wie gut habt ihr die Cognitive Load Theory verstanden? 1 bis 5."
-2. "Jetzt: Erklärt eurem Nachbarn in 30 Sekunden den Unterschied zwischen intrinsischer und extrinsischer Last, ohne in die Slides zu schauen."
-3. **Pointe:** "Die Lücke zwischen eurer Einschätzung und eurer Erklärfähigkeit ist die metakognitive Falle. Fliessend zuhören erzeugt Vertrautheit, nicht Verständnis. Eure Studierenden erleben das nach jeder Vorlesung."
-
-*Diese Übung kann bei Zeitnot entfallen (siehe Zeitcheck). Die Gedächtnis-Aktivierung und Fallstudien haben Priorität.*
-
 ### Mikropausen während der Slides — Andrew
 
 Zwei kurze Atempausen (je 30 Sekunden) einbauen:
