@@ -47,12 +47,12 @@ Die [5 Leitfragen](./5-leitfragen/) helfen beim **Gestalten** von Aufgaben. Aber
 Wer outsourct, hat auf Frage 2 keine Antwort: Es gab keine spezifischen Erwartungen, die überrascht werden konnten. Wer das Denken selbst geleistet hat, kann konkrete Überraschungsmomente benennen. → [Ausführliche Anleitung mit Beispielen](./5-leitfragen/#vom-design-zur-praxis-3-diagnose-fragen-für-den-lehralltag)
 
 ::: {.pair collapse="true"}
-### Die 3 Diagnose-Fragen ausprobieren (1 Min)
+### Die 3 Diagnose-Fragen ausprobieren (5 Min)
 
 Wähle eine der 3 Fragen. Wie würdest du sie in deiner Lehre konkret einsetzen? Formuliere eine Beispielfrage für dein Fach und tausche sie mit deinem Nachbarn aus.
 :::
 
-::: {.active-processing collapse="true"}
+<!-- ::: {.active-processing collapse="true"}
 ### Das Evaluationsparadox erleben (1 Min)
 
 Der folgende Absatz enthält **einen sachlich falschen Satz.** Welcher?
@@ -69,10 +69,10 @@ Du hast den Fehler wahrscheinlich nicht gefunden, weil dir die Schemata in Stati
 
 Genau das ist das **Evaluationsparadox**: KI-Outputs kritisch bewerten zu können setzt die Fachkompetenz voraus, die Studierende erst aufbauen sollen.
 :::
-:::
+::: -->
 
-::: {.active-processing}
-### Vorhersage vor der Analyse (1 Min)
+::: {.active-processing collapse="true"}
+### Vorhersage vor der Analyse (3 Min)
 
 Gleich analysieren wir gemeinsam eine typische Aufgabe ("Annotierte Bibliografie"). Bevor wir starten:
 
