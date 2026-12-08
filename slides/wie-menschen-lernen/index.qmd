@@ -18,14 +18,12 @@ KI verbessert Leistung bei kognitiven Aufgaben
 ::: aside
 @cuiEffectsGenerativeAI2024; @dellacquaNavigatingJaggedTechnological2023
 :::
+
+::: {.notes}
 Beispiele:
-- Mathematiker lésen mit KI-Hilfe Jahrtausendprobleme
+- Mathematiker loesen mit KI-Hilfe Jahrtausendprobleme
 - Informatiker identifizieren & nutzen mit KI Schwarstellen in IT-Infrastruktur
 - Cui: Software-Entwickler in realen unternehmen mit KI produktiver
-- 
-::: {.notes}
-Beispiele: 
-
 :::
 
 
