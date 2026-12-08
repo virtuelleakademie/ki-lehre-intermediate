@@ -212,7 +212,7 @@ Die eigene Synthese (Phase 3) aktiviert Abrufen und Generieren. Der Vergleich mi
 :::
 
 :::{.reflect}
-Das Redesign versucht die Aufabenstellung so zu verlagern, dass sie Artefakte über den Prozess generiert und KI-Nutzung für Aufgabenteile voraussetzt. Dies kann man z.B. als Verlagerung hin zum "integrierten Pol" (sowie unter 3. zum Präsenzpol) in Barbara Geyer's ["Polmodell" zu Aufgabenstellungen in Zeiten der KI](https://barbarageyer.substack.com/p/das-polmodell) oder auch als einen Schritt in Richtung "Programmatic Assessment" ansehen. Überlege, welche Aspekte das Redesigns das Problem "Auslagern an KI" zuverlässig lösen. Gibt es auch Aspekte, die das Problem nur verlagern? Was schlussfolgerst du daraus für die Wirkung, die du mit einem solchen Redesign deiner Aufgaben erzielen kannst? 
+Das Redesign versucht die Aufabenstellung so zu verlagern, dass sie Artefakte über den Prozess generiert und KI-Nutzung für Aufgabenteile voraussetzt. Dies kann man z.B. als Verlagerung hin zum "integrierten Pol" (sowie unter 3. zum Präsenzpol) in Barbara Geyer's ["Polmodell" zu Aufgabenstellungen in Zeiten der KI](https://barbarageyer.substack.com/p/das-polmodell) oder auch als einen Schritt in Richtung "Programmatic Assessment" ansehen. Überlege, welche Aspekte des Redesigns das Problem "Auslagern an KI" zuverlässig lösen. Gibt es auch Aspekte, die das Problem nur verlagern? Was schlussfolgerst du daraus für die Wirkung, die du mit einem solchen Redesign deiner Aufgaben erzielen kannst? 
 :::
 
 ::: {.active-processing}
