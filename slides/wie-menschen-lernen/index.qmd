@@ -16,7 +16,12 @@ KI verbessert Leistung bei kognitiven Aufgaben
 - Qualität steigt (bei Expert:innen)
 
 ::: aside
-@dellacquaNavigatingJaggedTechnological2023; @toner-rodgersArtificialIntelligenceScientific2025
+@cuiEffectsGenerativeAI2024; @dellacquaNavigatingJaggedTechnological2023
+:::
+
+::: {.notes}
+Beispiele: 
+
 :::
 
 
@@ -31,7 +36,7 @@ Ohne Training setzen Menschen KI für ungeeignete Aufgaben ein
 :::
 
 ::: aside
-@cuiEffectsGenerativeAI2024
+@dellacquaNavigatingJaggedTechnological2023; @toner-rodgersArtificialIntelligenceScientific2025; @shenHowAIImpacts2026
 :::
 
 
