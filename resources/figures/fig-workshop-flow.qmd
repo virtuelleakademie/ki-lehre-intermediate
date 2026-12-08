@@ -31,14 +31,14 @@ digraph workshop_flow {
   ]
 
   einstieg [
-    label = 'Einstieg\n20 min'
+    label = 'Einstieg\n15 min'
     fillcolor = '#64748b'
     fontsize = 11
     margin = '0.2,0.15'
   ]
 
   teil1 [
-    label = 'Teil 1\nLernen verstehen\n\nKognitive Architektur\nSchemas & Expertise\n\n45 min'
+    label = 'Teil 1\nLernen verstehen\n\nKognitive Architektur\nSchemas & Expertise\n\n50 min'
     fillcolor = '#0072B2'
     fontsize = 12
     margin = '0.25,0.18'

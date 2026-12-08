@@ -6,9 +6,9 @@ title: "Ablauf"
 
 | Zeit               | Thema                                                                   | Dauer  |
 |--------------------|-------------------------------------------------------------------------|--------|
-| **13:00 - 13:20**  | **Einstieg**                                                            |        |
+| **13:00 - 13:15**  | **Einstieg**                                                            |        |
 |                    | [Generierungsaktivität](einstieg/index.qmd)                             | 15 min |
-| **13:20 - 14:05**  | **Teil 1: Lernen verstehen**                                            | 50 min |
+| **13:15 - 14:05**  | **Teil 1: Lernen verstehen**                                            | 50 min |
 |                    | [Wie Menschen lernen](../01-lernen-verstehen/index.qmd)                 |        |
 |                    | Fallstudien-Analyse                                                     |        |
 | **14:05 - 14:20**  | *Pause*                                                                 | 15 min |

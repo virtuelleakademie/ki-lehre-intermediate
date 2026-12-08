@@ -27,8 +27,8 @@ Python venv at `.venv/` with `requirements.txt` (Jupyter, OpenAI SDK).
 
 | Directory | Part | Duration | Focus |
 |-----------|------|----------|-------|
-| `workshop/` | Opening/Closing | 20 + 20 min | Generation effect opening, discussion closing |
-| `01-lernen-verstehen/` | Teil 1 | 45 min | Learning science backbone (cognitive architecture, schemas, expertise) |
+| `workshop/` | Opening/Closing | 15 + 20 min | Generation effect opening, discussion closing |
+| `01-lernen-verstehen/` | Teil 1 | 50 min | Learning science backbone (cognitive architecture, schemas, expertise) |
 | `02-ki-und-lernen/` | Teil 2 | 60 min | AI implications (cognitive offloading, evaluation paradox) |
 | `03-praxis/` | Teil 3 | 40 min | Assignment redesign via 5-question framework + agent design |
 

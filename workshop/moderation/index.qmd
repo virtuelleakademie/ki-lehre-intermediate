@@ -32,7 +32,7 @@ Minute-für-Minute Anleitung für die Durchführung des Workshops. Diese Seite e
 - WLAN-Zugang für Teilnehmende sicherstellen
 
 
-## 13:00--13:20: Einstieg (20 Min) {#einstieg}
+## 13:00--13:15: Einstieg (15 Min) {#einstieg}
 
 ### Generierungsaktivität (5 Min) — Raphael
 
@@ -48,10 +48,10 @@ Minute-für-Minute Anleitung für die Durchführung des Workshops. Diese Seite e
 
 **Nachlesen-Boxen framen:** "Auf den Seiten findet ihr graue 'Zum Nachlesen'-Boxen. Die sind für *nach* dem Workshop. Während des Workshops konzentrieren wir uns auf die Aktivitäten. Die Boxen bleiben online für euch stehen."
 
-**Übergang (Advance Organizer):** "In den nächsten 45 Minuten legen wir die Grundlage für eine Entscheidung, die ihr täglich trefft: Wann sollen eure Studierenden KI nutzen, und wann nicht? Ohne ein Verständnis der kognitiven Architektur lässt sich diese Frage nicht fundiert beantworten. Das klingt vielleicht theoretisch, aber in Teil 3 braucht ihr genau dieses Verständnis, um eure eigenen Aufgaben zu analysieren."
+**Übergang (Advance Organizer):** "In den nächsten 50 Minuten legen wir die Grundlage für eine Entscheidung, die ihr täglich trefft: Wann sollen eure Studierenden KI nutzen, und wann nicht? Ohne ein Verständnis der kognitiven Architektur lässt sich diese Frage nicht fundiert beantworten. Das klingt vielleicht theoretisch, aber in Teil 3 braucht ihr genau dieses Verständnis, um eure eigenen Aufgaben zu analysieren."
 
 
-## 13:20--14:05: Teil 1 -- Lernen verstehen (45 Min) {#teil1}
+## 13:15--14:05: Teil 1 -- Lernen verstehen (50 Min) {#teil1}
 
 **Seite:** [Wie Menschen lernen](../../01-lernen-verstehen/)
 

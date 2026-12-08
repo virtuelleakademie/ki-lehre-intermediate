@@ -18,7 +18,7 @@ Diese Grundlagen helfen dir, in Teil 2 und 3 informierte Entscheidungen über de
 {{< revealjs file="../slides/wie-menschen-lernen/index.html" height="500px" class="ratio ratio-16x9" >}}
 
 ::: {.facilitator}
-### Slides + Aktivitäten (ca. 45 Min gesamt)
+### Slides + Aktivitäten (ca. 50 Min gesamt)
 
 Präsentiere die Slides (Richtwert: 25 Min). Zwei Mikropausen einbauen (je 30 Sek): eine nach den CLT-Slides, eine nach dem Lernparadox. Die Arbeitsgedächtnis-Übung kommt nach dem Abschnitt über Arbeitsgedächtnis.
 
