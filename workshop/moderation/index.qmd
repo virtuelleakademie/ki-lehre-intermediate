@@ -214,13 +214,13 @@ Genuine Pause. Nichts geplant.
 
 **Seite:** [Vom Wissen zum Handeln](../../03-praxis/) | **Raphael moderiert durchgehend**
 
-### Gedächtnis-Aktivierung (2 Min)
+### Gedächtnis-Aktivierung (3 Min)
 
 - "Versucht, die 5 Leitfragen aus dem Gedächtnis zu notieren. Es geht nicht um exakte Formulierungen, sondern um den Kern jeder Frage. Lücken sind willkommen: Sie zeigen euch, wo ihr bei der Anwendung besonders aufmerksam sein solltet."
 - Dann vergleichen mit den [5 Leitfragen](../../02-ki-und-lernen/5-leitfragen/)
 - "Wo sind die grössten Unterschiede? Genau diese Stellen sind die produktivsten Lernmomente."
 
-### Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (33 Min)
+### Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (37 Min)
 
 **THINK (10 Min, analog)**
 
@@ -234,15 +234,15 @@ Genuine Pause. Nichts geplant.
     - Design: "Kann KI das *visuelle Ergebnis* erzeugen, ohne das Design-Reasoning, das die Aufgabe entwickeln soll?"
     - Soziale Arbeit: "Das 'Beach, Not the Ant'-Prinzip entspricht dem systemischen Denken, das euer Fach prägt."
 
-**PAIR: Advocatus Diaboli (12 Min)**
+**PAIR: Advocatus Diaboli (14 Min)**
 
 - Paare bilden, Timer starten
-- Person A stellt vor (2-3 Min): Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung
-- Person B als Advocatus Diaboli (2-3 Min): "Könnte eine Studierende das Denken nach deiner Änderung immer noch delegieren? Wie?" und "Welche Diagnose-Frage würde sie bestehen, welche nicht?"
-- Rollen tauschen (4-6 Min)
+- Person A stellt vor (3 Min): Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung
+- Person B als Advocatus Diaboli (3 Min): "Könnte eine Studierende das Denken nach deiner Änderung immer noch delegieren? Wie?" und "Welche Diagnose-Frage würde sie bestehen, welche nicht?"
+- Rollen tauschen (6 Min)
 - Gemeinsam (2 Min): Einen 1-Satz-Redesign pro Aufgabe formulieren
 
-**SHARE (5 Min)**
+**SHARE (7 Min)**
 
 - 2-3 Beispiele im Plenum
 - Muster herausarbeiten: "Welche Schwachstellen tauchen wiederholt auf?"
@@ -254,7 +254,7 @@ Genuine Pause. Nichts geplant.
 - "Schreibe auf: Welche *eine* Änderung setzt ihr als erstes um? Und: Welches Konzept hat eure Haltung zu KI am meisten verändert?"
 - "Diese Notiz nehmt ihr mit. Sie ist euer Umsetzungsplan."
 
-**Timing-Check:** Du solltest bei ca. 16:25 sein. Die restlichen 5 Min sind Puffer. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.
+**Timing-Check:** Du solltest bei ca. 16:30 sein. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.
 
 
 ## 16:30--16:40: Flexible Zeit / Overflow (10 Min) {#overflow}

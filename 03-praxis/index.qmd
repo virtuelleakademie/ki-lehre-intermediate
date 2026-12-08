@@ -3,7 +3,7 @@ title: "Vom Wissen zum Handeln"
 ---
 
 ::: {.active-processing}
-## Praxis: Aufgaben analysieren & Peer-Diagnose (35 Min)
+## Praxis: Aufgaben analysieren & Peer-Diagnose (40 Min)
 
 Wir wenden die Erkenntnisse aus Teil 1 und 2 auf eure eigene Lehre an: Erst analysierst du deine Aufgabe mit den 5 Leitfragen, dann fordert dein Partner deine Analyse als Advocatus Diaboli heraus.
 
@@ -12,7 +12,7 @@ Wir wenden die Erkenntnisse aus Teil 1 und 2 auf eure eigene Lehre an: Erst anal
 
 
 ::: {.active-processing}
-### Gedächtnis-Aktivierung (2 Min)
+### Gedächtnis-Aktivierung (3 Min)
 
 Das ist keine Prüfung, sondern eine Lernübung. Lücken beim Abruf sind nicht peinlich, sie sind die produktivsten Lernmomente: Was du jetzt nicht abrufen kannst, wirst du dir nach dem Vergleich besonders gut merken.
 
@@ -28,10 +28,10 @@ Vergleiche dann mit den [5 Leitfragen](../02-ki-und-lernen/5-leitfragen/). Wo si
 :::
 
 
-## Aufgaben-Analyse mit Peer-Diagnose (33 Min)
+## Aufgaben-Analyse mit Peer-Diagnose (37 Min)
 
 ::: {.facilitator}
-### Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (33 Min)
+### Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (37 Min)
 
 Sicherstellen, dass alle eine Aufgabe haben. Wer keine mitgebracht hat, nutzt die Fallstudien-Szenarien als Ersatz. Timer für jede Phase starten und sichtbar machen. Die THINK-Phase funktioniert analog (Papier, keine Bildschirme), um den Abruf aus dem Gedächtnis zu erzwingen.
 
@@ -65,24 +65,24 @@ Sicherstellen, dass alle eine Aufgabe haben. Wer keine mitgebracht hat, nutzt di
 - **Meine Änderung**: ________________________
 :::
 
-### PAIR Phase: Advocatus Diaboli (12 Min)
+### PAIR Phase: Advocatus Diaboli (14 Min)
 
 ::: {.pair}
 ### Peer-Diagnose
 
-**Person A stellt vor (2--3 Min):** Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung.
+**Person A stellt vor (3 Min):** Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung.
 
-**Person B als Advocatus Diaboli (2--3 Min):** Fordere die Analyse heraus:
+**Person B als Advocatus Diaboli (3 Min):** Fordere die Analyse heraus:
 
 1. *"Könnte eine Studierende nach deiner Änderung das Denken immer noch an die KI delegieren? Wie?"*
 2. *"Welche der 3 Diagnose-Fragen würde die Studierende nach deiner Änderung bestehen, und welche nicht?"*
 
-**Rollen tauschen (4--6 Min).**
+**Rollen tauschen (6 Min).**
 
 **Gemeinsam (2 Min):** Formuliert einen **1-Satz-Redesign** pro Aufgabe: die wichtigste Änderung in einem Satz.
 :::
 
-### SHARE Phase (5 Min)
+### SHARE Phase (7 Min)
 
 - 2--3 Beispiele im Plenum vorstellen
 - Welche **Muster** tauchen über verschiedene Disziplinen und Aufgabentypen hinweg auf?
