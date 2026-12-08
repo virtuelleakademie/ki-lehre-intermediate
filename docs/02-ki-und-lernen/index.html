@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
 <title>KI &amp; Lernen – KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -21,7 +27,6 @@ ul.task-list li input[type="checkbox"] {
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -39,6 +44,7 @@ div.csl-indent {
   margin-left: 2em;
 }</style>
 
+
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
@@ -50,22 +56,22 @@ div.csl-indent {
 <link href="..//assets/robot.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
-<link href="../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet"><script id="quarto-search-options" type="application/json">{
+<link href="../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -90,30 +96,30 @@ div.csl-indent {
     "search-submit-button-title": "Abschicken",
     "search-label": "Suchen"
   }
-}</script><style>html{ scroll-behavior: smooth; }</style>
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
 <script type="application/json" class="js-hypothesis-config">
 {
   "theme": "clean"
 }
-</script><script async="" src="https://hypothes.is/embed.js"></script><script>
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     document.body.classList.add('hypothesis-enabled');
   });
-</script><link href="../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
-<script src="../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script><script src="../site_libs/viz-1.8.2/viz.js"></script><link href="../site_libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet">
-<script src="../site_libs/grViz-binding-1.0.11/grViz.js"></script><style>
-div.callout-reflect.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-reflect.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-reflect .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f0eb';
-  background-image: none;
-}
+</script>
+<link href="../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+
+<script src="../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
+<script src="../site_libs/viz-1.8.2/viz.js"></script>
+
+<link href="../site_libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet">
+
+<script src="../site_libs/grViz-binding-1.0.12/grViz.js"></script>
+
+<style>
 div.callout-nachlesen.callout {
   border-left-color: #D4A03E;
 }
@@ -124,18 +130,6 @@ div.callout-nachlesen .callout-toggle::before {  background-image: url('data:ima
 div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f518';
-  background-image: none;
-}
-div.callout-pair.callout {
-  border-left-color: #9A4665;
-}
-div.callout-pair.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f500';
   background-image: none;
 }
 div.callout-agent-potential.callout {
@@ -150,30 +144,6 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
   content: '\f544';
   background-image: none;
 }
-div.callout-active-processing.callout {
-  border-left-color: #9A4665;
-}
-div.callout-active-processing.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f044';
-  background-image: none;
-}
-div.callout-group.callout {
-  border-left-color: #9A4665;
-}
-div.callout-group.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f0c0';
-  background-image: none;
-}
 div.callout-facilitator.callout {
   border-left-color: #333333;
 }
@@ -184,6 +154,30 @@ div.callout-facilitator .callout-toggle::before {  background-image: url('data:i
 div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f46d';
+  background-image: none;
+}
+div.callout-reflect.callout {
+  border-left-color: #D4A03E;
+}
+div.callout-reflect.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
+}
+div.callout-reflect .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f0eb';
+  background-image: none;
+}
+div.callout-active-processing.callout {
+  border-left-color: #9A4665;
+}
+div.callout-active-processing.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f044';
   background-image: none;
 }
 div.callout-individual.callout {
@@ -198,6 +192,18 @@ div.callout-individual.callout-style-default .callout-icon::before, div.callout-
   content: '\f007';
   background-image: none;
 }
+div.callout-pair.callout {
+  border-left-color: #9A4665;
+}
+div.callout-pair.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f500';
+  background-image: none;
+}
 div.callout-pro-tip.callout {
   border-left-color: #D4A03E;
 }
@@ -210,13 +216,29 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
   content: '\e2ca';
   background-image: none;
 }
+div.callout-group.callout {
+  border-left-color: #9A4665;
+}
+div.callout-group.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f0c0';
+  background-image: none;
+}
 </style>
-<style>
+ 
+  <style>
   .slide-deck {
       border: 3px solid #dee2e6;
       width: 100%;
   }
   </style>
+  
+
+
 <link rel="stylesheet" href="../styles/styles.css">
 <meta property="og:title" content="KI &amp; Lernen – KI in der Lehre: Intermediate">
 <meta property="og:description" content="">
@@ -225,10 +247,13 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <meta property="og:image:height" content="1152">
 <meta property="og:image:width" content="2304">
 </head>
+
 <body class="nav-sidebar docked nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top"><nav class="navbar navbar-expand-lg " data-bs-theme="dark"><div class="navbar-container container-fluid">
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">KI in der Lehre: Intermediate</span>
@@ -240,7 +265,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-<li class="nav-item">
+  <li class="nav-item">
     <a class="nav-link" href="../workshop/index.html"> <i class="bi bi-card-list" role="img">
 </i> 
 <span class="menu-text">Workshop</span></a>
@@ -261,15 +286,15 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <span class="menu-text">Praxis</span></a>
   </li>  
 </ul>
-<ul class="navbar-nav navbar-nav-scroll ms-auto">
-<li class="nav-item dropdown ">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ressourcen" role="link" data-bs-toggle="dropdown" aria-expanded="false">
       <i class="bi bi-book" role="img">
 </i> 
  <span class="menu-text">Ressourcen</span>
     </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-ressourcen">
-<li>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-ressourcen">    
+        <li>
     <a class="dropdown-item" href="../resources/handout-make-it-stick/index.html">
  <span class="dropdown-text">Die 8 Make it Stick Strategien</span></a>
   </li>  
@@ -303,15 +328,17 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
  <span class="dropdown-text">Begleitdokument: Orientierungshilfe (PDF)</span></a>
   </li>  
     </ul>
-</li>
+  </li>
 </ul>
-</div> <!-- /navcollapse -->
+          </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
     <a href="https://virtuelleakademie.github.io/de/teaching/bfh-weiterbildung/" title="BFH Weiterbildung: KI in der Lehre" class="quarto-navigation-tool px-1" aria-label="BFH Weiterbildung: KI in der Lehre" target="_blan"><i class="bi bi-mortarboard-fill"></i></a>
     <a href="https://virtuelleakademie.ch/knowledge-base/" title="Knowledge Base" class="quarto-navigation-tool px-1" aria-label="Knowledge Base"><i class="bi bi-lightbulb-fill"></i></a>
 </div>
       </div> <!-- /container-fluid -->
-    </nav><nav class="quarto-secondary-nav"><div class="container-fluid d-flex">
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
@@ -322,16 +349,20 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
         <i class="bi bi-search"></i>
       </button>
     </div>
-  </nav></header><!-- content --><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto"><div class="mt-2 flex-shrink-0 align-items-center">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Suchen"></div>
         </div>
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
-<li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../02-ki-und-lernen/index.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">KI &amp; Lernen</span></a>
@@ -344,14 +375,18 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
   </div>
 </li>
     </ul>
-</div>
-</nav><div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
 <h1 class="title">KI &amp; Lernen</h1>
 </div>
 
@@ -366,55 +401,56 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
   
 
 
-</header><p>Was bedeuten die Erkenntnisse aus der Lernforschung für den Einsatz von KI in der Lehre? In diesem Teil wenden wir die kognitive Architektur auf die zentrale Frage an: Wann unterstützt KI das Lernen, und wann verhindert sie es?</p>
+</header>
+
+
+<p>Was bedeuten die Erkenntnisse aus der Lernforschung für den Einsatz von KI in der Lehre? In diesem Teil wenden wir die kognitive Architektur auf die zentrale Frage an: Wann unterstützt KI das Lernen, und wann verhindert sie es?</p>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist">
-<li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><i class="bi-file-slides " style="" role="img" aria-hidden="true"></i> Slides</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><i class="bi-lightbulb " style="" role="img" aria-hidden="true"></i> Worked Example</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><i class="bi-book " style="" role="img" aria-hidden="true"></i> Nachlesen</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href=""><i class="bi-journals " style="" role="img" aria-hidden="true"></i> Ressourcen</a></li>
-</ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><i class="bi-file-slides " style="" role="img" aria-hidden="true"></i> Slides</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><i class="bi-lightbulb " style="" role="img" aria-hidden="true"></i> Worked Example</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><i class="bi-book " style="" role="img" aria-hidden="true"></i> Nachlesen</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href=""><i class="bi-journals " style="" role="img" aria-hidden="true"></i> Ressourcen</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="callout callout-style-default callout-facilitator callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Facilitator</span>Slides und Übergang zum Worked Example (ca. 35 Min)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Präsentiere die Slides. Kernbotschaften: Offloading vs.&nbsp;Outsourcing, Evaluationsparadox, Lernen ≠ Leisten, 5 Leitfragen mit den vier Operationen (Abrufen, Generieren, Verknüpfen, Überwachen), 3 Diagnose-Fragen. Die Diagnose-Fragen sind in den Slides enthalten. Nach den Slides die Aktivität (unten) durchführen, dann direkt zum Worked Example übergehen.</p>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-active-processing callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Gedächtnis-Aktivierung (5 Min)
+<span class="screen-reader-only">Active-processing</span>Gedächtnis-Aktivierung (8 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Bevor wir weitergehen: <strong>Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen.</strong> Ergänze bei jedem Konzept in einem Satz, <em>warum es für den KI-Einsatz in der Lehre relevant ist</em>.</p>
+<p>Bevor wir weitergehen: <strong>Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen (3 Min).</strong> Ergänze bei jedem Konzept in einem Satz, <em>warum es für den KI-Einsatz in der Lehre relevant ist</em>.</p>
 <p>Lücken sind willkommen: Sie zeigen dir, wo du beim Weiterhören besonders aufmerksam sein kannst.</p>
-<p><strong>Dann (2 Min):</strong> Vergleicht zu zweit eure Konzepte. Wo sind die grössten Unterschiede? Was war überraschend schwierig zu erinnern?</p>
+<p><strong>Dann (5 Min):</strong> Vergleicht zu zweit eure Konzepte. Wo sind die grössten Unterschiede? Was war überraschend schwierig zu erinnern?</p>
 <p><em>Diese Übung demonstriert genau das Prinzip, das sie testet: Abrufpraxis nach einer Verzögerung. Dass es sich anstrengend anfühlt, signalisiert, dass Abrufprozesse aktiv sind, und genau diese Prozesse festigen das Gelernte.</em></p>
 </div>
 </div>
-<section id="was-bedeutet-das-für-ki" class="level3"><h3 class="anchored" data-anchor-id="was-bedeutet-das-für-ki">Was bedeutet das für KI?</h3>
+<section id="was-bedeutet-das-für-ki" class="level3">
+<h3 class="anchored" data-anchor-id="was-bedeutet-das-für-ki">Was bedeutet das für KI?</h3>
     <p><a href="../slides/ki-und-lernen/index.html" target="_blank">View slides in full screen</a></p>
        <div class="ratio ratio-16x9">
       <iframe class="slide-deck" src="../slides/ki-und-lernen/index.html" height="500px"></iframe>
     </div>
   
-<div class="callout callout-style-default callout-facilitator callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Facilitator</span>Slides und Übergang zum Worked Example (ca. 10 Min)
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Präsentiere die Slides. Kernbotschaften: Offloading vs.&nbsp;Outsourcing, Evaluationsparadox, Lernen ≠ Leisten, 5 Leitfragen mit den vier Operationen (Abrufen, Generieren, Verknüpfen, Überwachen), 3 Diagnose-Fragen. Die Diagnose-Fragen sind in den Slides enthalten. Nach den Slides die Aktivität (unten) durchführen, dann direkt zum Worked Example übergehen.</p>
-</div>
-</div>
-</div>
-</section><section id="wie-erkennt-man-wo-auf-dem-spektrum-man-steht" class="level3"><h3 class="anchored" data-anchor-id="wie-erkennt-man-wo-auf-dem-spektrum-man-steht">Wie erkennt man, wo auf dem Spektrum man steht?</h3>
+</section>
+<section id="wie-erkennt-man-wo-auf-dem-spektrum-man-steht" class="level3">
+<h3 class="anchored" data-anchor-id="wie-erkennt-man-wo-auf-dem-spektrum-man-steht">Wie erkennt man, wo auf dem Spektrum man steht?</h3>
 <p>Die <a href="./5-leitfragen/">5 Leitfragen</a> helfen beim <strong>Gestalten</strong> von Aufgaben. Aber wie prüft man im Lehralltag, ob das Denken tatsächlich bei den Studierenden geblieben ist? Drei Diagnose-Fragen, die den Versuch-dann-Prüfe-Bogen abbilden:</p>
 <table class="caption-top table">
 <colgroup>
@@ -422,11 +458,13 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <col style="width: 44%">
 <col style="width: 31%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th>Zeitpunkt</th>
 <th>Frage an Studierende</th>
 <th>Was sie zeigt</th>
-</tr></thead>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
 <td><strong>Vorher</strong></td>
@@ -452,91 +490,76 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Pair</span>Die 3 Diagnose-Fragen ausprobieren (1 Min)
+<span class="screen-reader-only">Pair</span>Die 3 Diagnose-Fragen ausprobieren (5 Min)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Wähle eine der 3 Fragen. Wie würdest du sie in deiner Lehre konkret einsetzen? Formuliere eine Beispielfrage für dein Fach und tausche sie mit deinem Nachbarn aus.</p>
+<p>Wähle eine der 3 Fragen. Wie würdest du sie in deiner Lehre konkret einsetzen? Formuliere ein Beispiel für dein Fach und tausche sie mit deinem Nachbarn aus.</p>
 </div>
 </div>
 </div>
+<!-- ::: {.active-processing collapse="true"}
+### Das Evaluationsparadox erleben (1 Min)
+
+Der folgende Absatz enthält **einen sachlich falschen Satz.** Welcher?
+
+> Der p-Wert ist eines der meistverwendeten und meistmissverstandenen Konzepte der empirischen Forschung. Er gibt die Wahrscheinlichkeit an, die beobachteten Daten (oder extremere) zu erhalten, unter der Annahme, dass die Nullhypothese zutrifft. Ein häufig übersehenes Problem: Statistische Signifikanz hängt stark von der Stichprobengrösse ab. Mit genügend grossen Stichproben wird praktisch jeder noch so kleine Effekt signifikant. Umgekehrt gilt: Je kleiner die Stichprobe, desto grösser muss der beobachtete Effekt sein, um Signifikanz zu erreichen, weshalb kleine Studien die tatsächliche Effektgrösse tendenziell unterschätzen.
+
+
+::: {.pro-tip collapse="true"}
+### Die Pointe: Evaluationsparadox
+
+**Der Fehler:** "...weshalb kleine Studien die tatsächliche Effektgrösse tendenziell *unterschätzen*." Das Gegenteil ist richtig: Kleine Studien, die signifikante Ergebnisse liefern, *überschätzen* die Effektgrösse systematisch. Nur ungewöhnlich grosse beobachtete Effekte schaffen es in kleinen Stichproben über die Signifikanzschwelle, daher sind die publizierten Effekte inflationiert (*Winner's Curse*).
+
+Du hast den Fehler wahrscheinlich nicht gefunden, weil dir die Schemata in Statistik fehlen. Alles klingt fachlich, kohärent, plausibel, aber ohne unabhängige Bewertungskriterien gibt es keine Grundlage, Richtiges von Falschem zu unterscheiden. In deinem eigenen Fach hättest du einen vergleichbaren Fehler sofort erkannt.
+
+Genau das ist das **Evaluationsparadox**: KI-Outputs kritisch bewerten zu können setzt die Fachkompetenz voraus, die Studierende erst aufbauen sollen.
+:::
+::: -->
 <div class="callout callout-style-default callout-active-processing callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Das Evaluationsparadox erleben (1 Min)
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Der folgende Absatz enthält <strong>einen sachlich falschen Satz.</strong> Welcher?</p>
-<blockquote class="blockquote">
-<p>Der p-Wert ist eines der meistverwendeten und meistmissverstandenen Konzepte der empirischen Forschung. Er gibt die Wahrscheinlichkeit an, die beobachteten Daten (oder extremere) zu erhalten, unter der Annahme, dass die Nullhypothese zutrifft. Ein häufig übersehenes Problem: Statistische Signifikanz hängt stark von der Stichprobengrösse ab. Mit genügend grossen Stichproben wird praktisch jeder noch so kleine Effekt signifikant. Umgekehrt gilt: Je kleiner die Stichprobe, desto grösser muss der beobachtete Effekt sein, um Signifikanz zu erreichen, weshalb kleine Studien die tatsächliche Effektgrösse tendenziell unterschätzen.</p>
-</blockquote>
-<div class="callout callout-style-default callout-pro-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Pro-tip</span>Die Pointe: Evaluationsparadox
+<span class="screen-reader-only">Active-processing</span>Vorhersage vor der Analyse (3 Min)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>Der Fehler:</strong> “…weshalb kleine Studien die tatsächliche Effektgrösse tendenziell <em>unterschätzen</em>.” Das Gegenteil ist richtig: Kleine Studien, die signifikante Ergebnisse liefern, <em>überschätzen</em> die Effektgrösse systematisch. Nur ungewöhnlich grosse beobachtete Effekte schaffen es in kleinen Stichproben über die Signifikanzschwelle, daher sind die publizierten Effekte inflationiert (<em>Winner’s Curse</em>).</p>
-<p>Du hast den Fehler wahrscheinlich nicht gefunden, weil dir die Schemata in Statistik fehlen. Alles klingt fachlich, kohärent, plausibel, aber ohne unabhängige Bewertungskriterien gibt es keine Grundlage, Richtiges von Falschem zu unterscheiden. In deinem eigenen Fach hättest du einen vergleichbaren Fehler sofort erkannt.</p>
-<p>Genau das ist das <strong>Evaluationsparadox</strong>: KI-Outputs kritisch bewerten zu können setzt die Fachkompetenz voraus, die Studierende erst aufbauen sollen.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-active-processing callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Vorhersage vor der Analyse (1 Min)
-</div>
-</div>
 <div class="callout-body-container callout-body">
 <p>Gleich analysieren wir gemeinsam eine typische Aufgabe (“Annotierte Bibliografie”). Bevor wir starten:</p>
 <p><strong>Schreibe in einem Satz auf:</strong> Was passiert, wenn ein Studierender die Aufgabe “Annotierte Bibliografie” mithilfe eines LLM löst, auch wenn er oder sie sehr gut prompten kann? Was liefert die KI, und was fehlt trotzdem?</p>
 <p><em>Halte deine Vorhersage fest. Wir kommen darauf zurück.</em></p>
 </div>
 </div>
+</div>
 </section>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <div class="callout callout-style-default callout-facilitator callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Facilitator</span>Worked Example gemeinsam durchgehen (ca. 12 Min)
+<span class="screen-reader-only">Facilitator</span>Worked Example gemeinsam durchgehen (ca. 20 Min)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Dieses Beispiel Schritt für Schritt gemeinsam durcharbeiten. Jeden Schritt vorlesen oder zusammenfassen, dann kurz Reaktionen abfragen. Vor dem Redesign PAUSE für die Selbsterklärung (2 Min). Dann das Redesign zeigen und die drei Erkenntnisse besprechen.</p>
+<p>Dieses Beispiel Schritt für Schritt gemeinsam durcharbeiten. Jeden Schritt vorlesen oder zusammenfassen, dann kurz Reaktionen abfragen. Vor dem Redesign PAUSE für die Selbsterklärung (3 Min). Dann das Redesign zeigen und die drei Erkenntnisse besprechen.</p>
 </div>
 </div>
 </div>
 <p>Bevor ihr die Leitfragen auf eure eigenen Aufgaben anwendet, schauen wir uns gemeinsam an, wie eine Analyse Schritt für Schritt aussehen könnte.</p>
-<section id="die-aufgabe-annotierte-bibliografie" class="level3"><h3 class="anchored" data-anchor-id="die-aufgabe-annotierte-bibliografie">Die Aufgabe: “Annotierte Bibliografie”</h3>
+<section id="die-aufgabe-annotierte-bibliografie" class="level3">
+<h3 class="anchored" data-anchor-id="die-aufgabe-annotierte-bibliografie">Die Aufgabe: “Annotierte Bibliografie”</h3>
 <blockquote class="blockquote">
-<p>Studierende suchen 5 relevante Quellen zu einem vorgegebenen Thema, fassen jede in 150 Wörtern zusammen und verfassen eine einseitige Synthese zum aktuellen Forschungsstand.</p>
+<p>Studierende sollen als Heimarbeit 5 relevante Quellen zu einem vorgegebenen Thema suchen, jede in 150 Wörtern zusammenfassen und eine Synthese zum aktuellen Forschungsstand (ca. 1 Seite) verfassen.</p>
 </blockquote>
 <p>Eine Aufgabe, die in vielen Disziplinen vorkommt, von Sozialarbeit über Wirtschaft bis Informatik.</p>
 <p><strong>Erster Schritt: Was sollen Studierende dabei lernen?</strong></p>
@@ -549,8 +572,11 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <li>Zitieren als intellektuelle Praxis: Verstehen, <em>warum</em> man zitiert (welche Behauptungen brauchen Belege? Auf welche Vorarbeiten stützt sich das eigene Argument?)</li>
 </ul>
 <p>Was hier <strong>kein</strong> Lernziel ist: <em>Formal</em> korrekt zitieren (APA-Format, Seitenzahlen, Kursivierung). Das sind mechanische Konventionen, die Werkzeuge wie Zotero seit Jahren übernehmen. Die eigentliche intellektuelle Leistung beim Zitieren ist die <em>Entscheidung</em>, was zitiert wird und warum.</p>
-<p>Analysieren wir die Aufgabe jetzt mit den 5 Leitfragen.</p>
-<hr></section><section id="schritt-für-schritt-analyse" class="level3"><h3 class="anchored" data-anchor-id="schritt-für-schritt-analyse">Schritt-für-Schritt-Analyse</h3>
+<p>Nehmen wir nun an, einige Studierende würden für die Bearbeitung der Aufgabe KI verwenden. Wir analysieren die Aufgabe daher mit den 5 Leitfragen.</p>
+<hr>
+</section>
+<section id="schritt-für-schritt-analyse" class="level3">
+<h3 class="anchored" data-anchor-id="schritt-für-schritt-analyse">Schritt-für-Schritt-Analyse</h3>
 <div class="callout callout-style-simple callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -575,14 +601,10 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li>
-<strong>Abrufen</strong>: Suchstrategie aus dem Gedächtnis aktivieren (welche Datenbanken? welche Suchbegriffe? welche Eingrenzungskriterien?)</li>
-<li>
-<strong>Generieren</strong>: Für jede Quelle eine eigene Zusammenfassung <em>und</em> Bewertung produzieren. Zusammenfassen (Kernargument in eigenen Worten extrahieren) und Bewerten (Qualität beurteilen) sind zwei verschiedene Anforderungen, die beide eigene kognitive Arbeit verlangen</li>
-<li>
-<strong>Verknüpfen</strong>: Quellen zu einer Synthese integrieren (hohe Elementinteraktivität: mehrere Argumente, Methoden und Befunde gleichzeitig in Beziehung setzen). Dazu gehört auch die intellektuelle Seite des Zitierens: entscheiden, welche Behauptungen Belege brauchen und welche Vorarbeiten das eigene Argument stützen</li>
-<li>
-<strong>Überwachen</strong>: Eigene Bewertungskriterien hinterfragen, Vollständigkeit der Recherche prüfen</li>
+<li><strong>Abrufen</strong>: Suchstrategie aus dem Gedächtnis aktivieren (welche Datenbanken? welche Suchbegriffe? welche Eingrenzungskriterien?)</li>
+<li><strong>Generieren</strong>: Für jede Quelle eine eigene Zusammenfassung <em>und</em> Bewertung produzieren. Zusammenfassen (Kernargument in eigenen Worten extrahieren) und Bewerten (Qualität beurteilen) sind zwei verschiedene Anforderungen, die beide eigene kognitive Arbeit verlangen</li>
+<li><strong>Verknüpfen</strong>: Quellen zu einer Synthese integrieren (mehrere Argumente, Methoden und Befunde gleichzeitig in Beziehung setzen). Dazu gehört auch die intellektuelle Seite des Zitierens: entscheiden, welche Behauptungen Belege brauchen und welche Vorarbeiten das eigene Argument stützen</li>
+<li><strong>Überwachen</strong>: Eigene Bewertungskriterien hinterfragen, Vollständigkeit der Recherche prüfen</li>
 </ul>
 </div>
 </div>
@@ -597,8 +619,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li>
-<strong>Generieren</strong> wird vollständig übernommen: KI liefert fertige Zusammenfassungen und plausible Bewertungen.</li>
+<li><strong>Generieren</strong> wird vollständig übernommen: KI liefert fertige Zusammenfassungen und plausible Bewertungen.</li>
 <li>Auch das <strong>Verknüpfen</strong> übernimmt die KI komplett. Sie produziert kohärente Synthesen und setzt Zitationen. Damit entfällt für Studierende die intellektuelle Entscheidung: Welche Behauptung in <em>meinem</em> Argument braucht einen Beleg, und warum gerade <em>diese</em> Quelle?</li>
 <li>Eine eigene Suchstrategie (<strong>Abrufen</strong>) entwickeln Studierende gar nicht erst.</li>
 <li>Und <strong>Überwachen</strong>? Ohne eigene Bewertungskriterien fehlt der Massstab (Evaluationsparadox).</li>
@@ -653,7 +674,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Selbsterklärung (2 Min)
+<span class="screen-reader-only">Active-processing</span>Selbsterklärung (3 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -662,7 +683,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -671,7 +692,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <table class="caption-top table">
 <colgroup>
@@ -679,11 +700,13 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <col style="width: 52%">
 <col style="width: 20%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th>Phase</th>
 <th>Studierende</th>
 <th>KI</th>
-</tr></thead>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
 <td>1. Suchprotokoll</td>
@@ -718,7 +741,8 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <p><strong>Phase 3</strong> schützt die Synthese als den Schritt mit der höchsten Elementinteraktivität. Für echte Anfänger kann eine offene Synthese das Arbeitsgedächtnis überfordern. Eine vorgegebene Struktur bewahrt die relationale Verarbeitung, reduziert aber die extrinsische Last. Hier greift Leitfrage 4: Wer noch Grundlagen aufbaut, braucht mehr Gerüst.</p>
 <p><strong>Phase 3b</strong> aktiviert Überwachen: Studierende vergleichen <em>nach</em> eigenem Versuch. Ohne eigene Synthese gibt es nichts, woran Unterschiede sichtbar werden. Vorsicht: Anfänger könnten ihre eigene Synthese in Richtung der KI-Version “korrigieren” (Evaluationsparadox). Deshalb lautet die Aufgabe “Unterschiede identifizieren und erklären”, nicht “Synthese verbessern”.</p>
 <p><strong>Phase 4</strong> delegiert nur noch Formatierung. Die inhaltliche Entscheidung wurde in Phase 2 getroffen.</p>
-<section id="was-zeigt-dieses-beispiel" class="level4"><h4 class="anchored" data-anchor-id="was-zeigt-dieses-beispiel">Was zeigt dieses Beispiel?</h4>
+<section id="was-zeigt-dieses-beispiel" class="level4">
+<h4 class="anchored" data-anchor-id="was-zeigt-dieses-beispiel">Was zeigt dieses Beispiel?</h4>
 <div class="callout callout-style-simple callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -760,12 +784,25 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div class="grViz html-widget html-fill-item" id="htmlwidget-3254ab259829747f27c1" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-3254ab259829747f27c1">{"x":{"diagram":"\ndigraph try_then_check {\n  graph [\n    fontname = \"Helvetica\"\n    bgcolor = \"transparent\"\n    compound = true\n    nodesep = 0.5\n    ranksep = 0.8\n  ]\n\n  node [\n    fontname = \"Helvetica\"\n    fontsize = 14\n    style = \"filled,rounded\"\n    fontcolor = \"white\"\n    penwidth = 0\n    shape = box\n    margin = \"0.25,0.12\"\n  ]\n\n  edge [\n    fontname = \"Helvetica\"\n    fontsize = 12\n    arrowsize = 0.8\n  ]\n\n  subgraph cluster_productive {\n    label = \"Produktiver Weg\"\n    fontname = \"Helvetica\"\n    fontsize = 16\n    fontcolor = \"#0072B2\"\n    style = \"rounded,filled\"\n    fillcolor = \"#dce8f5\"\n    color = \"#0072B2\"\n    penwidth = 1.5\n\n    try [label = \"1. Versuch\\nEigenen Ansatz\\ngenerieren\" fillcolor = \"#0072B2\"]\n    compare [label = \"2. Vergleich\\nMit KI-Output\\nabgleichen\" fillcolor = \"#56B4E9\"]\n    reflect [label = \"3. Reflexion\\nSchema\\naktualisieren\" fillcolor = \"#E69F00\" fontcolor = \"#222222\"]\n\n    try -> compare [label = \"  Diskrepanz  \" color = \"#666666\"]\n    compare -> reflect [label = \"  Analyse  \" color = \"#666666\"]\n    reflect -> try [label = \"  Nächster Zyklus  \" color = \"#666666\" style = dashed]\n  }\n\n  subgraph cluster_unproductive {\n    label = \"Unproduktiver Weg\"\n    fontname = \"Helvetica\"\n    fontsize = 16\n    fontcolor = \"#D55E00\"\n    style = \"rounded,filled\"\n    fillcolor = \"#fde8d8\"\n    color = \"#D55E00\"\n    penwidth = 1.5\n\n    direct [label = \"KI-Output\\ndirekt nutzen\" fillcolor = \"#D55E00\"]\n    passive [label = \"Passives\\nÜbernehmen\" fillcolor = \"#D55E00\"]\n    nolearn [label = \"Kein\\nLerneffekt\" fillcolor = \"#D55E00\"]\n\n    direct -> passive [color = \"#999999\" style = dashed]\n    passive -> nolearn [color = \"#999999\" style = dashed label = \"  Keine Reflexion\\n  möglich  \"]\n  }\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<div class="grViz html-widget html-fill-item" id="htmlwidget-22fa5061acddd04e3074" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-22fa5061acddd04e3074">{"x":{"diagram":"\ndigraph try_then_check {\n  graph [\n    fontname = \"Helvetica\"\n    bgcolor = \"transparent\"\n    compound = true\n    nodesep = 0.5\n    ranksep = 0.8\n  ]\n\n  node [\n    fontname = \"Helvetica\"\n    fontsize = 14\n    style = \"filled,rounded\"\n    fontcolor = \"white\"\n    penwidth = 0\n    shape = box\n    margin = \"0.25,0.12\"\n  ]\n\n  edge [\n    fontname = \"Helvetica\"\n    fontsize = 12\n    arrowsize = 0.8\n  ]\n\n  subgraph cluster_productive {\n    label = \"Produktiver Weg\"\n    fontname = \"Helvetica\"\n    fontsize = 16\n    fontcolor = \"#0072B2\"\n    style = \"rounded,filled\"\n    fillcolor = \"#dce8f5\"\n    color = \"#0072B2\"\n    penwidth = 1.5\n\n    try [label = \"1. Versuch\\nEigenen Ansatz\\ngenerieren\" fillcolor = \"#0072B2\"]\n    compare [label = \"2. Vergleich\\nMit KI-Output\\nabgleichen\" fillcolor = \"#56B4E9\"]\n    reflect [label = \"3. Reflexion\\nSchema\\naktualisieren\" fillcolor = \"#E69F00\" fontcolor = \"#222222\"]\n\n    try -> compare [label = \"  Diskrepanz  \" color = \"#666666\"]\n    compare -> reflect [label = \"  Analyse  \" color = \"#666666\"]\n    reflect -> try [label = \"  Nächster Zyklus  \" color = \"#666666\" style = dashed]\n  }\n\n  subgraph cluster_unproductive {\n    label = \"Unproduktiver Weg\"\n    fontname = \"Helvetica\"\n    fontsize = 16\n    fontcolor = \"#D55E00\"\n    style = \"rounded,filled\"\n    fillcolor = \"#fde8d8\"\n    color = \"#D55E00\"\n    penwidth = 1.5\n\n    direct [label = \"KI-Output\\ndirekt nutzen\" fillcolor = \"#D55E00\"]\n    passive [label = \"Passives\\nÜbernehmen\" fillcolor = \"#D55E00\"]\n    nolearn [label = \"Kein\\nLerneffekt\" fillcolor = \"#D55E00\"]\n\n    direct -> passive [color = \"#999999\" style = dashed]\n    passive -> nolearn [color = \"#999999\" style = dashed label = \"  Keine Reflexion\\n  möglich  \"]\n  }\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 </section>
 </div>
+</div>
+</div>
+<div class="callout callout-style-default callout-reflect callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Reflect</span>Reflexion
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Das Redesign versucht die Aufabenstellung so zu verlagern, dass sie Artefakte über den Prozess generiert und KI-Nutzung für Aufgabenteile voraussetzt. Dies kann man z.B. als Verlagerung hin zum “integrierten Pol” (sowie unter 3. zum Präsenzpol) in Barbara Geyer’s <a href="https://barbarageyer.substack.com/p/das-polmodell">“Polmodell” zu Aufgabenstellungen in Zeiten der KI</a> oder auch als einen Schritt in Richtung “Programmatic Assessment” ansehen. Überlege, welche Aspekte des Redesigns das Problem “Auslagern an KI” zuverlässig lösen. Gibt es auch Aspekte, die das Problem nur verlagern? Was schlussfolgerst du daraus für die Wirkung, die du mit einem solchen Redesign deiner Aufgaben erzielen kannst?</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-active-processing callout-titled">
@@ -774,7 +811,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Rückkehr zur Vorhersage (1 Min)
+<span class="screen-reader-only">Active-processing</span>Rückkehr zur Vorhersage (3 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -789,7 +826,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Gedächtnis-Aktivierung (1 Min)
+<span class="screen-reader-only">Active-processing</span>Gedächtnis-Aktivierung (2 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -822,7 +859,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <p>Die folgenden Abschnitte vertiefen die Konzepte aus den Slides. Sie sind als Nachlese-Material für das Selbststudium gedacht.</p>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -831,7 +868,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Die Slides behandeln Offloading und Outsourcing als Kernunterscheidung. Hier die vertiefte Erklärung mit Beispielen und Visualisierung.</p>
 <p>Was hier zählt, ist eine einzige Frage: Wie aktiv ist das interne Modell der Lernenden, wenn sie KI-Output begegnen?</p>
@@ -842,11 +879,13 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <col style="width: 33%">
 <col style="width: 33%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th></th>
 <th>Cognitive Offloading</th>
 <th>Cognitive Outsourcing</th>
-</tr></thead>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
 <td><strong>Definition</strong></td>
@@ -880,7 +919,8 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <div class="cell">
 <div class="cell-output-display">
 <div>
-<figure class="figure"><p><img src="index_files/figure-html/offloading-spectrum-1.png" class="img-fluid figure-img" width="1152"></p>
+<figure class="figure">
+<p><img src="index_files/figure-html/offloading-spectrum-1.png" class="img-fluid figure-img" width="1152"></p>
 </figure>
 </div>
 </div>
@@ -889,7 +929,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 </div>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -898,7 +938,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Ein verbreiteter Vorschlag: <em>“Studierende müssen lernen, KI-Outputs kritisch zu bewerten.”</em></p>
 <p>Das Problem: <strong>Um KI-Outputs beurteilen zu können, braucht man genau die Fachkompetenz, die das Lernen erst entwickeln soll.</strong> Evaluation ist selbst eine Form von Inferenz. Man muss das eigene interne Modell aktivieren und prüfen, ob der KI-Output damit konsistent ist. Ohne hinreichend entwickeltes Modell fehlt die Grundlage für diese Prüfung.</p>
@@ -916,7 +956,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 </div>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -925,21 +965,28 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<section id="warum-schemata-den-ki-output-umschreiben" class="level4"><h4 class="anchored" data-anchor-id="warum-schemata-den-ki-output-umschreiben">Warum Schemata den KI-Output umschreiben</h4>
+<section id="warum-schemata-den-ki-output-umschreiben" class="level4">
+<h4 class="anchored" data-anchor-id="warum-schemata-den-ki-output-umschreiben">Warum Schemata den KI-Output umschreiben</h4>
 <p>Gedächtnis ist nicht reproduktiv, sondern <strong>rekonstruktiv</strong>. Wenn Studierende sich an etwas erinnern, spielen sie keine Aufnahme ab; sie rekonstruieren aus Fragmenten, ergänzt durch Vorwissen und aktuelle Überzeugungen. Schemata, also organisierte Wissensstrukturen aus Erfahrung, sind dabei Vorteil und Fehlerquelle zugleich.</p>
 <p>Für die KI-Nutzung bedeutet das: Wenn Studierende KI-Output lesen, wird dieser durch ihre bestehenden Schemata gefiltert und oft still <strong>an Erwartungen angepasst</strong>. Korrekte Information, die zum Schema passt, wird gut behalten. Korrekte Information, die dem Schema widerspricht, wird schlecht behalten oder uminterpretiert. Und Schema-konsistente Details werden manchmal <em>hinzufabriziert</em>, obwohl sie nie da waren.</p>
 <p>Das erklärt auch, warum <strong>Missverständnisse so hartnäckig</strong> sind: Einfach korrekte Information zu präsentieren reicht nicht, weil das bestehende Schema die neue Information umschreibt. Stattdessen braucht es den Dreischritt: <strong>Aktivieren</strong> (Missverständnis explizit machen) → <strong>Konflikt</strong> (Evidenz zeigen, die das Missverständnis nicht erklären kann) → <strong>Auflösen</strong> (korrekte Erklärung im Kontrast zum Missverständnis).</p>
 <blockquote class="blockquote">
 <p><a href="../01-lernen-verstehen/gedaechtnis-und-lernen/">Vertiefung: Gedächtnis und Lernen</a>. Rekonstruktives Gedächtnis, Schemata, und warum Abruf Lernen erzeugt</p>
 </blockquote>
-</section><section id="lernen-leisten" class="level4"><h4 class="anchored" data-anchor-id="lernen-leisten">Lernen ≠ Leisten</h4>
+</section>
+<section id="lernen-leisten" class="level4">
+<h4 class="anchored" data-anchor-id="lernen-leisten">Lernen ≠ Leisten</h4>
 <p>Studierende können mit KI korrekte Ergebnisse <em>produzieren</em> (leisten), ohne etwas <em>gelernt</em> zu haben. Und das Problem geht tiefer: Wer die Denkarbeit auslagert, baut nicht nur <em>dieses</em> Wissen nicht auf, sondern es fehlt auch die Grundlage, die Wissenstransfer auf neue Situationen ermöglicht. Ohne gut organisierte, tiefe Wissensstrukturen gibt es nichts, <em>was</em> transferiert werden könnte.</p>
 <p>Transfer ist das eigentliche Versprechen von Hochschulbildung: Studierende sollen Gelerntes in Situationen anwenden können, die sie im Studium nie gesehen haben. Wenn Outsourcing die Schemabildung verhindert, wird genau dieses Versprechen gebrochen.</p>
-</section><section id="schein-kompetenz" class="level4"><h4 class="anchored" data-anchor-id="schein-kompetenz">Schein-Kompetenz</h4>
+</section>
+<section id="schein-kompetenz" class="level4">
+<h4 class="anchored" data-anchor-id="schein-kompetenz">Schein-Kompetenz</h4>
 <p>Studierende produzieren Texte mit allen Oberflächenmerkmalen akademischer Arbeit (Hedging, Zitationen, Fachvokabular), ohne die zugrundeliegende intellektuelle Arbeit. Das Phänomen ist nicht neu: Studierende haben schon vor KI mit Copy-Paste, strategischem Zusammenfassen und oberflächlichem Paraphrasieren akademische Fassaden errichtet. KI macht es nur einfacher und die Fassade überzeugender. Die kognitionspsychologische Vorhersage: Schein-Kompetenz wird tückischer als strategisches Abkürzen, weil sie zur <strong>Selbsttäuschung</strong> werden kann. Das rekonstruktive Gedächtnis kann plausible Erinnerungen an einen Denkprozess erzeugen, der nie stattfand. Ob und wie oft dieses Risiko tatsächlich eintritt, wird die empirische Forschung zeigen müssen. Aber der Mechanismus (rekonstruktives Gedächtnis + oberflächliche Verarbeitung) ist gut belegt und legt nahe, dass das Risiko real ist.</p>
-</section><section id="the-beach-not-the-ant" class="level4"><h4 class="anchored" data-anchor-id="the-beach-not-the-ant">“The Beach, Not the Ant”</h4>
+</section>
+<section id="the-beach-not-the-ant" class="level4">
+<h4 class="anchored" data-anchor-id="the-beach-not-the-ant">“The Beach, Not the Ant”</h4>
 <blockquote class="blockquote">
 <p>Die Lernumgebung bestimmt das Ergebnis mehr als die Motivation der Studierenden.</p>
 </blockquote>
@@ -947,7 +994,9 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <p>Übertragen auf Lernen: Wenn Studierende den einfachsten Weg nehmen (KI das Denken übernehmen lassen), ist das keine Charakterschwäche. Es ist <strong>rationales Verhalten</strong> in einer Umgebung, die diesen Weg ermöglicht.</p>
 <p>Die richtige Frage ist nicht <em>“Wie verhindern wir, dass Studierende schummeln?”</em> sondern <strong>“Wie gestalten wir Umgebungen, in denen produktive Anstrengung der natürliche Weg ist?”</strong></p>
 <p>Herbert Simon nannte das zugrundeliegende Prinzip <strong>Bounded Rationality</strong> (begrenzte Rationalität): Menschen treffen Entscheidungen nicht durch Optimierung aller Möglichkeiten, sondern indem sie die erste akzeptable Lösung wählen (<em>Satisficing</em>). Wenn die Lernumgebung eine akzeptable Lösung ohne kognitive Anstrengung zulässt, werden begrenzt rationale Studierende diese Lösung wählen. Die Konsequenz für die Aufgabengestaltung: Wir müssen Aufgaben so entwerfen, dass die “befriedigende” Lösung die kognitive Anstrengung <em>einschliesst</em>, nicht umgeht.</p>
-</section><section id="ungleiche-wirkung" class="level4"><h4 class="anchored" data-anchor-id="ungleiche-wirkung">Ungleiche Wirkung</h4>
+</section>
+<section id="ungleiche-wirkung" class="level4">
+<h4 class="anchored" data-anchor-id="ungleiche-wirkung">Ungleiche Wirkung</h4>
 <p>Der <strong>Expertise Reversal Effect</strong> hat eine direkte Konsequenz für die Gerechtigkeit: Wenn das, was Novizen hilft, sich von dem unterscheidet, was Experten hilft, dann schadet unstrukturierter KI-Einsatz Studierenden mit schwächerem Vorwissen <em>überproportional</em>. Das ist keine empirische Spekulation, sondern eine logische Folge der Theorie, die wir bereits besprochen haben:</p>
 <ul>
 <li>Stärkere Studierende haben kompensatorisches Vorwissen und können KI-Outputs besser einordnen</li>
@@ -957,13 +1006,13 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <p>Die empirische Evidenzbasis zu KI-spezifischen ungleichen Wirkungen wächst, und die Richtung ist konsistent mit dem “digitalen Matthäus-Effekt” aus der Bildungstechnologie-Forschung <span class="citation" data-cites="reichFailureDisruptWhy2020">(<a href="#ref-reichFailureDisruptWhy2020" role="doc-biblioref">Reich 2020</a>)</span>: Technologie ohne starke pädagogische Rahmung verstärkt bestehende Unterschiede.</p>
 <p>Was lässt sich dagegen tun?</p>
 <ul>
-<li>
-<strong>Differenziertes Scaffolding in der Versuch-Phase</strong>: Versuch-dann-Prüfe setzt voraus, dass Studierende genug Vorwissen haben, um einen sinnvollen Versuch zu generieren. Für Studierende mit schwachem Vorwissen kann es nötig sein, <em>vor</em> dem eigenen Versuch ein ausgearbeitetes Beispiel zu studieren (der <strong>Worked Example Effect</strong> aus der Cognitive Load Theory). Der nächste Schritt wäre ein teilweise bearbeitetes Problem zum Vervollständigen (Completion Problem), bevor der freie Versuch möglich wird</li>
-<li>
-<strong>Strategische Paarung in der Prüfe-Phase</strong>: Bewusste Zusammensetzung von Tandems, die unterschiedliche Stärken einbringen, damit die Vergleichsphase für alle informativ ist</li>
-<li>
-<strong>Sprachliche Zugänglichkeit beachten</strong>: KI-Tools funktionieren in verschiedenen Sprachen unterschiedlich gut. Für nicht-muttersprachliche Studierende kann die Sprachbarriere die ohnehin schwächere Ausgangsposition verschärfen</li>
-</ul></section><section id="was-uns-die-geschichte-der-bildungstechnologie-lehrt" class="level4"><h4 class="anchored" data-anchor-id="was-uns-die-geschichte-der-bildungstechnologie-lehrt">Was uns die Geschichte der Bildungstechnologie lehrt</h4>
+<li><strong>Differenziertes Scaffolding in der Versuch-Phase</strong>: Versuch-dann-Prüfe setzt voraus, dass Studierende genug Vorwissen haben, um einen sinnvollen Versuch zu generieren. Für Studierende mit schwachem Vorwissen kann es nötig sein, <em>vor</em> dem eigenen Versuch ein ausgearbeitetes Beispiel zu studieren (der <strong>Worked Example Effect</strong> aus der Cognitive Load Theory). Der nächste Schritt wäre ein teilweise bearbeitetes Problem zum Vervollständigen (Completion Problem), bevor der freie Versuch möglich wird</li>
+<li><strong>Strategische Paarung in der Prüfe-Phase</strong>: Bewusste Zusammensetzung von Tandems, die unterschiedliche Stärken einbringen, damit die Vergleichsphase für alle informativ ist</li>
+<li><strong>Sprachliche Zugänglichkeit beachten</strong>: KI-Tools funktionieren in verschiedenen Sprachen unterschiedlich gut. Für nicht-muttersprachliche Studierende kann die Sprachbarriere die ohnehin schwächere Ausgangsposition verschärfen</li>
+</ul>
+</section>
+<section id="was-uns-die-geschichte-der-bildungstechnologie-lehrt" class="level4">
+<h4 class="anchored" data-anchor-id="was-uns-die-geschichte-der-bildungstechnologie-lehrt">Was uns die Geschichte der Bildungstechnologie lehrt</h4>
 <p>Die Herausforderungen, die wir hier beschreiben (kognitives Outsourcing, Schein-Kompetenz, Gerechtigkeitslücken), sind nicht neu. Sie sind die jüngste Ausprägung eines wiederkehrenden Musters: Jede Welle von Bildungstechnologie wurde von Transformationsversprechen begleitet und dann von bestehenden Praktiken domestiziert.</p>
 <p>Computer in Schulen sollten in den 1980er Jahren das Lernen revolutionieren. Intelligente Tutoring-Systeme zeigten in den 1990er Jahren vielversprechende Ergebnisse in kontrollierten Studien, scheiterten aber an der Skalierung. MOOCs versprachen 2012 den Zugang zu Bildung zu demokratisieren und produzierten stattdessen Matthäus-Effekte <span class="citation" data-cites="reichFailureDisruptWhy2020">(<a href="#ref-reichFailureDisruptWhy2020" role="doc-biblioref">Reich 2020</a>)</span>. Learning Management Systeme wurden zu digitalen Aktenschränken.</p>
 <p>Dieses Muster ist kein Scheitern, sondern die Art, wie Institutionen neue Werkzeuge sinnvoll integrieren <span class="citation" data-cites="reichFailureDisruptWhy2020">(<a href="#ref-reichFailureDisruptWhy2020" role="doc-biblioref">Reich 2020</a>)</span>. Die angemessene Reaktion auf KI ist weder unkritische Begeisterung noch pauschale Ablehnung, sondern informierte, kontextbezogene Integration, genau das, was diese Leitfragen ermöglichen sollen.</p>
@@ -972,7 +1021,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 </div>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -981,7 +1030,7 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Ein praktisches Werkzeug für die Aufgabengestaltung:</p>
 <table class="caption-top table">
@@ -989,10 +1038,12 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 <col style="width: 41%">
 <col style="width: 58%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th>Frage</th>
 <th>Ergebnis</th>
-</tr></thead>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
 <td>1. Geht es primär ums <strong>Lernen</strong>?</td>
@@ -1021,19 +1072,16 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 </div>
 </div>
 <div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
-<section id="für-das-selbststudium" class="level3"><h3 class="anchored" data-anchor-id="für-das-selbststudium">Für das Selbststudium</h3>
+<section id="für-das-selbststudium" class="level3">
+<h3 class="anchored" data-anchor-id="für-das-selbststudium">Für das Selbststudium</h3>
 <ul>
-<li>
-<a href="../01-lernen-verstehen/arbeitsgedaechtnis/">Arbeitsgedächtnis und Instruktion</a>. Die vier Modelle des Arbeitsgedächtnisses und was sie für Lehrdesign bedeuten</li>
-<li>
-<a href="../01-lernen-verstehen/gedaechtnis-und-lernen/">Gedächtnis und Lernen</a>. Rekonstruktives Gedächtnis, Schemata, und warum Abruf Lernen erzeugt</li>
-<li>
-<a href="../01-lernen-verstehen/kompetenz-erwerben/">Wie man Kompetenzen erwirbt</a>. Wissenschaftliche Grundlagen der Expertise-Entwicklung</li>
-<li>
-<a href="../resources/produktive-anstrengung/">Produktive Anstrengung durch Design</a>. Lernumgebungen gestalten, die Anstrengung zum natürlichen Weg machen</li>
-<li>
-<a href="https://umesko.substack.com/p/the-curious-case-of-transfer-of-learning">The Curious Case of Transfer of Learning</a>. Warum tiefes Wissen die Voraussetzung für Wissenstransfer ist (Shrestha, nach Haskell)</li>
-</ul></section>
+<li><a href="../01-lernen-verstehen/arbeitsgedaechtnis/">Arbeitsgedächtnis und Instruktion</a>. Die vier Modelle des Arbeitsgedächtnisses und was sie für Lehrdesign bedeuten</li>
+<li><a href="../01-lernen-verstehen/gedaechtnis-und-lernen/">Gedächtnis und Lernen</a>. Rekonstruktives Gedächtnis, Schemata, und warum Abruf Lernen erzeugt</li>
+<li><a href="../01-lernen-verstehen/kompetenz-erwerben/">Wie man Kompetenzen erwirbt</a>. Wissenschaftliche Grundlagen der Expertise-Entwicklung</li>
+<li><a href="../resources/produktive-anstrengung/">Produktive Anstrengung durch Design</a>. Lernumgebungen gestalten, die Anstrengung zum natürlichen Weg machen</li>
+<li><a href="https://umesko.substack.com/p/the-curious-case-of-transfer-of-learning">The Curious Case of Transfer of Learning</a>. Warum tiefes Wissen die Voraussetzung für Wissenstransfer ist (Shrestha, nach Haskell)</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
@@ -1041,14 +1089,15 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Literatur</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Literatur</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-bjorkMakingThingsHard2011" class="csl-entry" role="listitem">
-Bjork, Elizabeth Ligon, und Robert A. Bjork. 2011. <span>„Making Things Hard on Yourself, but in a Good Way: <span>Creating</span> Desirable Difficulties to Enhance Learning“</span>. In <em>Psychology and the Real World: <span>Essays</span> Illustrating Fundamental Contributions to Society</em>, 56–64. New York, NY, US: Worth Publishers.
+Bjork, Elizabeth Ligon, und Robert A. Bjork. 2011. <span>„Making Things Hard on Yourself, but in a Good Way: <span>Creating</span> Desirable Difficulties to Enhance Learning“</span>. In <em>Psychology and the Real World: <span>Essays</span> Illustrating Fundamental Contributions to Society</em>. Worth Publishers.
 </div>
 <div id="ref-reichFailureDisruptWhy2020" class="csl-entry" role="listitem">
-Reich, Justin. 2020. <em>Failure to <span>Disrupt</span>: <span>Why Technology Alone Can</span>’t <span>Transform Education</span></em>. Cambridge London: Harvard University Press.
+Reich, Justin. 2020. <em>Failure to <span>Disrupt</span>: <span>Why Technology Alone Can</span>’t <span>Transform Education</span></em>. Harvard University Press.
 </div>
-</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
     const anchorJS = new window.AnchorJS();
@@ -1454,7 +1503,9 @@ Reich, Justin. 2020. <em>Failure to <span>Disrupt</span>: <span>Why Technology A
       }
     }
   });
-  </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
       <a href="../02-ki-und-lernen/5-leitfragen/index.html" class="pagination-link" aria-label="Die 5 Leitfragen zur Aufgabengestaltung">
@@ -1463,6 +1514,7 @@ Reich, Justin. 2020. <em>Failure to <span>Disrupt</span>: <span>Why Technology A
   </div>
 </nav>
 </div> <!-- /content -->
+
 
 
 

@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Ablauf – KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -35,19 +38,18 @@ ul.task-list li input[type="checkbox"] {
 <link href="..//assets/robot.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet">
@@ -90,40 +92,28 @@ ul.task-list li input[type="checkbox"] {
   });
 </script>
 <style>
-div.callout-pair.callout {
+div.callout-individual.callout {
   border-left-color: #9A4665;
 }
-div.callout-pair.callout-style-default > .callout-header {
+div.callout-individual.callout-style-default > .callout-header {
   background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f500';
+  content: '\f007';
   background-image: none;
 }
-div.callout-pro-tip.callout {
-  border-left-color: #D4A03E;
+div.callout-facilitator.callout {
+  border-left-color: #333333;
 }
-div.callout-pro-tip.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
+div.callout-facilitator.callout-style-default > .callout-header {
+  background-color: rgba(51, 51, 51, 0.13);
 }
-div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
+div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\e2ca';
-  background-image: none;
-}
-div.callout-group.callout {
-  border-left-color: #9A4665;
-}
-div.callout-group.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f0c0';
+  content: '\f46d';
   background-image: none;
 }
 div.callout-active-processing.callout {
@@ -150,40 +140,40 @@ div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-n
   content: '\f518';
   background-image: none;
 }
-div.callout-agent-potential.callout {
-  border-left-color: #9A4665;
+div.callout-pro-tip.callout {
+  border-left-color: #D4A03E;
 }
-div.callout-agent-potential.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
+div.callout-pro-tip.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
 }
-div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
+div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f544';
+  content: '\e2ca';
   background-image: none;
 }
-div.callout-individual.callout {
+div.callout-pair.callout {
   border-left-color: #9A4665;
 }
-div.callout-individual.callout-style-default > .callout-header {
+div.callout-pair.callout-style-default > .callout-header {
   background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
+div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f007';
+  content: '\f500';
   background-image: none;
 }
-div.callout-facilitator.callout {
-  border-left-color: #333333;
+div.callout-group.callout {
+  border-left-color: #9A4665;
 }
-div.callout-facilitator.callout-style-default > .callout-header {
-  background-color: rgba(51, 51, 51, 0.13);
+div.callout-group.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
+div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f46d';
+  content: '\f0c0';
   background-image: none;
 }
 div.callout-reflect.callout {
@@ -196,6 +186,18 @@ div.callout-reflect .callout-toggle::before {  background-image: url('data:image
 div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f0eb';
+  background-image: none;
+}
+div.callout-agent-potential.callout {
+  border-left-color: #9A4665;
+}
+div.callout-agent-potential.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f544';
   background-image: none;
 }
 </style>
@@ -355,7 +357,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
     <h2 id="toc-title">Auf dieser Seite</h2>
    
   <ul>
-  <li><a href="#workshop-ablauf-ki-in-der-lehre-intermediate-3-stunden" id="toc-workshop-ablauf-ki-in-der-lehre-intermediate-3-stunden" class="nav-link active" data-scroll-target="#workshop-ablauf-ki-in-der-lehre-intermediate-3-stunden">Workshop-Ablauf: KI in der Lehre: Intermediate (3 Stunden)</a></li>
+  <li><a href="#workshop-ablauf-ki-in-der-lehre-intermediate-4-stunden" id="toc-workshop-ablauf-ki-in-der-lehre-intermediate-4-stunden" class="nav-link active" data-scroll-target="#workshop-ablauf-ki-in-der-lehre-intermediate-4-stunden">Workshop-Ablauf: KI in der Lehre: Intermediate (4 Stunden)</a></li>
   <li><a href="#lernziele" id="toc-lernziele" class="nav-link" data-scroll-target="#lernziele">Lernziele</a></li>
   </ul>
 </nav>
@@ -382,8 +384,8 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </header>
 
 
-<section id="workshop-ablauf-ki-in-der-lehre-intermediate-3-stunden" class="level2">
-<h2 class="anchored" data-anchor-id="workshop-ablauf-ki-in-der-lehre-intermediate-3-stunden">Workshop-Ablauf: KI in der Lehre: Intermediate (3 Stunden)</h2>
+<section id="workshop-ablauf-ki-in-der-lehre-intermediate-4-stunden" class="level2">
+<h2 class="anchored" data-anchor-id="workshop-ablauf-ki-in-der-lehre-intermediate-4-stunden">Workshop-Ablauf: KI in der Lehre: Intermediate (4 Stunden)</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -394,79 +396,84 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>09:00 - 09:05</strong></td>
+<td><strong>13:00 - 13:15</strong></td>
 <td><strong>Einstieg</strong></td>
 <td></td>
 </tr>
 <tr class="even">
 <td></td>
 <td><a href="../workshop/einstieg/index.html">Generierungsaktivität</a></td>
-<td>5 min</td>
+<td>15 min</td>
 </tr>
 <tr class="odd">
-<td><strong>09:05 - 09:50</strong></td>
+<td><strong>13:15 - 14:05</strong></td>
 <td><strong>Teil 1: Lernen verstehen</strong></td>
-<td></td>
+<td>50 min</td>
 </tr>
 <tr class="even">
 <td></td>
 <td><a href="../01-lernen-verstehen/index.html">Wie Menschen lernen</a></td>
-<td>45 min</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td><strong>09:50 - 10:05</strong></td>
+<td></td>
+<td>Fallstudien-Analyse</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><strong>14:05 - 14:20</strong></td>
 <td><em>Pause</em></td>
 <td>15 min</td>
 </tr>
-<tr class="even">
-<td><strong>10:05 - 10:10</strong></td>
-<td><strong>Gedächtnis-Aktivierung</strong> (Übergang)</td>
-<td></td>
-</tr>
 <tr class="odd">
-<td></td>
-<td>Abrufpraxis: 3 Konzepte ohne Notizen</td>
-<td>5 min</td>
+<td><strong>14:20 - 15:20</strong></td>
+<td><strong>Teil 2: KI &amp; Lernen</strong></td>
+<td>60 min</td>
 </tr>
 <tr class="even">
-<td><strong>10:10 - 10:40</strong></td>
-<td><strong>Teil 2: KI &amp; Lernen</strong></td>
+<td></td>
+<td>Gedächtnis-Aktivierung: 3 Konzepte ohne Notizen</td>
 <td></td>
 </tr>
 <tr class="odd">
 <td></td>
 <td><a href="../02-ki-und-lernen/index.html">Was bedeutet das für KI?</a></td>
-<td>30 min</td>
+<td></td>
 </tr>
 <tr class="even">
-<td><strong>10:40 - 10:50</strong></td>
+<td><strong>15:20 - 15:30</strong></td>
 <td><em>Flexible Zeit</em></td>
 <td>10 min</td>
 </tr>
 <tr class="odd">
-<td><strong>10:50 - 11:25</strong></td>
-<td><strong>Teil 3: Vom Wissen zum Handeln</strong></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td><a href="../03-praxis/index.html">Aufgaben analysieren &amp; Peer-Diagnose</a></td>
-<td>35 min</td>
-</tr>
-<tr class="odd">
-<td><strong>11:25 - 11:45</strong></td>
-<td><em>Flexible Zeit</em></td>
+<td><strong>15:30 - 15:50</strong></td>
+<td><em>Pause</em></td>
 <td>20 min</td>
 </tr>
 <tr class="even">
-<td><strong>11:45 - 12:00</strong></td>
-<td><strong>Transfer &amp; Abschluss</strong></td>
+<td><strong>15:50 - 16:30</strong></td>
+<td><strong>Teil 3: Vom Wissen zum Handeln</strong></td>
 <td></td>
 </tr>
 <tr class="odd">
 <td></td>
+<td><a href="../03-praxis/index.html">Aufgaben analysieren &amp; Peer-Diagnose</a></td>
+<td>40 min</td>
+</tr>
+<tr class="even">
+<td><strong>16:30 - 16:40</strong></td>
+<td><em>Flexible Zeit</em></td>
+<td>10 min</td>
+</tr>
+<tr class="odd">
+<td><strong>16:40 - 17:00</strong></td>
+<td><strong>Transfer &amp; Abschluss</strong></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
 <td><a href="../workshop/diskussion/index.html">Umsetzung &amp; nächste Schritte</a></td>
-<td>15 min</td>
+<td>20 min</td>
 </tr>
 </tbody>
 </table>

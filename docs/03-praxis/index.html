@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Vom Wissen zum Handeln – KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -34,19 +37,18 @@ ul.task-list li input[type="checkbox"] {
 <link href="..//assets/robot.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -88,66 +90,6 @@ ul.task-list li input[type="checkbox"] {
   });
 </script>
 <style>
-div.callout-reflect.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-reflect.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-reflect .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f0eb';
-  background-image: none;
-}
-div.callout-active-processing.callout {
-  border-left-color: #9A4665;
-}
-div.callout-active-processing.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f044';
-  background-image: none;
-}
-div.callout-pro-tip.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-pro-tip.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\e2ca';
-  background-image: none;
-}
-div.callout-pair.callout {
-  border-left-color: #9A4665;
-}
-div.callout-pair.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f500';
-  background-image: none;
-}
-div.callout-facilitator.callout {
-  border-left-color: #333333;
-}
-div.callout-facilitator.callout-style-default > .callout-header {
-  background-color: rgba(51, 51, 51, 0.13);
-}
-div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f46d';
-  background-image: none;
-}
 div.callout-individual.callout {
   border-left-color: #9A4665;
 }
@@ -158,18 +100,6 @@ div.callout-individual .callout-toggle::before {  background-image: url('data:im
 div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f007';
-  background-image: none;
-}
-div.callout-nachlesen.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-nachlesen.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f518';
   background-image: none;
 }
 div.callout-group.callout {
@@ -184,6 +114,54 @@ div.callout-group.callout-style-default .callout-icon::before, div.callout-group
   content: '\f0c0';
   background-image: none;
 }
+div.callout-nachlesen.callout {
+  border-left-color: #D4A03E;
+}
+div.callout-nachlesen.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
+}
+div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f518';
+  background-image: none;
+}
+div.callout-active-processing.callout {
+  border-left-color: #9A4665;
+}
+div.callout-active-processing.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f044';
+  background-image: none;
+}
+div.callout-reflect.callout {
+  border-left-color: #D4A03E;
+}
+div.callout-reflect.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
+}
+div.callout-reflect .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f0eb';
+  background-image: none;
+}
+div.callout-facilitator.callout {
+  border-left-color: #333333;
+}
+div.callout-facilitator.callout-style-default > .callout-header {
+  background-color: rgba(51, 51, 51, 0.13);
+}
+div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f46d';
+  background-image: none;
+}
 div.callout-agent-potential.callout {
   border-left-color: #9A4665;
 }
@@ -194,6 +172,30 @@ div.callout-agent-potential .callout-toggle::before {  background-image: url('da
 div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f544';
+  background-image: none;
+}
+div.callout-pair.callout {
+  border-left-color: #9A4665;
+}
+div.callout-pair.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f500';
+  background-image: none;
+}
+div.callout-pro-tip.callout {
+  border-left-color: #D4A03E;
+}
+div.callout-pro-tip.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
+}
+div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\e2ca';
   background-image: none;
 }
 </style>
@@ -346,11 +348,11 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
     <h2 id="toc-title">Auf dieser Seite</h2>
    
   <ul>
-  <li><a href="#aufgaben-analyse-mit-peer-diagnose-33-min" id="toc-aufgaben-analyse-mit-peer-diagnose-33-min" class="nav-link active" data-scroll-target="#aufgaben-analyse-mit-peer-diagnose-33-min">Aufgaben-Analyse mit Peer-Diagnose (33 Min)</a>
+  <li><a href="#aufgaben-analyse-mit-peer-diagnose-37-min" id="toc-aufgaben-analyse-mit-peer-diagnose-37-min" class="nav-link active" data-scroll-target="#aufgaben-analyse-mit-peer-diagnose-37-min">Aufgaben-Analyse mit Peer-Diagnose (37 Min)</a>
   <ul class="collapse">
   <li><a href="#think-phase-10-min" id="toc-think-phase-10-min" class="nav-link" data-scroll-target="#think-phase-10-min">THINK Phase (10 Min)</a></li>
-  <li><a href="#pair-phase-advocatus-diaboli-12-min" id="toc-pair-phase-advocatus-diaboli-12-min" class="nav-link" data-scroll-target="#pair-phase-advocatus-diaboli-12-min">PAIR Phase: Advocatus Diaboli (12 Min)</a></li>
-  <li><a href="#share-phase-5-min" id="toc-share-phase-5-min" class="nav-link" data-scroll-target="#share-phase-5-min">SHARE Phase (5 Min)</a></li>
+  <li><a href="#pair-phase-advocatus-diaboli-14-min" id="toc-pair-phase-advocatus-diaboli-14-min" class="nav-link" data-scroll-target="#pair-phase-advocatus-diaboli-14-min">PAIR Phase: Advocatus Diaboli (14 Min)</a></li>
+  <li><a href="#share-phase-7-min" id="toc-share-phase-7-min" class="nav-link" data-scroll-target="#share-phase-7-min">SHARE Phase (7 Min)</a></li>
   <li><a href="#konsolidierung-5-min" id="toc-konsolidierung-5-min" class="nav-link" data-scroll-target="#konsolidierung-5-min">Konsolidierung (5 Min)</a></li>
   </ul></li>
   <li><a href="#ressourcen" id="toc-ressourcen" class="nav-link" data-scroll-target="#ressourcen">Ressourcen</a>
@@ -390,7 +392,7 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Praxis: Aufgaben analysieren &amp; Peer-Diagnose (35 Min)
+<span class="screen-reader-only">Active-processing</span>Praxis: Aufgaben analysieren &amp; Peer-Diagnose (40 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -404,7 +406,7 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Gedächtnis-Aktivierung (2 Min)
+<span class="screen-reader-only">Active-processing</span>Gedächtnis-Aktivierung (3 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -420,15 +422,15 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 <p>Vergleiche dann mit den <a href="../02-ki-und-lernen/5-leitfragen/">5 Leitfragen</a>. Wo sind die grössten Unterschiede zwischen deiner Version und dem Original? Genau diese Stellen sind die produktivsten Lernmomente.</p>
 </div>
 </div>
-<section id="aufgaben-analyse-mit-peer-diagnose-33-min" class="level2">
-<h2 class="anchored" data-anchor-id="aufgaben-analyse-mit-peer-diagnose-33-min">Aufgaben-Analyse mit Peer-Diagnose (33 Min)</h2>
+<section id="aufgaben-analyse-mit-peer-diagnose-37-min" class="level2">
+<h2 class="anchored" data-anchor-id="aufgaben-analyse-mit-peer-diagnose-37-min">Aufgaben-Analyse mit Peer-Diagnose (37 Min)</h2>
 <div class="callout callout-style-default callout-facilitator callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Facilitator</span>Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (33 Min)
+<span class="screen-reader-only">Facilitator</span>Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (37 Min)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -500,8 +502,8 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 </div>
 </div>
 </section>
-<section id="pair-phase-advocatus-diaboli-12-min" class="level3">
-<h3 class="anchored" data-anchor-id="pair-phase-advocatus-diaboli-12-min">PAIR Phase: Advocatus Diaboli (12 Min)</h3>
+<section id="pair-phase-advocatus-diaboli-14-min" class="level3">
+<h3 class="anchored" data-anchor-id="pair-phase-advocatus-diaboli-14-min">PAIR Phase: Advocatus Diaboli (14 Min)</h3>
 <div class="callout callout-style-default callout-pair callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -512,19 +514,19 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Person A stellt vor (2–3 Min):</strong> Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung.</p>
-<p><strong>Person B als Advocatus Diaboli (2–3 Min):</strong> Fordere die Analyse heraus:</p>
+<p><strong>Person A stellt vor (3 Min):</strong> Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung.</p>
+<p><strong>Person B als Advocatus Diaboli (3 Min):</strong> Fordere die Analyse heraus:</p>
 <ol type="1">
 <li><em>“Könnte eine Studierende nach deiner Änderung das Denken immer noch an die KI delegieren? Wie?”</em></li>
 <li><em>“Welche der 3 Diagnose-Fragen würde die Studierende nach deiner Änderung bestehen, und welche nicht?”</em></li>
 </ol>
-<p><strong>Rollen tauschen (4–6 Min).</strong></p>
+<p><strong>Rollen tauschen (6 Min).</strong></p>
 <p><strong>Gemeinsam (2 Min):</strong> Formuliert einen <strong>1-Satz-Redesign</strong> pro Aufgabe: die wichtigste Änderung in einem Satz.</p>
 </div>
 </div>
 </section>
-<section id="share-phase-5-min" class="level3">
-<h3 class="anchored" data-anchor-id="share-phase-5-min">SHARE Phase (5 Min)</h3>
+<section id="share-phase-7-min" class="level3">
+<h3 class="anchored" data-anchor-id="share-phase-7-min">SHARE Phase (7 Min)</h3>
 <ul>
 <li>2–3 Beispiele im Plenum vorstellen</li>
 <li>Welche <strong>Muster</strong> tauchen über verschiedene Disziplinen und Aufgabentypen hinweg auf?</li>
@@ -540,13 +542,13 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Individual</span>Was nehme ich mit?
+<span class="screen-reader-only">Individual</span>Was nehme ich für meine Aufgabe mit?
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <p>Schreibe auf:</p>
 <ol type="1">
-<li><strong>Welche eine Änderung</strong> setze ich als erstes um? (Nicht “ich denke darüber nach”, sondern “bei Aufgabe X baue ich Phase Y ein.”)</li>
+<li><strong>Welche eine Änderung</strong> an meiner Aufgabe setze ich als erstes um? (Nicht “ich denke darüber nach”, sondern “bei Aufgabe X baue ich Phase Y ein.”)</li>
 <li><strong>Welches Konzept</strong> aus dem Workshop hat meine Haltung zu KI in der Lehre am meisten verändert?</li>
 </ol>
 <p><em>Diese Notiz nimmst du mit. Sie ist dein Umsetzungsplan.</em></p>
@@ -599,7 +601,7 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
 </section>
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

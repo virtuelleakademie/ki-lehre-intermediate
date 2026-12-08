@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Fallstudien: KI-Integration in der Lehre – KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -35,19 +38,18 @@ ul.task-list li input[type="checkbox"] {
 <link href="../..//assets/robot.png" rel="icon" type="image/png">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -89,28 +91,16 @@ ul.task-list li input[type="checkbox"] {
   });
 </script>
 <style>
-div.callout-group.callout {
-  border-left-color: #9A4665;
+div.callout-nachlesen.callout {
+  border-left-color: #D4A03E;
 }
-div.callout-group.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
+div.callout-nachlesen.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
 }
-div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f0c0';
-  background-image: none;
-}
-div.callout-facilitator.callout {
-  border-left-color: #333333;
-}
-div.callout-facilitator.callout-style-default > .callout-header {
-  background-color: rgba(51, 51, 51, 0.13);
-}
-div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f46d';
+  content: '\f518';
   background-image: none;
 }
 div.callout-pro-tip.callout {
@@ -125,30 +115,6 @@ div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro
   content: '\e2ca';
   background-image: none;
 }
-div.callout-nachlesen.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-nachlesen.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f518';
-  background-image: none;
-}
-div.callout-agent-potential.callout {
-  border-left-color: #9A4665;
-}
-div.callout-agent-potential.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f544';
-  background-image: none;
-}
 div.callout-pair.callout {
   border-left-color: #9A4665;
 }
@@ -161,16 +127,40 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
   content: '\f500';
   background-image: none;
 }
-div.callout-individual.callout {
+div.callout-reflect.callout {
+  border-left-color: #D4A03E;
+}
+div.callout-reflect.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
+}
+div.callout-reflect .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f0eb';
+  background-image: none;
+}
+div.callout-facilitator.callout {
+  border-left-color: #333333;
+}
+div.callout-facilitator.callout-style-default > .callout-header {
+  background-color: rgba(51, 51, 51, 0.13);
+}
+div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f46d';
+  background-image: none;
+}
+div.callout-group.callout {
   border-left-color: #9A4665;
 }
-div.callout-individual.callout-style-default > .callout-header {
+div.callout-group.callout-style-default > .callout-header {
   background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
+div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f007';
+  content: '\f0c0';
   background-image: none;
 }
 div.callout-active-processing.callout {
@@ -185,16 +175,28 @@ div.callout-active-processing.callout-style-default .callout-icon::before, div.c
   content: '\f044';
   background-image: none;
 }
-div.callout-reflect.callout {
-  border-left-color: #D4A03E;
+div.callout-individual.callout {
+  border-left-color: #9A4665;
 }
-div.callout-reflect.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
+div.callout-individual.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-reflect .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
+div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f0eb';
+  content: '\f007';
+  background-image: none;
+}
+div.callout-agent-potential.callout {
+  border-left-color: #9A4665;
+}
+div.callout-agent-potential.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f544';
   background-image: none;
 }
 </style>
@@ -349,22 +351,22 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
    
   <ul>
   <li><a href="#übersicht" id="toc-übersicht" class="nav-link active" data-scroll-target="#übersicht">Übersicht</a></li>
-  <li><a href="#fallstudie-a-einführung-in-die-programmierung" id="toc-fallstudie-a-einführung-in-die-programmierung" class="nav-link" data-scroll-target="#fallstudie-a-einführung-in-die-programmierung">Fallstudie A: Einführung in die Programmierung</a>
+  <li><a href="#fallstudie-a" id="toc-fallstudie-a" class="nav-link" data-scroll-target="#fallstudie-a">Fallstudie A: Einführung in die Programmierung</a>
   <ul class="collapse">
   <li><a href="#szenario-a1-ki-als-problemlöser" id="toc-szenario-a1-ki-als-problemlöser" class="nav-link" data-scroll-target="#szenario-a1-ki-als-problemlöser">Szenario A1: “KI als Problemlöser”</a></li>
   <li><a href="#szenario-a2-ki-als-debugging-partner" id="toc-szenario-a2-ki-als-debugging-partner" class="nav-link" data-scroll-target="#szenario-a2-ki-als-debugging-partner">Szenario A2: “KI als Debugging-Partner”</a></li>
   </ul></li>
-  <li><a href="#fallstudie-b-projektmanagement-leistungskontext" id="toc-fallstudie-b-projektmanagement-leistungskontext" class="nav-link" data-scroll-target="#fallstudie-b-projektmanagement-leistungskontext">Fallstudie B: Projektmanagement (Leistungskontext)</a>
+  <li><a href="#fallstudie-b" id="toc-fallstudie-b" class="nav-link" data-scroll-target="#fallstudie-b">Fallstudie B: Projektmanagement (Leistungskontext)</a>
   <ul class="collapse">
   <li><a href="#szenario-b1-ki-verbot-im-berufsalltag" id="toc-szenario-b1-ki-verbot-im-berufsalltag" class="nav-link" data-scroll-target="#szenario-b1-ki-verbot-im-berufsalltag">Szenario B1: “KI-Verbot im Berufsalltag”</a></li>
   <li><a href="#szenario-b2-ki-als-professionelles-werkzeug" id="toc-szenario-b2-ki-als-professionelles-werkzeug" class="nav-link" data-scroll-target="#szenario-b2-ki-als-professionelles-werkzeug">Szenario B2: “KI als professionelles Werkzeug”</a></li>
   </ul></li>
-  <li><a href="#fallstudie-c-wissenschaftliches-schreiben" id="toc-fallstudie-c-wissenschaftliches-schreiben" class="nav-link" data-scroll-target="#fallstudie-c-wissenschaftliches-schreiben">Fallstudie C: Wissenschaftliches Schreiben</a>
+  <li><a href="#fallstudie-c" id="toc-fallstudie-c" class="nav-link" data-scroll-target="#fallstudie-c">Fallstudie C: Wissenschaftliches Schreiben</a>
   <ul class="collapse">
   <li><a href="#szenario-c1-ki-gestütztes-schreiben" id="toc-szenario-c1-ki-gestütztes-schreiben" class="nav-link" data-scroll-target="#szenario-c1-ki-gestütztes-schreiben">Szenario C1: “KI-gestütztes Schreiben”</a></li>
   <li><a href="#szenario-c2-denken-vor-dem-schreiben" id="toc-szenario-c2-denken-vor-dem-schreiben" class="nav-link" data-scroll-target="#szenario-c2-denken-vor-dem-schreiben">Szenario C2: “Denken vor dem Schreiben”</a></li>
   </ul></li>
-  <li><a href="#fallstudie-d-medizinische-fallanalyse" id="toc-fallstudie-d-medizinische-fallanalyse" class="nav-link" data-scroll-target="#fallstudie-d-medizinische-fallanalyse">Fallstudie D: Medizinische Fallanalyse</a>
+  <li><a href="#fallstudie-d" id="toc-fallstudie-d" class="nav-link" data-scroll-target="#fallstudie-d">Fallstudie D: Medizinische Fallanalyse</a>
   <ul class="collapse">
   <li><a href="#szenario-d1-ki-als-diagnose-assistent" id="toc-szenario-d1-ki-als-diagnose-assistent" class="nav-link" data-scroll-target="#szenario-d1-ki-als-diagnose-assistent">Szenario D1: “KI als Diagnose-Assistent”</a></li>
   <li><a href="#szenario-d2-hypothese-vor-konsultation" id="toc-szenario-d2-hypothese-vor-konsultation" class="nav-link" data-scroll-target="#szenario-d2-hypothese-vor-konsultation">Szenario D2: “Hypothese vor Konsultation”</a></li>
@@ -404,9 +406,50 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <li><strong>Kognitive Analyse (Teil 1):</strong> Analysiere die Szenarien mit den Konzepten der kognitiven Lernpsychologie (Arbeitsgedächtnis, Schemabildung, Desirable Difficulties, CLT, Expertise Reversal).</li>
 <li><strong>Leitfragen-Analyse (Teil 3):</strong> Analysiere die Szenarien systematisch mit den <a href="../../02-ki-und-lernen/5-leitfragen/">5 Leitfragen</a>.</li>
 </ul>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Fallstudie</th>
+<th>Kontext</th>
+<th>Problematisch</th>
+<th>Effektiv</th>
+<th>Schwerpunkt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#fallstudie-a">A: Programmierung</a></td>
+<td>2. Semester, Hausaufgabe</td>
+<td>A1: KI als Problemlöser</td>
+<td>A2: KI als Debugging-Partner</td>
+<td>Wissenskompilation, zuerst selbst arbeiten</td>
+</tr>
+<tr class="even">
+<td><a href="#fallstudie-b">B: Projektmanagement</a></td>
+<td>Berufsbegleitend, 5+ Jahre Erfahrung</td>
+<td>B1: KI-Verbot im Berufsalltag</td>
+<td>B2: KI als professionelles Werkzeug</td>
+<td>Expertise Reversal, Lern- vs.&nbsp;Leistungskontext</td>
+</tr>
+<tr class="odd">
+<td><a href="#fallstudie-c">C: Wissenschaftliches Schreiben</a></td>
+<td>3. Semester, Seminararbeit</td>
+<td>C1: KI-gestütztes Schreiben</td>
+<td>C2: Denken vor dem Schreiben</td>
+<td>Generierungseffekt, metakognitive Falle</td>
+</tr>
+<tr class="even">
+<td><a href="#fallstudie-d">D: Medizinische Fallanalyse</a></td>
+<td>4. Semester, klinischer Kurs</td>
+<td>D1: KI als Diagnose-Assistent</td>
+<td>D2: Hypothese vor Konsultation</td>
+<td>Vorhersagefehler, klinisches Reasoning</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="fallstudie-a-einführung-in-die-programmierung" class="level2">
-<h2 class="anchored" data-anchor-id="fallstudie-a-einführung-in-die-programmierung">Fallstudie A: Einführung in die Programmierung</h2>
+<section id="fallstudie-a" class="level2">
+<h2 class="anchored" data-anchor-id="fallstudie-a">Fallstudie A: Einführung in die Programmierung</h2>
 <section id="szenario-a1-ki-als-problemlöser" class="level3">
 <h3 class="anchored" data-anchor-id="szenario-a1-ki-als-problemlöser">Szenario A1: “KI als Problemlöser”</h3>
 <p>Eine Dozentin erlaubt Studierenden, ChatGPT für ihre Programmieraufgaben zu nutzen. Die Studierenden beschreiben ihr Problem, erhalten funktionierenden Code, fügen ihn ein, und reichen die Aufgabe ein. Die Abgabequote steigt auf 95%, die Code-Qualität ist hoch.</p>
@@ -436,6 +479,23 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <li><strong>Expertise-Entwicklung:</strong> Was passiert mit der Schemabildung in beiden Fällen?</li>
 </ul>
 <p><strong>Euer Ergebnis:</strong> Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird in A1 umgangen? (2) Wie stellt A2 diesen Mechanismus wieder her?</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-pro-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Pro-tip</span>Mögliche Antwort: A1 vs.&nbsp;A2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(1)</strong> In A1 wird die <strong>Wissenskompilation</strong> umgangen: Die Studierenden übersetzen ihr Wissen über Syntax und Konzepte nie selbst in lauffähigen Code. Weil der KI-Code auf Anhieb funktioniert, erleben sie auch keine produktive Anstrengung.</p>
+<p><strong>(2)</strong> A2 erzwingt den eigenen Versuch. Beim Schreiben und Scheitern findet die lernrelevante Verarbeitung statt, und die KI erklärt erst danach den Fehler, ohne die Lösung zu liefern. So wird die Diskrepanz zwischen erwartetem und tatsächlichem Verhalten zur Lerngelegenheit.</p>
+</div>
 </div>
 </div>
 </div>
@@ -497,8 +557,8 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 </section>
 </section>
-<section id="fallstudie-b-projektmanagement-leistungskontext" class="level2">
-<h2 class="anchored" data-anchor-id="fallstudie-b-projektmanagement-leistungskontext">Fallstudie B: Projektmanagement (Leistungskontext)</h2>
+<section id="fallstudie-b" class="level2">
+<h2 class="anchored" data-anchor-id="fallstudie-b">Fallstudie B: Projektmanagement (Leistungskontext)</h2>
 <section id="szenario-b1-ki-verbot-im-berufsalltag" class="level3">
 <h3 class="anchored" data-anchor-id="szenario-b1-ki-verbot-im-berufsalltag">Szenario B1: “KI-Verbot im Berufsalltag”</h3>
 <p>Eine Dozentin in einem berufsbegleitenden Studiengang verbietet KI-Nutzung bei allen Aufgaben. In einem Modul zu Projektmanagement müssen erfahrene Projektleiterinnen (5+ Jahre Berufserfahrung) einen Statusbericht für ein reales Projekt von Hand schreiben, inklusive Risikoanalyse. Die Studierenden empfinden die Aufgabe als praxisfern, da sie im Berufsalltag selbstverständlich KI-Tools nutzen.</p>
@@ -528,6 +588,24 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <li><strong>Schemabildung:</strong> Was soll in diesem Modul <em>neu gelernt</em> werden, und was können die Studierenden schon?</li>
 </ul>
 <p><strong>Euer Ergebnis:</strong> Formuliert gemeinsam in 2-3 Sätzen: (1) Warum schadet ein pauschales KI-Verbot in diesem Kontext? (2) Wie differenziert B2 sinnvoll?</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-pro-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Pro-tip</span>Mögliche Antwort: B1 vs.&nbsp;B2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(1)</strong> Erfahrene Projektleiterinnen haben für den Statusbericht längst automatisierte Schemata. Das Verbot erzeugt dort <strong>extrinsische Last</strong> ohne Lerngewinn: Anstrengung, die nur mühsam ist, aber nichts Neues aufbaut. Das ist der <strong>Expertise Reversal Effect</strong>: Was bei Anfängern Lernen fördert (alles selbst produzieren), bindet bei Erfahrenen nur Kapazität. Die pauschale Regel unterscheidet nicht, wo noch Schemata aufgebaut werden.</p>
+<p><strong>(2)</strong> B2 schützt die Risikoanalyse, bei der vertiefte Schemata entstehen sollen und die Anstrengung tatsächlich lernrelevant ist (<strong>produktive Anstrengung</strong>). Die Routine gibt sie an die KI ab (<strong>offloading</strong>). Die frei werdende Kapazität fliesst in die kritische Prüfung des KI-Outputs, die die Studierenden dank ihrer Erfahrung leisten können.</p>
+<p>Hier ist KI-Unterstützung für einen Teil der Aufgabe die richtige Antwort. Entscheidend ist nicht “KI ja oder nein”, sondern welche Teile einer Aufgabe noch Lernen sind.</p>
+</div>
 </div>
 </div>
 </div>
@@ -589,8 +667,8 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 </section>
 </section>
-<section id="fallstudie-c-wissenschaftliches-schreiben" class="level2">
-<h2 class="anchored" data-anchor-id="fallstudie-c-wissenschaftliches-schreiben">Fallstudie C: Wissenschaftliches Schreiben</h2>
+<section id="fallstudie-c" class="level2">
+<h2 class="anchored" data-anchor-id="fallstudie-c">Fallstudie C: Wissenschaftliches Schreiben</h2>
 <section id="szenario-c1-ki-gestütztes-schreiben" class="level3">
 <h3 class="anchored" data-anchor-id="szenario-c1-ki-gestütztes-schreiben">Szenario C1: “KI-gestütztes Schreiben”</h3>
 <p>Ein Dozent empfiehlt Studierenden, ihre Seminararbeit mit KI-Unterstützung zu schreiben. Die Studierenden prompten ChatGPT mit ihrem Thema, überarbeiten den Output, fügen Quellenangaben hinzu und reichen ab. Die Texte sind sprachlich korrekt und gut strukturiert.</p>
@@ -620,6 +698,23 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <li><strong>Expertise-Entwicklung:</strong> Können Studierende im 3. Semester die Qualität eines KI-generierten Texts beurteilen, wenn ihnen die Schemata für wissenschaftliches Argumentieren noch fehlen?</li>
 </ul>
 <p><strong>Euer Ergebnis:</strong> Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird in C1 umgangen? (2) Wie stellt C2 diesen Mechanismus wieder her?</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-pro-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Pro-tip</span>Mögliche Antwort: C1 vs.&nbsp;C2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(1)</strong> C1 umgeht die <strong>lernrelevante Verarbeitung</strong>: Einen fertigen Text zu überarbeiten heisst wiedererkennen und glätten, nicht eigene Argumente entwickeln. Deshalb entstehen keine Argumentationsschemata. Das ist der Trugschluss aus dem <strong>Lernparadox</strong>: “Wenn ich etwas produziere, lerne ich.” Die sprachliche Glätte verstärkt die <strong>metakognitive Falle</strong>: Die Studierenden verwechseln die <strong>Verarbeitungsflüssigkeit</strong> mit eigenem Verständnis. Ohne entsprechende Schemata können sie im 3. Semester die argumentative Qualität des KI-Texts zudem kaum beurteilen.</p>
+<p><strong>(2)</strong> C2 verlegt das eigene Denken vor die KI-Nutzung (Skizze, Erstentwurf ohne KI), sodass die produktive Anstrengung bei den Studierenden bleibt. Die mündliche Präsentation macht das eigene Verständnis überprüfbar. Die KI übernimmt nur Sprachkorrektur und Strukturfeedback, also Teile, die nicht das Kernlernziel sind.</p>
+</div>
 </div>
 </div>
 </div>
@@ -681,8 +776,8 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 </section>
 </section>
-<section id="fallstudie-d-medizinische-fallanalyse" class="level2">
-<h2 class="anchored" data-anchor-id="fallstudie-d-medizinische-fallanalyse">Fallstudie D: Medizinische Fallanalyse</h2>
+<section id="fallstudie-d" class="level2">
+<h2 class="anchored" data-anchor-id="fallstudie-d">Fallstudie D: Medizinische Fallanalyse</h2>
 <section id="szenario-d1-ki-als-diagnose-assistent" class="level3">
 <h3 class="anchored" data-anchor-id="szenario-d1-ki-als-diagnose-assistent">Szenario D1: “KI als Diagnose-Assistent”</h3>
 <p>In einem klinischen Kurs beschreiben Studierende Symptome in einem KI-Chat und erhalten differenzialdiagnostische Vorschläge. Sie wählen die plausibelste Diagnose und dokumentieren sie.</p>
@@ -712,6 +807,23 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <li><strong>Desirable Difficulties:</strong> Welches Szenario bereitet besser auf Situationen vor, in denen <em>keine</em> KI verfügbar ist?</li>
 </ul>
 <p><strong>Euer Ergebnis:</strong> Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird in D1 umgangen? (2) Wie stellt D2 diesen Mechanismus wieder her?</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-pro-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Pro-tip</span>Mögliche Antwort: D1 vs.&nbsp;D2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(1)</strong> D1 umgeht die eigene Hypothesenbildung: Die Studierenden wählen aus KI-Vorschlägen aus, statt selbst eine Differenzialdiagnose zu entwickeln. Damit entfällt die <strong>lernrelevante Verarbeitung</strong>, in der Schemata für klinisches Reasoning entstehen, denn das Verknüpfen von Symptomen, Befunden und Diagnosen erledigt die KI. Ohne solche Schemata sehen die Studierenden später nur die <strong>Oberflächenmerkmale</strong> eines Falls, nicht seine <strong>Tiefenstruktur</strong>, und können ihr Wissen nicht auf neue Fälle <strong>transferieren</strong>.</p>
+<p><strong>(2)</strong> D2 verlangt zuerst eine begründete eigene Differenzialdiagnose (<strong>produktive Anstrengung</strong>). Der Vergleich mit der KI zeigt, wo die eigenen Lücken liegen, und die Frage “Was habe ich übersehen? Warum?” macht sie explizit, sodass das Schema korrigiert wird. Das bereitet auf Situationen ohne KI vor und baut die Kriterien auf, mit denen sich KI-Vorschläge später überhaupt beurteilen lassen.</p>
+</div>
 </div>
 </div>
 </div>
@@ -775,7 +887,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </section>
 <section id="allgemeine-reflexionsfragen" class="level2">
 <h2 class="anchored" data-anchor-id="allgemeine-reflexionsfragen">Allgemeine Reflexionsfragen</h2>
-<p>Nach der Analyse, für die Plenumsrunde:</p>
+<p>Nach der Analyse, zum Weiterdenken:</p>
 <ol type="1">
 <li>Was unterscheidet die effektiven von den ineffektiven Szenarien?</li>
 <li>Gibt es ein gemeinsames <strong>Designprinzip</strong>, das alle effektiven Szenarien teilen?</li>
@@ -786,7 +898,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

@@ -7,15 +7,15 @@
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-067f8ab80d092ae3595f7402c2c9b667.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
-<link href="../../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
-<link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.8.27">
+<link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.32">
 
-  <meta name="author" content="Andrew Ellis">
+  <meta name="author" content="Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween">
   <title>KI in der Lehre: Intermediate – Wie Menschen lernen</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
   <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
     div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -38,7 +41,6 @@
     div.csl-bib-body { }
     div.csl-entry {
       clear: both;
-      margin-bottom: 0em;
     }
     .hanging-indent div.csl-entry {
       margin-left:2em;
@@ -55,7 +57,7 @@
     div.csl-indent {
       margin-left: 2em;
     }  </style>
-  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-8645cd04062b3276e64b5f1197bedf62.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-453b2ddf88a6e850f7730e4edef5ff8e.css">
   <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -162,33 +164,26 @@
     }
   </style>
   <link href="../../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+
   <script src="../../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
   <script src="../../site_libs/viz-1.8.2/viz.js"></script>
+
   <link href="../../site_libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet">
-  <script src="../../site_libs/grViz-binding-1.0.11/grViz.js"></script>
+
+  <script src="../../site_libs/grViz-binding-1.0.12/grViz.js"></script>
+
   <style>
-  div.callout-group.callout {
-    border-left-color: #9A4665;
+  div.callout-facilitator.callout {
+    border-left-color: #333333;
   }
-  div.callout-group.callout-style-default > .callout-header {
-    background-color: rgba(154, 70, 101, 0.13);
+  div.callout-facilitator.callout-style-default > .callout-header {
+    background-color: rgba(51, 51, 51, 0.13);
   }
-  div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+  div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
     font-family: 'Font Awesome 6 Free';
-    content: '\f0c0';
-    background-image: none;
-  }
-  div.callout-nachlesen.callout {
-    border-left-color: #D4A03E;
-  }
-  div.callout-nachlesen.callout-style-default > .callout-header {
-    background-color: rgba(212, 160, 62, 0.13);
-  }
-  div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f518';
+    content: '\f46d';
     background-image: none;
   }
   div.callout-reflect.callout {
@@ -203,18 +198,6 @@
     content: '\f0eb';
     background-image: none;
   }
-  div.callout-agent-potential.callout {
-    border-left-color: #9A4665;
-  }
-  div.callout-agent-potential.callout-style-default > .callout-header {
-    background-color: rgba(154, 70, 101, 0.13);
-  }
-  div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f544';
-    background-image: none;
-  }
   div.callout-individual.callout {
     border-left-color: #9A4665;
   }
@@ -225,6 +208,42 @@
   div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
     font-family: 'Font Awesome 6 Free';
     content: '\f007';
+    background-image: none;
+  }
+  div.callout-group.callout {
+    border-left-color: #9A4665;
+  }
+  div.callout-group.callout-style-default > .callout-header {
+    background-color: rgba(154, 70, 101, 0.13);
+  }
+  div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f0c0';
+    background-image: none;
+  }
+  div.callout-active-processing.callout {
+    border-left-color: #9A4665;
+  }
+  div.callout-active-processing.callout-style-default > .callout-header {
+    background-color: rgba(154, 70, 101, 0.13);
+  }
+  div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f044';
+    background-image: none;
+  }
+  div.callout-agent-potential.callout {
+    border-left-color: #9A4665;
+  }
+  div.callout-agent-potential.callout-style-default > .callout-header {
+    background-color: rgba(154, 70, 101, 0.13);
+  }
+  div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f544';
     background-image: none;
   }
   div.callout-pro-tip.callout {
@@ -239,18 +258,6 @@
     content: '\e2ca';
     background-image: none;
   }
-  div.callout-facilitator.callout {
-    border-left-color: #333333;
-  }
-  div.callout-facilitator.callout-style-default > .callout-header {
-    background-color: rgba(51, 51, 51, 0.13);
-  }
-  div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f46d';
-    background-image: none;
-  }
   div.callout-pair.callout {
     border-left-color: #9A4665;
   }
@@ -263,16 +270,16 @@
     content: '\f500';
     background-image: none;
   }
-  div.callout-active-processing.callout {
-    border-left-color: #9A4665;
+  div.callout-nachlesen.callout {
+    border-left-color: #D4A03E;
   }
-  div.callout-active-processing.callout-style-default > .callout-header {
-    background-color: rgba(154, 70, 101, 0.13);
+  div.callout-nachlesen.callout-style-default > .callout-header {
+    background-color: rgba(212, 160, 62, 0.13);
   }
-  div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+  div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
     font-family: 'Font Awesome 6 Free';
-    content: '\f044';
+    content: '\f518';
     background-image: none;
   }
   </style>
@@ -291,12 +298,12 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Andrew Ellis 
+Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween 
 </div>
 </div>
 </div>
 
-  <p class="date">20 Februar, 2026</p>
+  <p class="date">09 Dezember, 2026</p>
 </section>
 <section id="ki-steigert-produktivität" class="slide level2">
 <h2>KI steigert Produktivität</h2>
@@ -330,48 +337,48 @@ Andrew Ellis
 <div class="fragment">
 <p>Was ist, wenn der <strong>kognitive Prozess</strong> beim Lernen wichtiger ist als das <strong>Ergebnis</strong>?</p>
 </div>
-</section>
-<section id="warum-existieren-schulen" class="slide level2">
-<h2>Warum existieren Schulen?</h2>
-<p>Wir unterscheiden zwischen <span class="citation" data-cites="gearyEvolutionarilyInformedEducation2008 swellerDevelopmentCognitiveLoad2023">(<a href="#/bibliographie" role="doc-biblioref" onclick="">Geary 2008</a>; <a href="#/bibliographie" role="doc-biblioref" onclick="">Sweller 2023</a>)</span>:</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<h3 id="biologisch-primär"><i class="fa-solid fa-baby" aria-label="baby"></i> Biologisch primär</h3>
-<ul>
-<li>Entwickelt sich natürlich</li>
-<li>Keine formale Instruktion nötig</li>
-</ul>
-<p><strong>Beispiele:</strong> Sprechen, Gesichtserkennung, soziale Interaktion</p>
-</div><div class="column" style="width:50%;">
-<h3 id="biologisch-sekundär"><i class="fa-solid fa-graduation-cap" aria-label="graduation-cap"></i> Biologisch sekundär</h3>
-<ul>
-<li>Kulturelle Errungenschaften</li>
-<li>Erfordert bewusste Anstrengung</li>
-</ul>
-<p><strong>Beispiele:</strong> Lesen, Schreiben, Mathematik, Programmieren</p>
-</div></div>
-<div class="fragment">
-<div class="callout callout-important no-icon callout-style-simple">
-<div class="callout-body">
-<div class="callout-content">
-<p>Akademische Fähigkeiten profitieren typischerweise stark von expliziter Anleitung und strukturiertem Üben <span class="citation" data-cites="kirschnerWhyMinimalGuidance2006">(<a href="#/bibliographie" role="doc-biblioref" onclick="">Kirschner, und and Clark 2006</a>)</span>. Wie viel Anleitung optimal ist, hängt vom Expertise-Niveau ab (→ Expertise Reversal Effect).</p>
-</div>
-</div>
-</div>
-</div>
+<!-- ## Warum existieren Schulen?
+
+Wir unterscheiden zwischen [@gearyEvolutionarilyInformedEducation2008; @swellerDevelopmentCognitiveLoad2023]:
+
+::::{.columns}
+:::{.column width="50%"}
+###  Biologisch primär
+
+- Entwickelt sich natürlich
+- Keine formale Instruktion nötig
+
+**Beispiele:** Sprechen, Gesichtserkennung, soziale Interaktion
+:::
+:::{.column width="50%"}
+###  Biologisch sekundär
+
+- Kulturelle Errungenschaften
+- Erfordert bewusste Anstrengung
+
+**Beispiele:** Lesen, Schreiben, Mathematik, Programmieren
+:::
+::::
+
+:::{.fragment}
+::: {.callout-important}
+Akademische Fähigkeiten profitieren typischerweise stark von expliziter Anleitung und strukturiertem Üben [@kirschnerWhyMinimalGuidance2006]. Wie viel Anleitung optimal ist, hängt vom Expertise-Niveau ab (→ Expertise Reversal Effect).
+:::
+:::
+
+
 <!-- ## Biologisch primär vs. sekundär
 
 {{< include ../../resources/figures/fig-primaer-sekundaer.qmd >}} -->
 </section>
 <section id="experten-vs.-anfänger" class="slide level2">
 <h2>Experten vs.&nbsp;Anfänger</h2>
-<!-- #TODO: we haven't introduced the concept of working memory yet -->
 <div class="columns">
 <div class="column" style="width:50%;">
 <div class="callout callout-important no-icon callout-style-simple">
 <div class="callout-body">
 <div class="callout-content">
-<p>Experten haben <strong>besser organisierte Wissensstrukturen (Schemata)</strong>, die Anfänger erst aufbauen müssen. Die kognitive Architektur (Arbeitsgedächtnis, Langzeitgedächtnis) ist bei allen Menschen gleich <span class="citation" data-cites="swellerDevelopmentCognitiveLoad2023">(<a href="#/bibliographie" role="doc-biblioref" onclick="">Sweller 2023</a>)</span>.</p>
+<p>Experten haben <strong>besser organisierte Wissensstrukturen (Schemata)</strong>, die Anfänger erst aufbauen müssen. Die kognitive Architektur ist bei allen Menschen gleich <span class="citation" data-cites="swellerDevelopmentCognitiveLoad2023">(<a href="#/bibliographie" role="doc-biblioref" onclick="">Sweller 2023</a>)</span>.</p>
 </div>
 </div>
 </div>
@@ -483,9 +490,7 @@ lernrelevante Verarbeitung, die Schemata aufbaut -->
 <section id="verteilung-der-kognitiven-belastung" class="slide level2">
 <h2>Verteilung der kognitiven Belastung</h2>
 
-<img data-src="index_files/figure-revealjs/fig-cognitive-load-1.png" width="960" class="r-stretch quarto-figure-center" id="fig-cognitive-load"><p class="caption">
-Abbildung&nbsp;1: Schematische Darstellung: Die Gesamthöhe repräsentiert die fixe Arbeitsgedächtniskapazität. Die Prozentwerte sind illustrativ, nicht empirisch gemessen. Entscheidend ist, wie viel Raum für lernrelevante Verarbeitung bleibt.
-</p></section>
+<img data-src="index_files/figure-revealjs/unnamed-chunk-1-1.png" width="768" class="r-stretch"></section>
 <section id="das-lerndilemma" class="slide level2">
 <h2>Das Lerndilemma</h2>
 <div class="columns">
@@ -495,7 +500,15 @@ Abbildung&nbsp;1: Schematische Darstellung: Die Gesamthöhe repräsentiert die f
 <p>Aber: Lernrelevante Verarbeitung (<em>germane processing</em>) ist <strong>essentiell</strong> für Expertise-Entwicklung.</p>
 </div>
 </div><div class="column" style="width:50%;">
-<p><img data-src="../../assets/images/fig-cognitive-load.png"></p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure>
+<p><img data-src="index_files/figure-revealjs/unnamed-chunk-2-1.png" width="768"></p>
+</figure>
+</div>
+</div>
+</div>
 </div></div>
 <div class="fragment">
 <div class="callout callout-warning no-icon callout-style-simple">
@@ -506,12 +519,10 @@ Abbildung&nbsp;1: Schematische Darstellung: Die Gesamthöhe repräsentiert die f
 </div>
 </div>
 </div>
-</section>
-<section id="schwierig-komplex" class="slide level2 smaller">
-<h2>Schwierig ≠ Komplex</h2>
+<!-- ## Schwierig ≠ Komplex {.smaller}
 <!-- Here we use the terms offloading and outsourcing, but these haven't been
 properly introduced yet -->
-<p>Nicht jede schwierige Aufgabe ist komplex <span class="citation" data-cites="chenCognitiveLoadTheory2023">(<a href="#/bibliographie" role="doc-biblioref" onclick="">Chen, Paas, und Sweller 2023</a>)</span></p>
+<p>Nicht jede schwierige Aufgabe ist komplex <span class="citation" data-cites="chenCognitiveLoadTheory2023">(<a href="#/bibliographie" role="doc-biblioref" onclick="">Chen u.&nbsp;a. 2023</a>)</span></p>
 <table class="caption-top">
 <colgroup>
 <col style="width: 33%">
@@ -557,7 +568,7 @@ properly introduced yet -->
 </div>
 </div>
 </div>
-<!-- We need an example here -->
+<p>We need an example here –&gt;</p>
 </section>
 <section id="der-expertise-reversal-effect" class="slide level2 smaller">
 <h2>Der Expertise Reversal Effect</h2>
@@ -580,7 +591,7 @@ properly introduced yet -->
 <tbody>
 <tr class="odd">
 <td><strong>Worked Examples</strong></td>
-<td>Reduziert kognitive Last</td>
+<td>Reduziert kognitive Last (“Scaffolding”)</td>
 <td>Redundante Information erzeugt extrinsische Last</td>
 </tr>
 <tr class="even">
@@ -789,30 +800,24 @@ properly introduced yet -->
 </section>
 <section id="bibliographie" class="slide level2 smaller scrollable">
 <h2>Bibliographie</h2>
-<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-andersonAcquisitionCognitiveSkill1982" class="csl-entry" role="listitem">
-Anderson, John R. 1982. <span>„Acquisition of Cognitive Skill“</span>. <em>Psychological Review</em> 89 (4): 369–406. <a href="https://doi.org/10.1037/0033-295X.89.4.369">https://doi.org/10.1037/0033-295X.89.4.369</a>.
+Anderson, John R. 1982. <span>„Acquisition of Cognitive Skill“</span>. <em>Psychological Review</em> (US) 89 (4): 369–406. <a href="https://doi.org/10.1037/0033-295X.89.4.369">https://doi.org/10.1037/0033-295X.89.4.369</a>.
 </div>
 <div id="ref-bjorkMemoryMetamemoryConsiderations1994" class="csl-entry" role="listitem">
-Bjork, Robert A. 1994. <span>„Memory and Metamemory Considerations in the Training of Human Beings“</span>. In <em>Metacognition: <span>Knowing</span> about Knowing</em>, 185–205. Cambridge, MA, US: The MIT Press. <a href="https://doi.org/10.7551/mitpress/4561.001.0001">https://doi.org/10.7551/mitpress/4561.001.0001</a>.
+Bjork, Robert A. 1994. <span>„Memory and Metamemory Considerations in the Training of Human Beings“</span>. In <em>Metacognition: <span>Knowing</span> about Knowing</em>. The MIT Press. <a href="https://doi.org/10.7551/mitpress/4561.001.0001">https://doi.org/10.7551/mitpress/4561.001.0001</a>.
 </div>
 <div id="ref-chenCognitiveLoadTheory2023" class="csl-entry" role="listitem">
 Chen, Ouhao, Fred Paas, und John Sweller. 2023. <span>„A <span>Cognitive Load Theory Approach</span> to <span>Defining</span> and <span>Measuring Task Complexity Through Element Interactivity</span>“</span>. <em>Educational Psychology Review</em> 35 (2): 63. <a href="https://doi.org/10.1007/s10648-023-09782-w">https://doi.org/10.1007/s10648-023-09782-w</a>.
 </div>
 <div id="ref-cuiEffectsGenerativeAI2024" class="csl-entry" role="listitem">
-Cui, Zheyuan (Kevin), Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, und Tobias Salz. 2024. <span>„The <span>Effects</span> of <span>Generative AI</span> on <span>High Skilled Work</span>: <span>Evidence</span> from <span>Three Field Experiments</span> with <span>Software Developers</span>“</span>. SSRN Scholarly Paper. Rochester, NY. 3. September 2024. <a href="https://doi.org/10.2139/ssrn.4945566">https://doi.org/10.2139/ssrn.4945566</a>.
+Cui, Zheyuan (Kevin), Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, und Tobias Salz. 2024. <span>„The <span>Effects</span> of <span>Generative AI</span> on <span>High Skilled Work</span>: <span>Evidence</span> from <span>Three Field Experiments</span> with <span>Software Developers</span>“</span>. SSRN Scholarly Paper No. 4945566. Rochester, NY, Prepublished September 3. <a href="https://doi.org/10.2139/ssrn.4945566">https://doi.org/10.2139/ssrn.4945566</a>.
 </div>
 <div id="ref-dellacquaNavigatingJaggedTechnological2023" class="csl-entry" role="listitem">
-Dell’Acqua, Fabrizio, Edward McFowland, Ethan R. Mollick, Hila Lifshitz-Assaf, Katherine Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, und Karim R. Lakhani. 2023. <span>„Navigating the <span>Jagged Technological Frontier</span>: <span>Field Experimental Evidence</span> of the <span>Effects</span> of <span>AI</span> on <span>Knowledge Worker Productivity</span> and <span>Quality</span>“</span>. <em>SSRN Electronic Journal</em>. <a href="https://doi.org/10.2139/ssrn.4573321">https://doi.org/10.2139/ssrn.4573321</a>.
-</div>
-<div id="ref-gearyEvolutionarilyInformedEducation2008" class="csl-entry" role="listitem">
-Geary, David C. 2008. <span>„An <span>Evolutionarily Informed Education Science</span>“</span>. <em>Educational Psychologist</em> 43 (4): 179–95. <a href="https://doi.org/10.1080/00461520802392133">https://doi.org/10.1080/00461520802392133</a>.
+Dell’Acqua, Fabrizio, Edward McFowland, Ethan R. Mollick, u.&nbsp;a. 2023. <span>„Navigating the <span>Jagged Technological Frontier</span>: <span>Field Experimental Evidence</span> of the <span>Effects</span> of <span>AI</span> on <span>Knowledge Worker Productivity</span> and <span>Quality</span>“</span>. <em>SSRN Electronic Journal</em>, Online-Vorab-Publikation. <a href="https://doi.org/10.2139/ssrn.4573321">https://doi.org/10.2139/ssrn.4573321</a>.
 </div>
 <div id="ref-kalyugaExpertiseReversalEffect2009" class="csl-entry" role="listitem">
-Kalyuga, Slava. 2009. <span>„The <span>Expertise Reversal Effect</span>“</span>. In <em>Managing <span>Cognitive Load</span> in <span>Adaptive Multimedia Learning</span></em>, 58–80. IGI Global Scientific Publishing. <a href="https://doi.org/10.4018/978-1-60566-048-6.ch003">https://doi.org/10.4018/978-1-60566-048-6.ch003</a>.
-</div>
-<div id="ref-kirschnerWhyMinimalGuidance2006" class="csl-entry" role="listitem">
-Kirschner, Paul A., Sweller, und Richard E. and Clark. 2006. <span>„Why <span>Minimal Guidance During Instruction Does Not Work</span>: <span>An Analysis</span> of the <span>Failure</span> of <span>Constructivist</span>, <span>Discovery</span>, <span>Problem-Based</span>, <span>Experiential</span>, and <span>Inquiry-Based Teaching</span>“</span>. <em>Educational Psychologist</em> 41 (2): 75–86. <a href="https://doi.org/10.1207/s15326985ep4102_1">https://doi.org/10.1207/s15326985ep4102_1</a>.
+Kalyuga, Slava. 2009. <span>„The <span>Expertise Reversal Effect</span>“</span>. In <em>Managing <span>Cognitive Load</span> in <span>Adaptive Multimedia Learning</span></em>. IGI Global Scientific Publishing. <a href="https://doi.org/10.4018/978-1-60566-048-6.ch003">https://doi.org/10.4018/978-1-60566-048-6.ch003</a>.
 </div>
 <div id="ref-roedigerCriticalRoleRetrieval2011" class="csl-entry" role="listitem">
 Roediger, Henry L., und Andrew C. Butler. 2011. <span>„The Critical Role of Retrieval Practice in Long-Term Retention“</span>. <em>Trends in Cognitive Sciences</em> 15 (1): 20–27. <a href="https://doi.org/10.1016/j.tics.2010.09.003">https://doi.org/10.1016/j.tics.2010.09.003</a>.
@@ -821,7 +826,7 @@ Roediger, Henry L., und Andrew C. Butler. 2011. <span>„The Critical Role of Re
 Sweller, John. 2023. <span>„The <span>Development</span> of <span>Cognitive Load Theory</span>: <span>Replication Crises</span> and <span>Incorporation</span> of <span>Other Theories Can Lead</span> to <span>Theory Expansion</span>“</span>. <em>Educational Psychology Review</em> 35 (4): 95. <a href="https://doi.org/10.1007/s10648-023-09817-2">https://doi.org/10.1007/s10648-023-09817-2</a>.
 </div>
 <div id="ref-toner-rodgersArtificialIntelligenceScientific2025" class="csl-entry" role="listitem">
-Toner-Rodgers, Aidan. 2025. <span>„Artificial <span>Intelligence</span>, <span>Scientific Discovery</span>, and <span>Product Innovation</span>“</span>. 20. Mai 2025. <a href="https://doi.org/10.48550/arXiv.2412.17866">https://doi.org/10.48550/arXiv.2412.17866</a>.
+Toner-Rodgers, Aidan. 2025. <span>„Artificial <span>Intelligence</span>, <span>Scientific Discovery</span>, and <span>Product Innovation</span>“</span>. Prepublished Mai 20. <a href="https://doi.org/10.48550/arXiv.2412.17866">https://doi.org/10.48550/arXiv.2412.17866</a>.
 </div>
 </div>
 
@@ -1047,42 +1052,80 @@ Toner-Rodgers, Aidan. 2025. <span>„Artificial <span>Intelligence</span>, <span
       });
     </script>
     
+
     <script>
+
       // htmlwidgets need to know to resize themselves when slides are shown/hidden.
+
       // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
+
       // slide changes (different for each slide format).
+
       (function () {
+
         // dispatch for htmlwidgets
+
         function fireSlideEnter() {
+
           const event = window.document.createEvent("Event");
+
           event.initEvent("slideenter", true, true);
+
           window.document.dispatchEvent(event);
+
         }
+
+    
 
         function fireSlideChanged(previousSlide, currentSlide) {
+
           fireSlideEnter();
 
+    
+
           // dispatch for shiny
+
           if (window.jQuery) {
+
             if (previousSlide) {
+
               window.jQuery(previousSlide).trigger("hidden");
+
             }
+
             if (currentSlide) {
+
               window.jQuery(currentSlide).trigger("shown");
+
             }
+
           }
+
         }
+
+    
 
         // hookup for slidy
+
         if (window.w3c_slidy) {
+
           window.w3c_slidy.add_observer(function (slide_num) {
+
             // slide_num starts at position 1
+
             fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
+
           });
+
         }
 
+    
+
       })();
+
     </script>
+
+    
 
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {

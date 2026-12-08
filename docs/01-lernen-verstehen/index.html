@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
 <title>Wie Menschen lernen – KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -21,7 +27,6 @@ ul.task-list li input[type="checkbox"] {
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -39,6 +44,7 @@ div.csl-indent {
   margin-left: 2em;
 }</style>
 
+
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
@@ -50,22 +56,22 @@ div.csl-indent {
 <link href="..//assets/robot.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
-<link href="../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet"><script id="quarto-search-options" type="application/json">{
+<link href="../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -90,16 +96,20 @@ div.csl-indent {
     "search-submit-button-title": "Abschicken",
     "search-label": "Suchen"
   }
-}</script><style>html{ scroll-behavior: smooth; }</style>
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
 <script type="application/json" class="js-hypothesis-config">
 {
   "theme": "clean"
 }
-</script><script async="" src="https://hypothes.is/embed.js"></script><script>
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     document.body.classList.add('hypothesis-enabled');
   });
-</script><style>
+</script>
+<style>
 div.callout-pro-tip.callout {
   border-left-color: #D4A03E;
 }
@@ -110,42 +120,6 @@ div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image
 div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\e2ca';
-  background-image: none;
-}
-div.callout-active-processing.callout {
-  border-left-color: #9A4665;
-}
-div.callout-active-processing.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f044';
-  background-image: none;
-}
-div.callout-nachlesen.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-nachlesen.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f518';
-  background-image: none;
-}
-div.callout-individual.callout {
-  border-left-color: #9A4665;
-}
-div.callout-individual.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f007';
   background-image: none;
 }
 div.callout-facilitator.callout {
@@ -160,40 +134,16 @@ div.callout-facilitator.callout-style-default .callout-icon::before, div.callout
   content: '\f46d';
   background-image: none;
 }
-div.callout-group.callout {
-  border-left-color: #9A4665;
+div.callout-nachlesen.callout {
+  border-left-color: #D4A03E;
 }
-div.callout-group.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
+div.callout-nachlesen.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
 }
-div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f0c0';
-  background-image: none;
-}
-div.callout-agent-potential.callout {
-  border-left-color: #9A4665;
-}
-div.callout-agent-potential.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f544';
-  background-image: none;
-}
-div.callout-pair.callout {
-  border-left-color: #9A4665;
-}
-div.callout-pair.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f500';
+  content: '\f518';
   background-image: none;
 }
 div.callout-reflect.callout {
@@ -208,13 +158,77 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
   content: '\f0eb';
   background-image: none;
 }
+div.callout-group.callout {
+  border-left-color: #9A4665;
+}
+div.callout-group.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f0c0';
+  background-image: none;
+}
+div.callout-individual.callout {
+  border-left-color: #9A4665;
+}
+div.callout-individual.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f007';
+  background-image: none;
+}
+div.callout-pair.callout {
+  border-left-color: #9A4665;
+}
+div.callout-pair.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f500';
+  background-image: none;
+}
+div.callout-active-processing.callout {
+  border-left-color: #9A4665;
+}
+div.callout-active-processing.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f044';
+  background-image: none;
+}
+div.callout-agent-potential.callout {
+  border-left-color: #9A4665;
+}
+div.callout-agent-potential.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f544';
+  background-image: none;
+}
 </style>
-<style>
+ 
+  <style>
   .slide-deck {
       border: 3px solid #dee2e6;
       width: 100%;
   }
   </style>
+  
+
+
 <link rel="stylesheet" href="../styles/styles.css">
 <meta property="og:title" content="Wie Menschen lernen – KI in der Lehre: Intermediate">
 <meta property="og:description" content="">
@@ -223,10 +237,13 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <meta property="og:image:height" content="1152">
 <meta property="og:image:width" content="1728">
 </head>
+
 <body class="nav-sidebar docked nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top"><nav class="navbar navbar-expand-lg " data-bs-theme="dark"><div class="navbar-container container-fluid">
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">KI in der Lehre: Intermediate</span>
@@ -238,7 +255,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-<li class="nav-item">
+  <li class="nav-item">
     <a class="nav-link" href="../workshop/index.html"> <i class="bi bi-card-list" role="img">
 </i> 
 <span class="menu-text">Workshop</span></a>
@@ -259,15 +276,15 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <span class="menu-text">Praxis</span></a>
   </li>  
 </ul>
-<ul class="navbar-nav navbar-nav-scroll ms-auto">
-<li class="nav-item dropdown ">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ressourcen" role="link" data-bs-toggle="dropdown" aria-expanded="false">
       <i class="bi bi-book" role="img">
 </i> 
  <span class="menu-text">Ressourcen</span>
     </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-ressourcen">
-<li>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-ressourcen">    
+        <li>
     <a class="dropdown-item" href="../resources/handout-make-it-stick/index.html">
  <span class="dropdown-text">Die 8 Make it Stick Strategien</span></a>
   </li>  
@@ -301,15 +318,17 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
  <span class="dropdown-text">Begleitdokument: Orientierungshilfe (PDF)</span></a>
   </li>  
     </ul>
-</li>
+  </li>
 </ul>
-</div> <!-- /navcollapse -->
+          </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
     <a href="https://virtuelleakademie.github.io/de/teaching/bfh-weiterbildung/" title="BFH Weiterbildung: KI in der Lehre" class="quarto-navigation-tool px-1" aria-label="BFH Weiterbildung: KI in der Lehre" target="_blan"><i class="bi bi-mortarboard-fill"></i></a>
     <a href="https://virtuelleakademie.ch/knowledge-base/" title="Knowledge Base" class="quarto-navigation-tool px-1" aria-label="Knowledge Base"><i class="bi bi-lightbulb-fill"></i></a>
 </div>
       </div> <!-- /container-fluid -->
-    </nav><nav class="quarto-secondary-nav"><div class="container-fluid d-flex">
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
@@ -320,16 +339,20 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
         <i class="bi bi-search"></i>
       </button>
     </div>
-  </nav></header><!-- content --><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto"><div class="mt-2 flex-shrink-0 align-items-center">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Suchen"></div>
         </div>
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
-<li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../01-lernen-verstehen/index.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Wie Menschen lernen</span></a>
@@ -354,14 +377,18 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
   </div>
 </li>
     </ul>
-</div>
-</nav><div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
 <h1 class="title">Wie Menschen lernen</h1>
 </div>
 
@@ -376,20 +403,18 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
   
 
 
-</header><p>Warum sich effektives Lernen oft anstrengend anfühlt, und was dabei im Kopf passiert.</p>
+</header>
+
+
+<p>Warum sich effektives Lernen oft anstrengend anfühlt, und was dabei im Kopf passiert.</p>
 <p>In diesem ersten Teil legen wir die wissenschaftlichen Grundlagen: Wie funktioniert Lernen aus kognitionspsychologischer Sicht? Und warum ist das, was sich wie Lernen <em>anfühlt</em>, oft das Gegenteil?</p>
 <p>Diese Grundlagen helfen dir, in Teil 2 und 3 informierte Entscheidungen über den Einsatz von KI in deiner Lehre zu treffen.</p>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist">
-<li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><i class="bi-file-slides " style="" role="img" aria-hidden="true"></i> Slides</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><i class="bi-pencil-square " style="" role="img" aria-hidden="true"></i> Aktivitäten</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><i class="bi-megaphone " style="" role="img" aria-hidden="true"></i> Fallstudien</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href=""><i class="bi-book " style="" role="img" aria-hidden="true"></i> Nachlesen</a></li>
-<li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href=""><i class="bi-journals " style="" role="img" aria-hidden="true"></i> Ressourcen</a></li>
-</ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href=""><i class="bi-file-slides " style="" role="img" aria-hidden="true"></i> Slides</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href=""><i class="bi-pencil-square " style="" role="img" aria-hidden="true"></i> Aktivitäten</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href=""><i class="bi-megaphone " style="" role="img" aria-hidden="true"></i> Fallstudien</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href=""><i class="bi-book " style="" role="img" aria-hidden="true"></i> Nachlesen</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href=""><i class="bi-journals " style="" role="img" aria-hidden="true"></i> Ressourcen</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
-<section id="vom-wissen-zum-können-was-beim-aufbau-von-expertise-im-kopf-passiert" class="level3"><h3 class="anchored" data-anchor-id="vom-wissen-zum-können-was-beim-aufbau-von-expertise-im-kopf-passiert">Vom Wissen zum Können: Was beim Aufbau von Expertise im Kopf passiert</h3>
+<section id="vom-wissen-zum-können-was-beim-aufbau-von-expertise-im-kopf-passiert" class="level3">
+<h3 class="anchored" data-anchor-id="vom-wissen-zum-können-was-beim-aufbau-von-expertise-im-kopf-passiert">Vom Wissen zum Können: Was beim Aufbau von Expertise im Kopf passiert</h3>
     <p><a href="../slides/wie-menschen-lernen/index.html" target="_blank">View slides in full screen</a></p>
        <div class="ratio ratio-16x9">
       <iframe class="slide-deck" src="../slides/wie-menschen-lernen/index.html" height="500px"></iframe>
@@ -401,7 +426,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Facilitator</span>Slides + Aktivitäten (ca. 45 Min gesamt)
+<span class="screen-reader-only">Facilitator</span>Slides + Aktivitäten (ca. 50 Min gesamt)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -410,12 +435,8 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <p>Präsentiere die Slides (Richtwert: 25 Min). Zwei Mikropausen einbauen (je 30 Sek): eine nach den CLT-Slides, eine nach dem Lernparadox. Die Arbeitsgedächtnis-Übung kommt nach dem Abschnitt über Arbeitsgedächtnis.</p>
 <p><strong>Zeitcheck nach den Slides:</strong></p>
 <ul>
-<li>
-<strong>Vor 09:35 fertig?</strong> Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Vertrautheit ≠ Verständnis (1 Min) + Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)</li>
-<li>
-<strong>Um 09:40 fertig?</strong> Arbeitsgedächtnis-Übung (3 Min) + Fallstudien-Analyse (10 Min) + Vertrautheit ≠ Verständnis (1 Min) + Wichtigste Erkenntnis (1 Min)</li>
-<li>
-<strong>Nach 09:40 fertig?</strong> Nur Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)</li>
+<li><strong>Bis 13:45 fertig?</strong> Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)</li>
+<li><strong>Später fertig?</strong> Nur Fallstudien-Analyse (15 Min) + Wichtigste Erkenntnis (1 Min)</li>
 </ul>
 <p>Die Fallstudien-Analyse ist die zentrale Transferaktivität und darf nicht gekürzt werden.</p>
 </div>
@@ -464,12 +485,9 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <div class="callout-body-container callout-body">
 <p><strong>Elementinteraktivität spüren:</strong> Dieselben Zahlen, zwei verschiedene Aufgaben.</p>
 <ol type="1">
-<li>
-<strong>Aufgabe 1</strong> (Speichern): Du hörst vier Zahlen (z.B. 3, 7, 2, 5). Schreibe sie nach einer kurzen Pause auf.</li>
-<li>
-<strong>Aufgabe 2</strong> (Verarbeiten): Du hörst eine Rechenaufgabe mit denselben vier Zahlen: “Nimm 3. Addiere 7. Multipliziere mit 2. Subtrahiere 5.” Löse im Kopf und notiere das Ergebnis.</li>
-<li>
-<strong>Bonusrunde</strong>: Zwei Rechenketten gleichzeitig, abwechselnd ein Schritt pro Kette.</li>
+<li><strong>Aufgabe 1</strong> (Speichern): Du hörst vier Zahlen (z.B. 3, 7, 2, 5). Schreibe sie nach einer kurzen Pause auf.</li>
+<li><strong>Aufgabe 2</strong> (Verarbeiten): Du hörst eine Rechenaufgabe mit denselben vier Zahlen: “Nimm 3. Addiere 7. Multipliziere mit 2. Subtrahiere 5.” Löse im Kopf und notiere das Ergebnis.</li>
+<li><strong>Bonusrunde</strong>: Zwei Rechenketten gleichzeitig, abwechselnd ein Schritt pro Kette.</li>
 </ol>
 </div>
 </div>
@@ -501,10 +519,8 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <div class="callout-body-container callout-body">
 <p><strong>Elementinteraktivität spüren:</strong> Dieselben Begriffe, zwei verschiedene Aufgaben.</p>
 <ol type="1">
-<li>
-<strong>Aufgabe 1</strong> (Speichern): Merke dir diese vier Begriffe: <em>Hund, Tisch, Wolke, Ring</em>. Schreibe sie nach einer kurzen Pause auf.</li>
-<li>
-<strong>Aufgabe 2</strong> (Verarbeiten): Ordne dieselben vier Begriffe gleichzeitig in eine logische Reihenfolge vom Kleinsten zum Grössten und erkläre deinem Nachbarn, warum deine Reihenfolge stimmt.</li>
+<li><strong>Aufgabe 1</strong> (Speichern): Merke dir diese vier Begriffe: <em>Hund, Tisch, Wolke, Ring</em>. Schreibe sie nach einer kurzen Pause auf.</li>
+<li><strong>Aufgabe 2</strong> (Verarbeiten): Ordne dieselben vier Begriffe gleichzeitig in eine logische Reihenfolge vom Kleinsten zum Grössten und erkläre deinem Nachbarn, warum deine Reihenfolge stimmt.</li>
 </ol>
 </div>
 </div>
@@ -554,36 +570,6 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <p><em>Das ist keine Prüfung. Lücken sind willkommen: Sie zeigen dir, worauf du beim Weiterhören besonders achten kannst.</em></p>
 </div>
 </div>
-<div class="callout callout-style-default callout-active-processing callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Active-processing</span>Vertrautheit ≠ Verständnis (1 Min)
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Schätze ehrlich: Wie gut hast du die Cognitive Load Theory verstanden? (1 = gar nicht, 5 = könnte sie erklären)</p>
-<p>Jetzt: Erkläre deinem Nachbarn in 30 Sekunden den Unterschied zwischen intrinsischer und extrinsischer Last, ohne in die Slides zu schauen.</p>
-</div>
-</div>
-<div class="callout callout-style-default callout-pro-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Pro-tip</span>Die Pointe: Metakognitive Falle
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Die Lücke zwischen deiner Einschätzung und deiner tatsächlichen Erklärfähigkeit ist die <strong>metakognitive Falle</strong>. Fliessend zuhören erzeugt Vertrautheit, nicht Verständnis. Eure Studierenden erleben das nach jeder Vorlesung.</p>
-</div>
-</div>
-</div>
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <div class="callout callout-style-default callout-pair callout-titled">
@@ -592,12 +578,12 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Pair</span>Fallstudien-Analyse (10 Min)
+<span class="screen-reader-only">Pair</span>Fallstudien-Analyse (15 Min)
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Analysiert in Paaren ein Szenario-Paar (z.B. A1 und A2, oder B1 und B2), ein effektives und ein ineffektives Beispiel für KI-Integration in der Lehre.</p>
-<p><strong>Leitfrage:</strong> <em>Welches Szenario erzeugt mehr Lernen? Warum?</em></p>
+<p>Bildet 2er oder 3er-Gruppen für die Bearbeitung dieser Aufgabe. Entscheidet euch zunächst anhand der Themenübersicht für ein Fallstudien-Thema. Lest euch dann die Fallstudie zu diesem Thema durch. Sie enthält ein Szenario-Paar mit einem effektiven und einem ineffektiven Beispiel für KI-Integration in der Lehre.</p>
+<p>Diskutiert die <strong>Frage</strong>: <em>Welches Szenario erzeugt mehr Lernen? Warum?</em></p>
 <p>Nutzt die Konzepte aus Teil 1:</p>
 <ul>
 <li>Arbeitsgedächtnis &amp; Langzeitgedächtnis</li>
@@ -605,10 +591,27 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <li>Cognitive Load Theory (extrinsisch vs.&nbsp;germane)</li>
 <li>Expertise Reversal Effect</li>
 </ul>
-<p><strong>Euer Ergebnis:</strong> Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird im ineffektiven Szenario umgangen? (2) Wie stellt das effektive Szenario diesen Mechanismus wieder her? Seid bereit, eure Antwort in 30 Sekunden im Plenum vorzustellen.</p>
+<p><strong>Euer Ergebnis:</strong> Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird im ineffektiven Szenario umgangen? (2) Wie stellt das effektive Szenario diesen Mechanismus wieder her?</p>
+<p><strong>Dann vergleichen:</strong> Klappt unter eurer Fallstudie die <em>Mögliche Antwort</em> auf. Wo stimmt ihr überein? Wo habt ihr einen anderen Mechanismus benannt, und ist eure Begründung trotzdem stichhaltig?</p>
 <blockquote class="blockquote">
 <p><a href="../03-praxis/fallstudien/">Fallstudien-Material</a> (nutze den Tab “Kognitive Analyse”)</p>
 </blockquote>
+</div>
+</div>
+<div class="callout callout-style-default callout-facilitator callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Facilitator</span>Ergebnissicherung ohne Plenum
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Nach ca. 13 Min an den Vergleich mit der Musterlösung erinnern (1 Min). Dann in 30 Sekunden das gemeinsame Muster über alle Fallstudien benennen: “In A, C und D übernimmt die KI genau den Prozess, der Schemata aufbaut. Die effektiven Szenarien lassen KI erst nach dem eigenen Versuch zu. B zeigt die Kehrseite: Wo die Schemata schon da sind, darf KI die Routine übernehmen.”</p>
+</div>
 </div>
 </div>
 <div class="callout callout-style-default callout-individual callout-titled">
@@ -629,7 +632,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
 <p>Die folgenden Abschnitte vertiefen die Konzepte aus den Slides. Sie sind als Nachlese-Material für das Selbststudium gedacht.</p>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -638,16 +641,19 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<section id="arbeitsgedächtnis-der-flaschenhals" class="level4"><h4 class="anchored" data-anchor-id="arbeitsgedächtnis-der-flaschenhals">Arbeitsgedächtnis: Der Flaschenhals</h4>
+<section id="arbeitsgedächtnis-der-flaschenhals" class="level4">
+<h4 class="anchored" data-anchor-id="arbeitsgedächtnis-der-flaschenhals">Arbeitsgedächtnis: Der Flaschenhals</h4>
 <p>Der Aufmerksamkeitsfokus unseres Arbeitsgedächtnisses umfasst nur etwa <strong>4±1 Elemente</strong> gleichzeitig <span class="citation" data-cites="cowanMagicalMysteryFour2010">(<a href="#ref-cowanMagicalMysteryFour2010" role="doc-biblioref">Cowan 2010</a>)</span>. Jeder Denkakt (Verstehen, Problemlösen, Entscheiden) muss durch diesen Flaschenhals.</p>
 <p>Wichtig: Die Zahl “4±1” gilt für einfache, unverbundene Elemente. Die <em>effektive</em> Kapazität hängt stark vom Vorwissen ab. Experten verarbeiten “F = ma” als <strong>einen</strong> Chunk, Anfänger als drei separate Elemente. <span class="citation" data-cites="cowanMagicalMysteryFour2010">Cowan (<a href="#ref-cowanMagicalMysteryFour2010" role="doc-biblioref">2010</a>)</span> beschreibt Arbeitsgedächtnis als aktivierte Teile des Langzeitgedächtnisses: Vorwissen kann schnell aktiviert werden und die aktuelle Verarbeitung unterstützen. Dasselbe Material, dieselbe Erklärung, aber eine fundamental unterschiedliche kognitive Aufgabe, je nach Vorwissen.</p>
 <p>Und: <strong>Pausen sind keine verlorene Zeit.</strong> Das TBRS-Modell <span class="citation" data-cites="barrouilletWorkingMemoryLoss2015">(<a href="#ref-barrouilletWorkingMemoryLoss2015" role="doc-biblioref">Barrouillet und Camos 2015</a>)</span> zeigt, dass Aufmerksamkeit zwischen Verarbeitung und Auffrischung von Gedächtnisspuren geteilt werden muss. Schon kurze Mikropausen (30–60 Sekunden) zwischen Instruktionssegmenten geben dem Gehirn Zeit, zerfallende Spuren aufzufrischen. Das Modell legt nahe, dass ununterbrochene Vermittlung schädlicher ist als dieselbe Menge Inhalt mit Atempausen.</p>
 <blockquote class="blockquote">
 <p><a href="./arbeitsgedaechtnis/">Vertiefung: Arbeitsgedächtnis und Instruktion</a>. Die vier Modelle des Arbeitsgedächtnisses und was sie für die Lehre bedeuten</p>
 </blockquote>
-</section><section id="langzeitgedächtnis-der-unbegrenzte-speicher" class="level4"><h4 class="anchored" data-anchor-id="langzeitgedächtnis-der-unbegrenzte-speicher">Langzeitgedächtnis: Der unbegrenzte Speicher</h4>
+</section>
+<section id="langzeitgedächtnis-der-unbegrenzte-speicher" class="level4">
+<h4 class="anchored" data-anchor-id="langzeitgedächtnis-der-unbegrenzte-speicher">Langzeitgedächtnis: Der unbegrenzte Speicher</h4>
 <p>Das Langzeitgedächtnis ist praktisch unbegrenzt, aber passives Aufnehmen genügt nicht. Damit Inhalte ins Langzeitgedächtnis gelangen, braucht es aktive kognitive Prozesse: Abrufen, Elaborieren und Verknüpfen.</p>
 <p>Dabei ist “Gedächtnis” kein einheitliches System: Deklaratives Wissen (Fakten, Konzepte) und prozedurales Wissen (Fertigkeiten, Abläufe) folgen unterschiedlichen Regeln und erfordern unterschiedliche Instruktionsansätze. Und der Übergang von episodischem Erinnern (“die Dienstags-Vorlesung in Raum 204”) zu semantischem Wissen (“Regression minimiert quadrierte Residuen”) geschieht nicht automatisch, sondern erfordert variierende Begegnungen und aktiven Abruf.</p>
 </section>
@@ -655,7 +661,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 </div>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -664,9 +670,10 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<section id="was-unterscheidet-anfänger-von-experten" class="level4"><h4 class="anchored" data-anchor-id="was-unterscheidet-anfänger-von-experten">Was unterscheidet Anfänger von Experten?</h4>
+<section id="was-unterscheidet-anfänger-von-experten" class="level4">
+<h4 class="anchored" data-anchor-id="was-unterscheidet-anfänger-von-experten">Was unterscheidet Anfänger von Experten?</h4>
 <p>Experten haben kein grösseres Arbeitsgedächtnis. Sie haben ein <strong>besser organisiertes Langzeitgedächtnis</strong> mit reichen, vernetzten Schemata, die als “Chunks” funktionieren.</p>
 <table class="caption-top table">
 <colgroup>
@@ -674,11 +681,13 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <col style="width: 33%">
 <col style="width: 33%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th></th>
 <th>Anfänger</th>
 <th>Experte</th>
-</tr></thead>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
 <td><strong>Wissen</strong></td>
@@ -701,23 +710,28 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <td>Flexibel auf neue Situationen anwendbar</td>
 </tr>
 </tbody>
-</table></section><section id="wissenskompilation-der-lernprozess" class="level4"><h4 class="anchored" data-anchor-id="wissenskompilation-der-lernprozess">Wissenskompilation: Der Lernprozess</h4>
+</table>
+</section>
+<section id="wissenskompilation-der-lernprozess" class="level4">
+<h4 class="anchored" data-anchor-id="wissenskompilation-der-lernprozess">Wissenskompilation: Der Lernprozess</h4>
 <p>Der Weg vom Anfänger zum Experten verläuft nach ACT-R <span class="citation" data-cites="andersonAcquisitionCognitiveSkill1982">(<a href="#ref-andersonAcquisitionCognitiveSkill1982" role="doc-biblioref">Anderson 1982</a>)</span> über <strong>Wissenskompilation</strong>: Deklaratives Wissen (Regeln, die man bewusst anwendet) wird durch tausende Übungszyklen mit Feedback zu prozeduralem Wissen (automatisierte Produktionsregeln). Dieser Prozess erfordert aktive Verarbeitung, Übung und Rückmeldung.</p>
 <p>Ergänzend dazu beschreibt die Forschung zu <strong>Vorhersagefehlern</strong> (aus einer anderen theoretischen Tradition) einen weiteren wichtigen Lernmechanismus: Das Gehirn bildet Erwartungen, vergleicht sie mit der Realität und aktualisiert seine internen Modelle bei Diskrepanzen. Zusammen mit Konsolidierung, Elaboration und Mustererkennung erklären diese Mechanismen, <em>warum</em> die didaktischen Strategien funktionieren, die wir gleich kennenlernen.</p>
 <!-- **Überraschung aus der Motorik-Forschung:** Explizites, strategisches Denken *nimmt mit Expertise zu*, allerdings auf einer höheren Ebene. Experten automatisieren Grundkomponenten, denken aber bewusster über übergeordnete Strategien nach als Anfänger. -->
-</section><section id="expertise-reversal-effect" class="level4"><h4 class="anchored" data-anchor-id="expertise-reversal-effect">Expertise Reversal Effect</h4>
+</section>
+<section id="expertise-reversal-effect" class="level4">
+<h4 class="anchored" data-anchor-id="expertise-reversal-effect">Expertise Reversal Effect</h4>
 <p>Was Anfängern hilft, schadet Experten, und umgekehrt <span class="citation" data-cites="kalyugaExpertiseReversalEffect2009">(<a href="#ref-kalyugaExpertiseReversalEffect2009" role="doc-biblioref">Kalyuga 2009</a>)</span>:</p>
 <ul>
-<li>
-<strong>Worked Examples</strong> sind für Anfänger effektiver als Problemlösen</li>
+<li><strong>Worked Examples</strong> sind für Anfänger effektiver als Problemlösen</li>
 <li>Für Experten kehrt sich dieser Effekt um</li>
 <li>Die Asymmetrie zwischen Anfängern und Experten wird ein zentrales Thema für KI in der Lehre</li>
-</ul></section>
+</ul>
+</section>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-nachlesen callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -726,35 +740,37 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<section id="wünschenswerte-schwierigkeiten-desirable-difficulties" class="level4"><h4 class="anchored" data-anchor-id="wünschenswerte-schwierigkeiten-desirable-difficulties">Wünschenswerte Schwierigkeiten (Desirable Difficulties)</h4>
-<p>Vier Strategien, die sich <em>schwerer anfühlen</em>, aber besseres Lernen erzeugen <span class="citation" data-cites="bjorkMakingThingsHard2011">(<a href="#ref-bjorkMakingThingsHard2011" role="doc-biblioref">E. L. Bjork und Bjork 2011</a>)</span>:</p>
+<section id="wünschenswerte-schwierigkeiten-desirable-difficulties" class="level4">
+<h4 class="anchored" data-anchor-id="wünschenswerte-schwierigkeiten-desirable-difficulties">Wünschenswerte Schwierigkeiten (Desirable Difficulties)</h4>
+<p>Vier Strategien, die sich <em>schwerer anfühlen</em>, aber besseres Lernen erzeugen <span class="citation" data-cites="bjorkMakingThingsHard2011">(<a href="#ref-bjorkMakingThingsHard2011" role="doc-biblioref">Bjork und Bjork 2011</a>)</span>:</p>
 <ol type="1">
-<li>
-<strong>Abrufpraxis (Retrieval Practice)</strong>: Aktives Erinnern statt Wiederlesen</li>
-<li>
-<strong>Verteiltes Lernen (Spacing)</strong>: Über Zeit verteilen statt Pauken</li>
-<li>
-<strong>Abwechslung (Interleaving)</strong>: Aufgabentypen mischen statt blockweise üben</li>
-<li>
-<strong>Generierungseffekt</strong>: Selbst produzieren statt passiv aufnehmen</li>
+<li><strong>Abrufpraxis (Retrieval Practice)</strong>: Aktives Erinnern statt Wiederlesen</li>
+<li><strong>Verteiltes Lernen (Spacing)</strong>: Über Zeit verteilen statt Pauken</li>
+<li><strong>Abwechslung (Interleaving)</strong>: Aufgabentypen mischen statt blockweise üben</li>
+<li><strong>Generierungseffekt</strong>: Selbst produzieren statt passiv aufnehmen</li>
 </ol>
-<p>Diese vier Strategien haben eines gemeinsam: Sie erzwingen variierende Verarbeitung in unterschiedlichen Kontexten und bauen so kontextunabhängige Abrufpfade auf, die <strong>Transfer</strong> ermöglichen <span class="citation" data-cites="bjorkNewTheoryDisuse1992">(<a href="#ref-bjorkNewTheoryDisuse1992" role="doc-biblioref">R. Bjork und Bjork 1992</a>)</span>.</p>
+<p>Diese vier Strategien haben eines gemeinsam: Sie erzwingen variierende Verarbeitung in unterschiedlichen Kontexten und bauen so kontextunabhängige Abrufpfade auf, die <strong>Transfer</strong> ermöglichen <span class="citation" data-cites="bjorkNewTheoryDisuse1992">(<a href="#ref-bjorkNewTheoryDisuse1992" role="doc-biblioref">Bjork und Bjork 1992</a>)</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
-<figure class="figure"><p><img src="index_files/figure-html/testing-effect-1.png" class="img-fluid figure-img" width="864"></p>
+<figure class="figure">
+<p><img src="index_files/figure-html/testing-effect-1.png" class="img-fluid figure-img" width="864"></p>
 </figure>
 </div>
 </div>
 </div>
-</section><section id="die-metakognitive-falle" class="level4"><h4 class="anchored" data-anchor-id="die-metakognitive-falle">Die metakognitive Falle</h4>
+</section>
+<section id="die-metakognitive-falle" class="level4">
+<h4 class="anchored" data-anchor-id="die-metakognitive-falle">Die metakognitive Falle</h4>
 <blockquote class="blockquote">
 <p>Was sich wie Lernen <em>anfühlt</em>, ist oft keines. Was sich <em>schwierig anfühlt</em>, produziert oft das beste Lernen.</p>
 </blockquote>
 <p>Fliessend lesen = “Ich verstehe das”. Aber: Vertrautheit ist nicht Verständnis. Die metakognitive Falle: Subjektive Leichtigkeit ist ein schlechter Indikator für tatsächliches Lernen.</p>
-</section><section id="cognitive-load-theory" class="level4"><h4 class="anchored" data-anchor-id="cognitive-load-theory">Cognitive Load Theory</h4>
+</section>
+<section id="cognitive-load-theory" class="level4">
+<h4 class="anchored" data-anchor-id="cognitive-load-theory">Cognitive Load Theory</h4>
 <p>Zwei Quellen kognitiver Belastung:</p>
 <table class="caption-top table">
 <colgroup>
@@ -762,11 +778,13 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <col style="width: 54%">
 <col style="width: 25%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th>Typ</th>
 <th>Beschreibung</th>
 <th>Ziel</th>
-</tr></thead>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
 <td><strong>Intrinsisch</strong></td>
@@ -781,9 +799,11 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </tbody>
 </table>
 <p><strong>Das Designprinzip:</strong> Extrinsische Last reduzieren → Arbeitsgedächtnisressourcen freisetzen, damit sie für die produktive Verarbeitung der intrinsischen Komplexität zur Verfügung stehen. In der älteren CLT-Literatur hiess diese produktive Verarbeitung “germane load”; heute spricht man präziser von <strong>germane processing</strong>, also der lernrelevanten Auseinandersetzung mit dem Material.</p>
-</section><section id="schwierig-komplex" class="level4"><h4 class="anchored" data-anchor-id="schwierig-komplex">Schwierig ≠ Komplex</h4>
-<p>Eine häufig übersehene Unterscheidung <span class="citation" data-cites="chenCognitiveLoadTheory2023">(<a href="#ref-chenCognitiveLoadTheory2023" role="doc-biblioref">Chen, Paas, und Sweller 2023</a>)</span>: Aufgaben können <em>schwierig</em> sein, ohne komplex zu sein, und umgekehrt. Schwierig ist eine Aufgabe, wenn viele Elemente gelernt werden müssen, die aber unabhängig voneinander sind (z.B. Fachvokabular, Periodensystem-Symbole, Quellenformate). Die Elementinteraktivität ist niedrig, das Arbeitsgedächtnis wird kaum beansprucht. Komplex ist eine Aufgabe, wenn die Elemente gleichzeitig in Beziehung zueinander verarbeitet werden müssen (z.B. eine Argumentation aufbauen, eine Gleichung lösen, einen Fall analysieren). Die Elementinteraktivität ist hoch, und genau hier findet Schemabildung statt.</p>
-<p>Für den KI-Einsatz ist die Unterscheidung entscheidend: Bei schwierigen, aber nicht komplexen Aufgaben (niedrige Elementinteraktivität) kann KI-Unterstützung sinnvoll sein, weil diese Aufgaben keine Schemata aufbauen. Bei komplexen Aufgaben (hohe Elementinteraktivität) ist KI-Outsourcing schädlich, weil genau die kognitive Arbeit, die Schemata aufbaut, eliminiert wird.</p>
+<!-- #### Schwierig ≠ Komplex
+
+Eine häufig übersehene Unterscheidung [@chenCognitiveLoadTheory2023]: Aufgaben können *schwierig* sein, ohne komplex zu sein, und umgekehrt. Schwierig ist eine Aufgabe, wenn viele Elemente gelernt werden müssen, die aber unabhängig voneinander sind (z.B. Fachvokabular, Periodensystem-Symbole, Quellenformate). Die Elementinteraktivität ist niedrig, das Arbeitsgedächtnis wird kaum beansprucht. Komplex ist eine Aufgabe, wenn die Elemente gleichzeitig in Beziehung zueinander verarbeitet werden müssen (z.B. eine Argumentation aufbauen, eine Gleichung lösen, einen Fall analysieren). Die Elementinteraktivität ist hoch, und genau hier findet Schemabildung statt.
+
+Für den KI-Einsatz ist die Unterscheidung entscheidend: Bei schwierigen, aber nicht komplexen Aufgaben (niedrige Elementinteraktivität) kann KI-Unterstützung sinnvoll sein, weil diese Aufgaben keine Schemata aufbauen. Bei komplexen Aufgaben (hohe Elementinteraktivität) ist KI-Outsourcing schädlich, weil genau die kognitive Arbeit, die Schemata aufbaut, eliminiert wird. -->
 </section>
 </div>
 </div>
@@ -800,14 +820,10 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 <div class="callout-body-container callout-body">
 <p>Die Konzepte aus Teil 1 stammen aus verschiedenen Forschungstraditionen, ergänzen sich aber für die Lehrpraxis:</p>
 <ul>
-<li>
-<strong>Cognitive Load Theory</strong> erklärt, wie Instruktionsdesign die Arbeitsgedächtnisbelastung optimieren kann (extrinsische Last minimieren, produktive Verarbeitung ermöglichen)</li>
-<li>
-<strong>Desirable Difficulties</strong> beschreiben Lernbedingungen, die sich schwierig anfühlen, aber langfristiges Behalten fördern (Abrufpraxis, Spacing, Interleaving, Generierung)</li>
-<li>
-<strong>Wissenskompilation</strong> (ACT-R) modelliert den Übergang von deklarativem zu prozeduralem Wissen durch Übung und Feedback</li>
-<li>
-<strong>Vorhersagefehler</strong> beschreiben, wie das Gehirn aus Diskrepanzen zwischen Erwartung und Erfahrung lernt</li>
+<li><strong>Cognitive Load Theory</strong> erklärt, wie Instruktionsdesign die Arbeitsgedächtnisbelastung optimieren kann (extrinsische Last minimieren, produktive Verarbeitung ermöglichen)</li>
+<li><strong>Desirable Difficulties</strong> beschreiben Lernbedingungen, die sich schwierig anfühlen, aber langfristiges Behalten fördern (Abrufpraxis, Spacing, Interleaving, Generierung)</li>
+<li><strong>Wissenskompilation</strong> (ACT-R) modelliert den Übergang von deklarativem zu prozeduralem Wissen durch Übung und Feedback</li>
+<li><strong>Vorhersagefehler</strong> beschreiben, wie das Gehirn aus Diskrepanzen zwischen Erwartung und Erfahrung lernt</li>
 </ul>
 <p>Gemeinsam ist diesen Ansätzen: Lernende müssen aktiv verarbeiten (abrufen, elaborieren, vergleichen, anwenden). Diese Prozesse fühlen sich oft anstrengend an, und genau das signalisiert, dass Lernen stattfinden kann.</p>
 <p>Ein scheinbarer Widerspruch zwischen diesen Traditionen verdient Beachtung: Einerseits zeigt die Forschung zu expliziter Instruktion, dass Anfänger bei minimaler Anleitung scheitern. Andererseits zeigt die Desirable-Difficulties-Forschung, dass es dem langfristigen Lernen schadet, wenn man es Lernenden <em>zu leicht</em> macht. Der Expertise Reversal Effect löst diese Spannung auf: Anfänger brauchen mehr Anleitung, um unproduktive kognitive Belastung zu reduzieren, während Fortgeschrittene von “productive struggle” profitieren. Entscheidend ist, den Grad der Unterstützung an den aktuellen Wissensstand der Lernenden anzupassen.</p>
@@ -815,7 +831,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 </div>
 <div class="callout callout-style-default callout-pro-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -824,7 +840,7 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Tulvings <strong>Encoding-Specificity-Prinzip</strong> <span class="citation" data-cites="tulvingEpisodicMemoryMind2002">(<a href="#ref-tulvingEpisodicMemoryMind2002" role="doc-biblioref">2002</a>)</span> zeigt: Gedächtnisabruf funktioniert am besten, wenn der Abrufkontext mit dem Lernkontext übereinstimmt. Studierende “wissen” oft etwas im Vorlesungskontext, können aber in der Prüfung nicht darauf zugreifen, weil der Abrufpfad kontextabhängig ist. Das ist ein starkes Argument für <em>variierende Kontexte</em> beim Üben und für <em>Interleaving</em>: Jeder neue Kontext schafft zusätzliche Abrufpfade und macht Wissen transferierbarer.</p>
 </div>
@@ -832,49 +848,45 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
 </div>
 </div>
 <div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
-<section id="für-das-selbststudium" class="level3"><h3 class="anchored" data-anchor-id="für-das-selbststudium">Für das Selbststudium</h3>
+<section id="für-das-selbststudium" class="level3">
+<h3 class="anchored" data-anchor-id="für-das-selbststudium">Für das Selbststudium</h3>
 <ul>
-<li>
-<a href="./arbeitsgedaechtnis/">Arbeitsgedächtnis und Instruktion</a>. Die vier Modelle des Arbeitsgedächtnisses und was sie für Lehrdesign bedeuten</li>
-<li>
-<a href="./gedaechtnis-und-lernen/">Gedächtnis und Lernen</a>. Wie Erinnerungen entstehen, sich verändern und warum Abruf der stärkste Lernmechanismus ist</li>
-<li>
-<a href="./kompetenz-erwerben/">Wie man Kompetenzen erwirbt</a>. Wissenschaftliche Grundlagen der Expertise-Entwicklung</li>
-</ul></section>
+<li><a href="./arbeitsgedaechtnis/">Arbeitsgedächtnis und Instruktion</a>. Die vier Modelle des Arbeitsgedächtnisses und was sie für Lehrdesign bedeuten</li>
+<li><a href="./gedaechtnis-und-lernen/">Gedächtnis und Lernen</a>. Wie Erinnerungen entstehen, sich verändern und warum Abruf der stärkste Lernmechanismus ist</li>
+<li><a href="./kompetenz-erwerben/">Wie man Kompetenzen erwirbt</a>. Wissenschaftliche Grundlagen der Expertise-Entwicklung</li>
+</ul>
+</section>
 </div>
 </div>
 </div>
-<p>j</p>
 
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Literatur</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Literatur</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-andersonAcquisitionCognitiveSkill1982" class="csl-entry" role="listitem">
-Anderson, John R. 1982. <span>„Acquisition of Cognitive Skill“</span>. <em>Psychological Review</em> 89 (4): 369–406. <a href="https://doi.org/10.1037/0033-295X.89.4.369">https://doi.org/10.1037/0033-295X.89.4.369</a>.
+Anderson, John R. 1982. <span>„Acquisition of Cognitive Skill“</span>. <em>Psychological Review</em> (US) 89 (4): 369–406. <a href="https://doi.org/10.1037/0033-295X.89.4.369">https://doi.org/10.1037/0033-295X.89.4.369</a>.
 </div>
 <div id="ref-barrouilletWorkingMemoryLoss2015" class="csl-entry" role="listitem">
-Barrouillet, Pierre, und Valérie Camos. 2015. <em>Working Memory: <span>Loss</span> and Reconstruction</em>. Working Memory: <span>Loss</span> and Reconstruction. New York, NY, US: Psychology Press.
+Barrouillet, Pierre, und Valérie Camos. 2015. <em>Working Memory: <span>Loss</span> and Reconstruction</em>. Working Memory: <span>Loss</span> and Reconstruction. Psychology Press.
 </div>
 <div id="ref-bjorkMakingThingsHard2011" class="csl-entry" role="listitem">
-Bjork, Elizabeth Ligon, und Robert A. Bjork. 2011. <span>„Making Things Hard on Yourself, but in a Good Way: <span>Creating</span> Desirable Difficulties to Enhance Learning“</span>. In <em>Psychology and the Real World: <span>Essays</span> Illustrating Fundamental Contributions to Society</em>, 56–64. New York, NY, US: Worth Publishers.
+Bjork, Elizabeth Ligon, und Robert A. Bjork. 2011. <span>„Making Things Hard on Yourself, but in a Good Way: <span>Creating</span> Desirable Difficulties to Enhance Learning“</span>. In <em>Psychology and the Real World: <span>Essays</span> Illustrating Fundamental Contributions to Society</em>. Worth Publishers.
 </div>
 <div id="ref-bjorkNewTheoryDisuse1992" class="csl-entry" role="listitem">
-Bjork, Robert, und Elizabeth Bjork. 1992. <span>„A New Theory of Disuse and an Old Theory of Stimulus Fluctuation“</span>. <em>Essays in honor of William K. Estes, Vol. 1991: From learning theory to connectionist theory</em>, Januar, 1935–67.
-</div>
-<div id="ref-chenCognitiveLoadTheory2023" class="csl-entry" role="listitem">
-Chen, Ouhao, Fred Paas, und John Sweller. 2023. <span>„A <span>Cognitive Load Theory Approach</span> to <span>Defining</span> and <span>Measuring Task Complexity Through Element Interactivity</span>“</span>. <em>Educational Psychology Review</em> 35 (2): 63. <a href="https://doi.org/10.1007/s10648-023-09782-w">https://doi.org/10.1007/s10648-023-09782-w</a>.
+Bjork, Robert, und Elizabeth Bjork. 1992. <span>„A New Theory of Disuse and an Old Theory of Stimulus Fluctuation“</span>. <em>Essays in honor of William K. Estes, Vol. 1991: From learning theory to connectionist theory</em>, Januar 1, 1935–67.
 </div>
 <div id="ref-cowanMagicalMysteryFour2010" class="csl-entry" role="listitem">
 Cowan, Nelson. 2010. <span>„The <span>Magical Mystery Four</span>: <span>How Is Working Memory Capacity Limited</span>, and <span>Why</span>?“</span> <em>Current Directions in Psychological Science</em> 19 (1): 51–57. <a href="https://doi.org/10.1177/0963721409359277">https://doi.org/10.1177/0963721409359277</a>.
 </div>
 <div id="ref-kalyugaExpertiseReversalEffect2009" class="csl-entry" role="listitem">
-Kalyuga, Slava. 2009. <span>„The <span>Expertise Reversal Effect</span>“</span>. In <em>Managing <span>Cognitive Load</span> in <span>Adaptive Multimedia Learning</span></em>, 58–80. IGI Global Scientific Publishing. <a href="https://doi.org/10.4018/978-1-60566-048-6.ch003">https://doi.org/10.4018/978-1-60566-048-6.ch003</a>.
+Kalyuga, Slava. 2009. <span>„The <span>Expertise Reversal Effect</span>“</span>. In <em>Managing <span>Cognitive Load</span> in <span>Adaptive Multimedia Learning</span></em>. IGI Global Scientific Publishing. <a href="https://doi.org/10.4018/978-1-60566-048-6.ch003">https://doi.org/10.4018/978-1-60566-048-6.ch003</a>.
 </div>
 <div id="ref-tulvingEpisodicMemoryMind2002" class="csl-entry" role="listitem">
 Tulving, Endel. 2002. <span>„Episodic Memory: From Mind to Brain“</span>. <em>Annual Review of Psychology</em> 53: 1–25. <a href="https://doi.org/10.1146/annurev.psych.53.100901.135114">https://doi.org/10.1146/annurev.psych.53.100901.135114</a>.
 </div>
-</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
     const anchorJS = new window.AnchorJS();
@@ -1280,7 +1292,9 @@ Tulving, Endel. 2002. <span>„Episodic Memory: From Mind to Brain“</span>. <e
       }
     }
   });
-  </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
       <a href="../01-lernen-verstehen/arbeitsgedaechtnis/index.html" class="pagination-link" aria-label="Arbeitsgedächtnis und Instruktion">
@@ -1289,6 +1303,7 @@ Tulving, Endel. 2002. <span>„Episodic Memory: From Mind to Brain“</span>. <e
   </div>
 </nav>
 </div> <!-- /content -->
+
 
 
 

@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -33,18 +36,17 @@ ul.task-list li input[type="checkbox"] {
 <link href=".//assets/robot.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-151dc5b2aec42bb2bbf2bf23e254e87c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet">
@@ -87,10 +89,15 @@ ul.task-list li input[type="checkbox"] {
   });
 </script>
 <link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+
 <script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
 <script src="site_libs/viz-1.8.2/viz.js"></script>
+
 <link href="site_libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet">
-<script src="site_libs/grViz-binding-1.0.11/grViz.js"></script>
+
+<script src="site_libs/grViz-binding-1.0.12/grViz.js"></script>
+
 <style>
 div.callout-pro-tip.callout {
   border-left-color: #D4A03E;
@@ -102,6 +109,18 @@ div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image
 div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\e2ca';
+  background-image: none;
+}
+div.callout-active-processing.callout {
+  border-left-color: #9A4665;
+}
+div.callout-active-processing.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f044';
   background-image: none;
 }
 div.callout-agent-potential.callout {
@@ -116,28 +135,16 @@ div.callout-agent-potential.callout-style-default .callout-icon::before, div.cal
   content: '\f544';
   background-image: none;
 }
-div.callout-pair.callout {
-  border-left-color: #9A4665;
+div.callout-nachlesen.callout {
+  border-left-color: #D4A03E;
 }
-div.callout-pair.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
+div.callout-nachlesen.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
 }
-div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f500';
-  background-image: none;
-}
-div.callout-individual.callout {
-  border-left-color: #9A4665;
-}
-div.callout-individual.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f007';
+  content: '\f518';
   background-image: none;
 }
 div.callout-reflect.callout {
@@ -164,28 +171,16 @@ div.callout-facilitator.callout-style-default .callout-icon::before, div.callout
   content: '\f46d';
   background-image: none;
 }
-div.callout-active-processing.callout {
+div.callout-individual.callout {
   border-left-color: #9A4665;
 }
-div.callout-active-processing.callout-style-default > .callout-header {
+div.callout-individual.callout-style-default > .callout-header {
   background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f044';
-  background-image: none;
-}
-div.callout-nachlesen.callout {
-  border-left-color: #D4A03E;
-}
-div.callout-nachlesen.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
-}
-div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f518';
+  content: '\f007';
   background-image: none;
 }
 div.callout-group.callout {
@@ -198,6 +193,18 @@ div.callout-group .callout-toggle::before {  background-image: url('data:image/s
 div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f0c0';
+  background-image: none;
+}
+div.callout-pair.callout {
+  border-left-color: #9A4665;
+}
+div.callout-pair.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f500';
   background-image: none;
 }
 </style>
@@ -310,9 +317,9 @@ div.callout-group.callout-style-default .callout-icon::before, div.callout-group
   </div>
   <div class="about-contents">
     <header id="title-block-header" class="quarto-title-block"></header> <main class="content" id="quarto-document-content">
-<p><i class="bi-calendar-event " style="" role="img" aria-hidden="true"></i> 20. Februar 2026</p>
-<p><i class="bi-clock " style="" role="img" aria-hidden="true"></i> 9:00–12:00 Uhr</p>
-<p><i class="bi-map " style="" role="img" aria-hidden="true"></i> P107, Brückenstrasse 73, 3005 Bern</p>
+<p><i class="bi-calendar-event " style="" role="img" aria-hidden="true"></i> Mittwoch, 9. Dezember 2026</p>
+<p><i class="bi-clock " style="" role="img" aria-hidden="true"></i> 13:00–17:00 Uhr</p>
+<p><i class="bi-map " style="" role="img" aria-hidden="true"></i> P107 Seminarraum, Pavillon, Brückenstrasse 69, 3005 Bern</p>
 <p><br></p>
 <section id="dozenten" class="level2">
 <h2 data-anchor-id="dozenten">Dozenten</h2>
@@ -322,18 +329,18 @@ div.callout-group.callout-style-default .callout-icon::before, div.callout-group
 <h2 data-anchor-id="website">Website</h2>
 <p><i class="bi-link " style="" role="img" aria-hidden="true"></i> <a href="https://virtuelleakademie.github.io/ki-lehre-intermediate/">virtuelleakademie.github.io/ki-lehre-intermediate/</a></p>
 </section>
-<section id="workshop-struktur" class="level2">
-<h2 data-anchor-id="workshop-struktur"><i class="bi-signpost-split " style="" role="img" aria-hidden="true"></i> Workshop-Struktur</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206269207369676e706f73742d73706c6974203e7d7d-workshop-struktur" class="level2">
+<h2 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206269207369676e706f73742d73706c6974203e7d7d-workshop-struktur"><i class="bi-signpost-split " style="" role="img" aria-hidden="true"></i> Workshop-Struktur</h2>
 <p>Der Workshop besteht aus drei aufeinander aufbauenden Teilen. Du startest mit den kognitionswissenschaftlichen Grundlagen, wendest sie dann auf KI an und gestaltest zum Schluss eigene Aufgaben um.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div class="grViz html-widget html-fill-item" id="htmlwidget-1a24006acbd9dbcebae8" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-1a24006acbd9dbcebae8">{"x":{"diagram":"\ndigraph workshop_flow {\n  graph [\n    rankdir = LR\n    fontname = \"Helvetica\"\n    bgcolor = \"transparent\"\n    nodesep = 0.6\n    ranksep = 0.9\n    margin = \"0.2,0.1\"\n  ]\n\n  node [\n    fontname = \"Helvetica\"\n    style = \"filled,rounded\"\n    fontcolor = \"white\"\n    penwidth = 0\n    shape = box\n  ]\n\n  edge [\n    fontname = \"Helvetica\"\n    fontsize = 9\n    color = \"#b0b0b0\"\n    arrowsize = 0.7\n  ]\n\n  einstieg [\n    label = \"Einstieg\n10 min\"\n    fillcolor = \"#64748b\"\n    fontsize = 11\n    margin = \"0.2,0.15\"\n  ]\n\n  teil1 [\n    label = \"Teil 1\nLernen verstehen\n\nKognitive Architektur\nSchemas & Expertise\n\n50 min\"\n    fillcolor = \"#0072B2\"\n    fontsize = 12\n    margin = \"0.25,0.18\"\n    width = 2.2\n  ]\n\n  pause [\n    label = \"Pause\n15 min\"\n    fillcolor = \"#e5e7eb\"\n    fontcolor = \"#64748b\"\n    fontsize = 10\n    margin = \"0.15,0.12\"\n    style = \"filled\"\n    shape = ellipse\n  ]\n\n  teil2 [\n    label = \"Teil 2\nKI & Lernen\n\nOffloading vs. Outsourcing\nEvaluationsparadox\n5 Leitfragen\n\n30 min\"\n    fillcolor = \"#E69F00\"\n    fontcolor = \"#222222\"\n    fontsize = 12\n    margin = \"0.25,0.18\"\n    width = 2.2\n  ]\n\n  teil3 [\n    label = \"Teil 3\nPraxis\n\nAufgaben-Analyse\nPeer-Diagnose\n\n55 min\"\n    fillcolor = \"#9A4665\"\n    fontsize = 12\n    margin = \"0.25,0.18\"\n    width = 2.2\n  ]\n\n  abschluss [\n    label = \"Abschluss\n15 min\"\n    fillcolor = \"#64748b\"\n    fontsize = 11\n    margin = \"0.2,0.15\"\n  ]\n\n  einstieg -> teil1\n  teil1 -> pause\n  pause -> teil2 [label = \"  Abrufpraxis  \"]\n  teil2 -> teil3\n  teil3 -> abschluss\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<div class="grViz html-widget html-fill-item" id="htmlwidget-9a274a3b1980c2b7dd08" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-9a274a3b1980c2b7dd08">{"x":{"diagram":"\ndigraph workshop_flow {\n  graph [\n    rankdir = LR\n    fontname = \"Helvetica\"\n    bgcolor = \"transparent\"\n    nodesep = 0.6\n    ranksep = 0.9\n    margin = \"0.2,0.1\"\n  ]\n\n  node [\n    fontname = \"Helvetica\"\n    style = \"filled,rounded\"\n    fontcolor = \"white\"\n    penwidth = 0\n    shape = box\n  ]\n\n  edge [\n    fontname = \"Helvetica\"\n    fontsize = 9\n    color = \"#b0b0b0\"\n    arrowsize = 0.7\n  ]\n\n  einstieg [\n    label = \"Einstieg\n10 min\"\n    fillcolor = \"#64748b\"\n    fontsize = 11\n    margin = \"0.2,0.15\"\n  ]\n\n  teil1 [\n    label = \"Teil 1\nLernen verstehen\n\nKognitive Architektur\nSchemas & Expertise\n\n50 min\"\n    fillcolor = \"#0072B2\"\n    fontsize = 12\n    margin = \"0.25,0.18\"\n    width = 2.2\n  ]\n\n  pause [\n    label = \"Pause\n15 min\"\n    fillcolor = \"#e5e7eb\"\n    fontcolor = \"#64748b\"\n    fontsize = 10\n    margin = \"0.15,0.12\"\n    style = \"filled\"\n    shape = ellipse\n  ]\n\n  teil2 [\n    label = \"Teil 2\nKI & Lernen\n\nOffloading vs. Outsourcing\nEvaluationsparadox\n5 Leitfragen\n\n30 min\"\n    fillcolor = \"#E69F00\"\n    fontcolor = \"#222222\"\n    fontsize = 12\n    margin = \"0.25,0.18\"\n    width = 2.2\n  ]\n\n  teil3 [\n    label = \"Teil 3\nPraxis\n\nAufgaben-Analyse\nPeer-Diagnose\n\n55 min\"\n    fillcolor = \"#9A4665\"\n    fontsize = 12\n    margin = \"0.25,0.18\"\n    width = 2.2\n  ]\n\n  abschluss [\n    label = \"Abschluss\n15 min\"\n    fillcolor = \"#64748b\"\n    fontsize = 11\n    margin = \"0.2,0.15\"\n  ]\n\n  einstieg -> teil1\n  teil1 -> pause\n  pause -> teil2 [label = \"  Abrufpraxis  \"]\n  teil2 -> teil3\n  teil3 -> abschluss\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 </section>
-<section id="wie-du-diese-website-nutzt" class="level2">
-<h2 data-anchor-id="wie-du-diese-website-nutzt"><i class="bi-compass " style="" role="img" aria-hidden="true"></i> Wie du diese Website nutzt</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20626920636f6d70617373203e7d7d-wie-du-diese-website-nutzt" class="level2">
+<h2 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20626920636f6d70617373203e7d7d-wie-du-diese-website-nutzt"><i class="bi-compass " style="" role="img" aria-hidden="true"></i> Wie du diese Website nutzt</h2>
 <p>Diese Website begleitet dich durch den Workshop und steht dir danach als Nachschlagewerk zur Verfügung. So findest du dich zurecht:</p>
 <ul>
 <li><strong>Navigation oben:</strong> Die drei Workshop-Teile (Lernen verstehen, KI &amp; Lernen, Praxis) erreichst du über die Navigationsleiste. Innerhalb jedes Teils zeigt die Seitenleiste links die Unterseiten.</li>
@@ -342,8 +349,8 @@ div.callout-group.callout-style-default .callout-icon::before, div.callout-group
 <li><strong>Kommentare:</strong> Am rechten Rand kannst du mit <a href="https://web.hypothes.is/">Hypothesis</a> eigene Notizen und Markierungen hinterlassen. Die erscheinen beim Markieren von Text.</li>
 </ul>
 </section>
-<section id="vor-während-und-nach-dem-workshop" class="level2">
-<h2 data-anchor-id="vor-während-und-nach-dem-workshop"><i class="bi-signpost-split " style="" role="img" aria-hidden="true"></i> Vor, während und nach dem Workshop</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206269207369676e706f73742d73706c6974203e7d7d-vor-während-und-nach-dem-workshop" class="level2">
+<h2 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206269207369676e706f73742d73706c6974203e7d7d-vor-während-und-nach-dem-workshop"><i class="bi-signpost-split " style="" role="img" aria-hidden="true"></i> Vor, während und nach dem Workshop</h2>
 <p>Die Website funktioniert auf zwei Ebenen: als Live-Begleitung während des Workshops und als Nachschlagewerk für das Selbststudium.</p>
 <p><strong>Vor dem Workshop</strong></p>
 <ul>

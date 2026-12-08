@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.9.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Moderationsanleitung – KI in der Lehre: Intermediate</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -33,19 +36,18 @@ ul.task-list li input[type="checkbox"] {
 <link href="../..//assets/robot.png" rel="icon" type="image/png">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-f7ea35562251465ded65364387175922.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a94639a2a79a10208c3806ea22bc16b3.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-1a77495e6d98181213030565700446ba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ff82384fbb2f7ef6bdd682094ddaf3c0.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-e25c20a99952d6e7b7d684c1036d1994.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2e732d294296a2d37e24cf86ca9ffc99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
 <link href="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -87,30 +89,6 @@ ul.task-list li input[type="checkbox"] {
   });
 </script>
 <style>
-div.callout-agent-potential.callout {
-  border-left-color: #9A4665;
-}
-div.callout-agent-potential.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f544';
-  background-image: none;
-}
-div.callout-individual.callout {
-  border-left-color: #9A4665;
-}
-div.callout-individual.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f007';
-  background-image: none;
-}
 div.callout-group.callout {
   border-left-color: #9A4665;
 }
@@ -121,6 +99,30 @@ div.callout-group .callout-toggle::before {  background-image: url('data:image/s
 div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
   content: '\f0c0';
+  background-image: none;
+}
+div.callout-pair.callout {
+  border-left-color: #9A4665;
+}
+div.callout-pair.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f500';
+  background-image: none;
+}
+div.callout-agent-potential.callout {
+  border-left-color: #9A4665;
+}
+div.callout-agent-potential.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-agent-potential .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-agent-potential.callout-style-default .callout-icon::before, div.callout-agent-potential.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f544';
   background-image: none;
 }
 div.callout-nachlesen.callout {
@@ -135,28 +137,16 @@ div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-n
   content: '\f518';
   background-image: none;
 }
-div.callout-facilitator.callout {
-  border-left-color: #333333;
+div.callout-pro-tip.callout {
+  border-left-color: #D4A03E;
 }
-div.callout-facilitator.callout-style-default > .callout-header {
-  background-color: rgba(51, 51, 51, 0.13);
+div.callout-pro-tip.callout-style-default > .callout-header {
+  background-color: rgba(212, 160, 62, 0.13);
 }
-div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
+div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f46d';
-  background-image: none;
-}
-div.callout-active-processing.callout {
-  border-left-color: #9A4665;
-}
-div.callout-active-processing.callout-style-default > .callout-header {
-  background-color: rgba(154, 70, 101, 0.13);
-}
-div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free';
-  content: '\f044';
+  content: '\e2ca';
   background-image: none;
 }
 div.callout-reflect.callout {
@@ -171,28 +161,40 @@ div.callout-reflect.callout-style-default .callout-icon::before, div.callout-ref
   content: '\f0eb';
   background-image: none;
 }
-div.callout-pro-tip.callout {
-  border-left-color: #D4A03E;
+div.callout-facilitator.callout {
+  border-left-color: #333333;
 }
-div.callout-pro-tip.callout-style-default > .callout-header {
-  background-color: rgba(212, 160, 62, 0.13);
+div.callout-facilitator.callout-style-default > .callout-header {
+  background-color: rgba(51, 51, 51, 0.13);
 }
-div.callout-pro-tip .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
+div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\e2ca';
+  content: '\f46d';
   background-image: none;
 }
-div.callout-pair.callout {
+div.callout-individual.callout {
   border-left-color: #9A4665;
 }
-div.callout-pair.callout-style-default > .callout-header {
+div.callout-individual.callout-style-default > .callout-header {
   background-color: rgba(154, 70, 101, 0.13);
 }
-div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free';
-  content: '\f500';
+  content: '\f007';
+  background-image: none;
+}
+div.callout-active-processing.callout {
+  border-left-color: #9A4665;
+}
+div.callout-active-processing.callout-style-default > .callout-header {
+  background-color: rgba(154, 70, 101, 0.13);
+}
+div.callout-active-processing .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-active-processing.callout-style-default .callout-icon::before, div.callout-active-processing.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free';
+  content: '\f044';
   background-image: none;
 }
 </style>
@@ -309,44 +311,46 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
   <li><a href="#materialien" id="toc-materialien" class="nav-link" data-scroll-target="#materialien">Materialien</a></li>
   <li><a href="#raum" id="toc-raum" class="nav-link" data-scroll-target="#raum">Raum</a></li>
   </ul></li>
-  <li><a href="#einstieg" id="toc-einstieg" class="nav-link" data-scroll-target="#einstieg">09:00–09:05: Einstieg (5 Min)</a>
+  <li><a href="#einstieg" id="toc-einstieg" class="nav-link" data-scroll-target="#einstieg">13:00–13:15: Einstieg (15 Min)</a>
   <ul class="collapse">
   <li><a href="#generierungsaktivität-5-min-raphael" id="toc-generierungsaktivität-5-min-raphael" class="nav-link" data-scroll-target="#generierungsaktivität-5-min-raphael">Generierungsaktivität (5 Min) — Raphael</a></li>
   <li><a href="#rahmen-setzen-andrew" id="toc-rahmen-setzen-andrew" class="nav-link" data-scroll-target="#rahmen-setzen-andrew">Rahmen setzen — Andrew</a></li>
   </ul></li>
-  <li><a href="#teil1" id="toc-teil1" class="nav-link" data-scroll-target="#teil1">09:05–09:50: Teil 1 – Lernen verstehen (45 Min)</a>
+  <li><a href="#teil1" id="toc-teil1" class="nav-link" data-scroll-target="#teil1">13:15–14:05: Teil 1 – Lernen verstehen (50 Min)</a>
   <ul class="collapse">
-  <li><a href="#slides-wie-menschen-lernen-2025-min-andrew" id="toc-slides-wie-menschen-lernen-2025-min-andrew" class="nav-link" data-scroll-target="#slides-wie-menschen-lernen-2025-min-andrew">Slides: Wie Menschen lernen (20–25 Min) — Andrew</a></li>
+  <li><a href="#slides-wie-menschen-lernen-ca.-25-min-andrew" id="toc-slides-wie-menschen-lernen-ca.-25-min-andrew" class="nav-link" data-scroll-target="#slides-wie-menschen-lernen-ca.-25-min-andrew">Slides: Wie Menschen lernen (ca. 25 Min) — Andrew</a></li>
   <li><a href="#arbeitsgedächtnis-erleben-3-min-raphael" id="toc-arbeitsgedächtnis-erleben-3-min-raphael" class="nav-link" data-scroll-target="#arbeitsgedächtnis-erleben-3-min-raphael">Arbeitsgedächtnis erleben (3 Min) — Raphael</a></li>
   <li><a href="#gedächtnis-aktivierung-1-min-raphael" id="toc-gedächtnis-aktivierung-1-min-raphael" class="nav-link" data-scroll-target="#gedächtnis-aktivierung-1-min-raphael">Gedächtnis-Aktivierung (1 Min) — Raphael</a></li>
-  <li><a href="#vertrautheit-verständnis-1-min-raphael" id="toc-vertrautheit-verständnis-1-min-raphael" class="nav-link" data-scroll-target="#vertrautheit-verständnis-1-min-raphael">Vertrautheit ≠ Verständnis (1 Min) — Raphael</a></li>
   <li><a href="#mikropausen-während-der-slides-andrew" id="toc-mikropausen-während-der-slides-andrew" class="nav-link" data-scroll-target="#mikropausen-während-der-slides-andrew">Mikropausen während der Slides — Andrew</a></li>
-  <li><a href="#fallstudien-analyse-10-min-raphael" id="toc-fallstudien-analyse-10-min-raphael" class="nav-link" data-scroll-target="#fallstudien-analyse-10-min-raphael">Fallstudien-Analyse (10 Min) — Raphael</a></li>
+  <li><a href="#fallstudien-analyse-15-min-raphael" id="toc-fallstudien-analyse-15-min-raphael" class="nav-link" data-scroll-target="#fallstudien-analyse-15-min-raphael">Fallstudien-Analyse (15 Min) — Raphael</a></li>
   <li><a href="#wichtigste-erkenntnis-1-min-raphael" id="toc-wichtigste-erkenntnis-1-min-raphael" class="nav-link" data-scroll-target="#wichtigste-erkenntnis-1-min-raphael">Wichtigste Erkenntnis (1 Min) — Raphael</a></li>
   </ul></li>
-  <li><a href="#pause" id="toc-pause" class="nav-link" data-scroll-target="#pause">09:50–10:05: Pause (15 Min)</a></li>
-  <li><a href="#retrieval" id="toc-retrieval" class="nav-link" data-scroll-target="#retrieval">10:05–10:10: Gedächtnis-Aktivierung (5 Min)</a></li>
-  <li><a href="#teil2" id="toc-teil2" class="nav-link" data-scroll-target="#teil2">10:10–10:40: Teil 2 – KI &amp; Lernen (30 Min)</a>
+  <li><a href="#pause" id="toc-pause" class="nav-link" data-scroll-target="#pause">14:05–14:20: Pause (15 Min)</a></li>
+  <li><a href="#teil2" id="toc-teil2" class="nav-link" data-scroll-target="#teil2">14:20–15:20: Teil 2 – KI &amp; Lernen (60 Min)</a>
   <ul class="collapse">
-  <li><a href="#slides-was-bedeutet-das-für-ki-810-min-andrew" id="toc-slides-was-bedeutet-das-für-ki-810-min-andrew" class="nav-link" data-scroll-target="#slides-was-bedeutet-das-für-ki-810-min-andrew">Slides: Was bedeutet das für KI? (8–10 Min) — Andrew</a></li>
-  <li><a href="#diagnose-fragen-2-min-raphael" id="toc-diagnose-fragen-2-min-raphael" class="nav-link" data-scroll-target="#diagnose-fragen-2-min-raphael">3 Diagnose-Fragen (2 Min) — Raphael</a></li>
-  <li><a href="#worked-example-annotierte-bibliografie-1215-min-andrew" id="toc-worked-example-annotierte-bibliografie-1215-min-andrew" class="nav-link" data-scroll-target="#worked-example-annotierte-bibliografie-1215-min-andrew">Worked Example: Annotierte Bibliografie (12–15 Min) — Andrew</a></li>
-  <li><a href="#gedächtnis-aktivierung-kernkonzepte-sichern-1-min-raphael" id="toc-gedächtnis-aktivierung-kernkonzepte-sichern-1-min-raphael" class="nav-link" data-scroll-target="#gedächtnis-aktivierung-kernkonzepte-sichern-1-min-raphael">Gedächtnis-Aktivierung: Kernkonzepte sichern (1 Min) — Raphael</a></li>
+  <li><a href="#retrieval" id="toc-retrieval" class="nav-link" data-scroll-target="#retrieval">Gedächtnis-Aktivierung (8 Min) — Raphael</a></li>
+  <li><a href="#slides-was-bedeutet-das-für-ki-ca.-20-min-andrew" id="toc-slides-was-bedeutet-das-für-ki-ca.-20-min-andrew" class="nav-link" data-scroll-target="#slides-was-bedeutet-das-für-ki-ca.-20-min-andrew">Slides: Was bedeutet das für KI? (ca. 20 Min) — Andrew</a></li>
+  <li><a href="#diagnose-fragen-5-min-raphael" id="toc-diagnose-fragen-5-min-raphael" class="nav-link" data-scroll-target="#diagnose-fragen-5-min-raphael">3 Diagnose-Fragen (5 Min) — Raphael</a></li>
+  <li><a href="#vorhersage-vor-der-analyse-3-min-andrew" id="toc-vorhersage-vor-der-analyse-3-min-andrew" class="nav-link" data-scroll-target="#vorhersage-vor-der-analyse-3-min-andrew">Vorhersage vor der Analyse (3 Min) — Andrew</a></li>
+  <li><a href="#worked-example-annotierte-bibliografie-ca.-20-min-andrew" id="toc-worked-example-annotierte-bibliografie-ca.-20-min-andrew" class="nav-link" data-scroll-target="#worked-example-annotierte-bibliografie-ca.-20-min-andrew">Worked Example: Annotierte Bibliografie (ca. 20 Min) — Andrew</a></li>
+  <li><a href="#rückkehr-zur-vorhersage-3-min-andrew" id="toc-rückkehr-zur-vorhersage-3-min-andrew" class="nav-link" data-scroll-target="#rückkehr-zur-vorhersage-3-min-andrew">Rückkehr zur Vorhersage (3 Min) — Andrew</a></li>
+  <li><a href="#gedächtnis-aktivierung-kernkonzepte-sichern-2-min-raphael" id="toc-gedächtnis-aktivierung-kernkonzepte-sichern-2-min-raphael" class="nav-link" data-scroll-target="#gedächtnis-aktivierung-kernkonzepte-sichern-2-min-raphael">Gedächtnis-Aktivierung: Kernkonzepte sichern (2 Min) — Raphael</a></li>
   </ul></li>
-  <li><a href="#buffer" id="toc-buffer" class="nav-link" data-scroll-target="#buffer">10:40–10:50: Buffer (10 Min)</a></li>
-  <li><a href="#teil3" id="toc-teil3" class="nav-link" data-scroll-target="#teil3">10:50–11:25: Teil 3 – Vom Wissen zum Handeln (35 Min)</a>
+  <li><a href="#buffer" id="toc-buffer" class="nav-link" data-scroll-target="#buffer">15:20–15:30: Flexible Zeit (10 Min)</a></li>
+  <li><a href="#pause2" id="toc-pause2" class="nav-link" data-scroll-target="#pause2">15:30–15:50: Pause (20 Min)</a></li>
+  <li><a href="#teil3" id="toc-teil3" class="nav-link" data-scroll-target="#teil3">15:50–16:30: Teil 3 – Vom Wissen zum Handeln (40 Min)</a>
   <ul class="collapse">
-  <li><a href="#gedächtnis-aktivierung-2-min" id="toc-gedächtnis-aktivierung-2-min" class="nav-link" data-scroll-target="#gedächtnis-aktivierung-2-min">Gedächtnis-Aktivierung (2 Min)</a></li>
-  <li><a href="#aktivität-think-pair-share-mit-advocatus-diaboli-33-min" id="toc-aktivität-think-pair-share-mit-advocatus-diaboli-33-min" class="nav-link" data-scroll-target="#aktivität-think-pair-share-mit-advocatus-diaboli-33-min">Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (33 Min)</a></li>
+  <li><a href="#gedächtnis-aktivierung-3-min" id="toc-gedächtnis-aktivierung-3-min" class="nav-link" data-scroll-target="#gedächtnis-aktivierung-3-min">Gedächtnis-Aktivierung (3 Min)</a></li>
+  <li><a href="#aktivität-think-pair-share-mit-advocatus-diaboli-37-min" id="toc-aktivität-think-pair-share-mit-advocatus-diaboli-37-min" class="nav-link" data-scroll-target="#aktivität-think-pair-share-mit-advocatus-diaboli-37-min">Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (37 Min)</a></li>
   <li><a href="#konsolidierung-5-min-individuell" id="toc-konsolidierung-5-min-individuell" class="nav-link" data-scroll-target="#konsolidierung-5-min-individuell">Konsolidierung (5 Min, individuell)</a></li>
   </ul></li>
-  <li><a href="#overflow" id="toc-overflow" class="nav-link" data-scroll-target="#overflow">11:25–11:40: Buffer / Overflow (15 Min)</a></li>
-  <li><a href="#abschluss" id="toc-abschluss" class="nav-link" data-scroll-target="#abschluss">11:40–12:00: Transfer &amp; Abschluss (20 Min)</a>
+  <li><a href="#overflow" id="toc-overflow" class="nav-link" data-scroll-target="#overflow">16:30–16:40: Flexible Zeit / Overflow (10 Min)</a></li>
+  <li><a href="#abschluss" id="toc-abschluss" class="nav-link" data-scroll-target="#abschluss">16:40–17:00: Transfer &amp; Abschluss (20 Min)</a>
   <ul class="collapse">
   <li><a href="#was-nehme-ich-mit-6-min-individuell" id="toc-was-nehme-ich-mit-6-min-individuell" class="nav-link" data-scroll-target="#was-nehme-ich-mit-6-min-individuell">Was nehme ich mit? (6 Min, individuell)</a></li>
   <li><a href="#rückkehr-zu-den-vorhersagen-heimarbeit" id="toc-rückkehr-zu-den-vorhersagen-heimarbeit" class="nav-link" data-scroll-target="#rückkehr-zu-den-vorhersagen-heimarbeit">Rückkehr zu den Vorhersagen — Heimarbeit</a></li>
   <li><a href="#reflexion-eigenarbeit-6-min-individuell" id="toc-reflexion-eigenarbeit-6-min-individuell" class="nav-link" data-scroll-target="#reflexion-eigenarbeit-6-min-individuell">Reflexion: Eigenarbeit (6 Min, individuell)</a></li>
-  <li><a href="#reflexion-3er-gruppen-5-min" id="toc-reflexion-3er-gruppen-5-min" class="nav-link" data-scroll-target="#reflexion-3er-gruppen-5-min">Reflexion: 3er-Gruppen (5 Min)</a></li>
+  <li><a href="#reflexion-3er-gruppen-6-min" id="toc-reflexion-3er-gruppen-6-min" class="nav-link" data-scroll-target="#reflexion-3er-gruppen-6-min">Reflexion: 3er-Gruppen (6 Min)</a></li>
   <li><a href="#take-away-1-min-andrew" id="toc-take-away-1-min-andrew" class="nav-link" data-scroll-target="#take-away-1-min-andrew">Take-Away (1 Min) — Andrew</a></li>
   </ul></li>
   <li><a href="#häufige-fragen" id="toc-häufige-fragen" class="nav-link" data-scroll-target="#häufige-fragen">Häufige Fragen</a>
@@ -359,7 +363,6 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
   </ul></li>
   <li><a href="#varianten" id="toc-varianten" class="nav-link" data-scroll-target="#varianten">Varianten</a>
   <ul class="collapse">
-  <li><a href="#wenn-nur-90-minuten-verfügbar" id="toc-wenn-nur-90-minuten-verfügbar" class="nav-link" data-scroll-target="#wenn-nur-90-minuten-verfügbar">Wenn nur 90 Minuten verfügbar</a></li>
   <li><a href="#wenn-die-gruppe-sehr-ki-erfahren-ist" id="toc-wenn-die-gruppe-sehr-ki-erfahren-ist" class="nav-link" data-scroll-target="#wenn-die-gruppe-sehr-ki-erfahren-ist">Wenn die Gruppe sehr KI-erfahren ist</a></li>
   <li><a href="#wenn-die-gruppe-ki-skeptisch-ist" id="toc-wenn-die-gruppe-ki-skeptisch-ist" class="nav-link" data-scroll-target="#wenn-die-gruppe-ki-skeptisch-ist">Wenn die Gruppe KI-skeptisch ist</a></li>
   </ul></li>
@@ -441,7 +444,7 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 </section>
 </section>
 <section id="einstieg" class="level2">
-<h2 class="anchored" data-anchor-id="einstieg">09:00–09:05: Einstieg (5 Min)</h2>
+<h2 class="anchored" data-anchor-id="einstieg">13:00–13:15: Einstieg (15 Min)</h2>
 <section id="generierungsaktivität-5-min-raphael" class="level3">
 <h3 class="anchored" data-anchor-id="generierungsaktivität-5-min-raphael">Generierungsaktivität (5 Min) — Raphael</h3>
 <ol type="1">
@@ -458,14 +461,14 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 <li>3 Teile kurz vorstellen: Lernen verstehen → KI einordnen → Praxis</li>
 </ul>
 <p><strong>Nachlesen-Boxen framen:</strong> “Auf den Seiten findet ihr graue ‘Zum Nachlesen’-Boxen. Die sind für <em>nach</em> dem Workshop. Während des Workshops konzentrieren wir uns auf die Aktivitäten. Die Boxen bleiben online für euch stehen.”</p>
-<p><strong>Übergang (Advance Organizer):</strong> “In den nächsten 45 Minuten legen wir die Grundlage für eine Entscheidung, die ihr täglich trefft: Wann sollen eure Studierenden KI nutzen, und wann nicht? Ohne ein Verständnis der kognitiven Architektur lässt sich diese Frage nicht fundiert beantworten. Das klingt vielleicht theoretisch, aber in Teil 3 braucht ihr genau dieses Verständnis, um eure eigenen Aufgaben zu analysieren.”</p>
+<p><strong>Übergang (Advance Organizer):</strong> “In den nächsten 50 Minuten legen wir die Grundlage für eine Entscheidung, die ihr täglich trefft: Wann sollen eure Studierenden KI nutzen, und wann nicht? Ohne ein Verständnis der kognitiven Architektur lässt sich diese Frage nicht fundiert beantworten. Das klingt vielleicht theoretisch, aber in Teil 3 braucht ihr genau dieses Verständnis, um eure eigenen Aufgaben zu analysieren.”</p>
 </section>
 </section>
 <section id="teil1" class="level2">
-<h2 class="anchored" data-anchor-id="teil1">09:05–09:50: Teil 1 – Lernen verstehen (45 Min)</h2>
+<h2 class="anchored" data-anchor-id="teil1">13:15–14:05: Teil 1 – Lernen verstehen (50 Min)</h2>
 <p><strong>Seite:</strong> <a href="../../01-lernen-verstehen/">Wie Menschen lernen</a></p>
-<section id="slides-wie-menschen-lernen-2025-min-andrew" class="level3">
-<h3 class="anchored" data-anchor-id="slides-wie-menschen-lernen-2025-min-andrew">Slides: Wie Menschen lernen (20–25 Min) — Andrew</h3>
+<section id="slides-wie-menschen-lernen-ca.-25-min-andrew" class="level3">
+<h3 class="anchored" data-anchor-id="slides-wie-menschen-lernen-ca.-25-min-andrew">Slides: Wie Menschen lernen (ca. 25 Min) — Andrew</h3>
 <p>Präsentiere die Slides im Vollbild. Kernbotschaften:</p>
 <ol type="1">
 <li><strong>Biologisch primäres vs.&nbsp;sekundäres Wissen</strong>: Sprache lernen wir mühelos, Statistik nicht</li>
@@ -501,15 +504,6 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 <li>Nicht auflösen, nur generieren lassen. Lücken normalisieren: “Lücken sind willkommen, sie zeigen, worauf ihr beim Weiterhören achten könnt.”</li>
 </ul>
 </section>
-<section id="vertrautheit-verständnis-1-min-raphael" class="level3">
-<h3 class="anchored" data-anchor-id="vertrautheit-verständnis-1-min-raphael">Vertrautheit ≠ Verständnis (1 Min) — Raphael</h3>
-<ol type="1">
-<li>“Schätzt ehrlich: Wie gut habt ihr die Cognitive Load Theory verstanden? 1 bis 5.”</li>
-<li>“Jetzt: Erklärt eurem Nachbarn in 30 Sekunden den Unterschied zwischen intrinsischer und extrinsischer Last, ohne in die Slides zu schauen.”</li>
-<li><strong>Pointe:</strong> “Die Lücke zwischen eurer Einschätzung und eurer Erklärfähigkeit ist die metakognitive Falle. Fliessend zuhören erzeugt Vertrautheit, nicht Verständnis. Eure Studierenden erleben das nach jeder Vorlesung.”</li>
-</ol>
-<p><em>Diese Übung kann bei Zeitnot entfallen (siehe Zeitcheck). Die Gedächtnis-Aktivierung und Fallstudien haben Priorität.</em></p>
-</section>
 <section id="mikropausen-während-der-slides-andrew" class="level3">
 <h3 class="anchored" data-anchor-id="mikropausen-während-der-slides-andrew">Mikropausen während der Slides — Andrew</h3>
 <p>Zwei kurze Atempausen (je 30 Sekunden) einbauen:</p>
@@ -519,15 +513,16 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 </ul>
 <p>Diese Pausen kosten 1 Minute, erlauben aber die Auffrischung zerfallender Gedächtnisspuren (TBRS-Modell) und modellieren das Prinzip, das die eigenen Materialien empfehlen.</p>
 </section>
-<section id="fallstudien-analyse-10-min-raphael" class="level3">
-<h3 class="anchored" data-anchor-id="fallstudien-analyse-10-min-raphael">Fallstudien-Analyse (10 Min) — Raphael</h3>
+<section id="fallstudien-analyse-15-min-raphael" class="level3">
+<h3 class="anchored" data-anchor-id="fallstudien-analyse-15-min-raphael">Fallstudien-Analyse (15 Min) — Raphael</h3>
 <ol type="1">
 <li>Paare bilden. Jedes Paar wählt ein Szenario-Paar (A, B, C oder D). Möglichst verschiedene Fallstudien über die Paare verteilen.</li>
 <li>Material: <a href="../../03-praxis/fallstudien/">Fallstudien</a> – Tab <strong>“Kognitive Analyse (Teil 1)”</strong> verwenden. Die Teilnehmenden finden dort für jede Fallstudie passende Analyse-Fragen mit den Konzepten aus Teil 1. Der zweite Tab (“Leitfragen-Analyse”) ist erst für Teil 3 relevant.</li>
 <li>Leitfrage vorlesen: “Welches Szenario erzeugt mehr Lernen? Warum? Nutzt die Analyse-Fragen auf der Seite.”</li>
 <li>Konkretes Ergebnis verlangen: “Formuliert gemeinsam 2-3 Sätze: Welcher kognitive Mechanismus wird im ineffektiven Szenario umgangen, und wie stellt das effektive Szenario ihn wieder her?”</li>
-<li>Nach 8 Min: 2 Min Kurzaustausch im Plenum. 2-3 Paare stellen ihre Sätze vor (je 30 Sekunden). Idealerweise verschiedene Fallstudien hören.</li>
-<li>Falls die Gruppe Disziplinen enthält, die in den Fallstudien nicht vertreten sind (z.B. Pflege, Technik, Design, Soziale Arbeit): in der Plenumsphase gezielt nach diesen Perspektiven fragen.</li>
+<li>Nach ca. 13 Min: “Klappt unter eurer Fallstudie die <em>Mögliche Antwort</em> auf und vergleicht. Wo habt ihr einen anderen Mechanismus benannt?” (1 Min). Kein Plenum.</li>
+<li>Synthese (30 Sek): “In A, C und D übernimmt die KI genau den Prozess, der Schemata aufbaut. Die effektiven Szenarien lassen KI erst nach dem eigenen Versuch zu. B zeigt die Kehrseite: Wo die Schemata schon da sind, darf KI die Routine übernehmen.”</li>
+<li>Falls die Gruppe Disziplinen enthält, die in den Fallstudien nicht vertreten sind (z.B. Pflege, Technik, Design, Soziale Arbeit): beim Rundgang während der Paararbeit gezielt nach Parallelen im eigenen Fach fragen.</li>
 </ol>
 <p><strong>Hinweis zur Fallstudien-Auswahl:</strong> Fallstudie B (Projektmanagement) ist anders als die anderen drei, weil erfahrene Berufsleute involviert sind. Der Expertise Reversal Effect wird hier besonders greifbar. Wenn ein Paar schnell fertig ist, kann es B als Kontrast zu seinem ersten Szenario analysieren.</p>
 </section>
@@ -537,7 +532,7 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 <li>“Schreibe einen Satz auf, bevor wir in die Pause gehen.”</li>
 <li>Das ist Konsolidierung vor dem Kontextwechsel.</li>
 </ul>
-<p><strong>Timing-Check:</strong> Du solltest bei ca. 09:45–09:50 sein.</p>
+<p><strong>Timing-Check:</strong> Du solltest bei ca. 14:00–14:05 sein.</p>
 <ul>
 <li><strong>Wenn du früher fertig bist:</strong> Fallstudien-Diskussion vertiefen oder Pro-Tip “Wie die Konzepte zusammenhängen” gemeinsam anschauen.</li>
 <li><strong>Wenn du später dran bist:</strong> Die Gedächtnis-Aktivierung kann auf 30 Sekunden gekürzt werden. Die Fallstudien-Analyse nicht kürzen, sie ist die wichtigste Anwendung.</li>
@@ -545,101 +540,104 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 </section>
 </section>
 <section id="pause" class="level2">
-<h2 class="anchored" data-anchor-id="pause">09:50–10:05: Pause (15 Min)</h2>
+<h2 class="anchored" data-anchor-id="pause">14:05–14:20: Pause (15 Min)</h2>
 <ul>
 <li>Karten aus der Generierungsaktivität aufbewahren (brauchst du am Schluss)</li>
 <li>Slides für Teil 2 laden</li>
 <li>Browser-Tab auf <a href="../../02-ki-und-lernen/">Teil 2</a> vorbereiten</li>
 </ul>
 </section>
-<section id="retrieval" class="level2">
-<h2 class="anchored" data-anchor-id="retrieval">10:05–10:10: Gedächtnis-Aktivierung (5 Min)</h2>
-<p><strong>Seite:</strong> <a href="../../02-ki-und-lernen/">KI &amp; Lernen</a> (ganz oben) | <strong>Raphael</strong></p>
+<section id="teil2" class="level2">
+<h2 class="anchored" data-anchor-id="teil2">14:20–15:20: Teil 2 – KI &amp; Lernen (60 Min)</h2>
+<p><strong>Seite:</strong> <a href="../../02-ki-und-lernen/">KI &amp; Lernen</a></p>
+<section id="retrieval" class="level3">
+<h3 class="anchored" data-anchor-id="retrieval">Gedächtnis-Aktivierung (8 Min) — Raphael</h3>
+<p>Ganz oben auf der Seite.</p>
 <ol type="1">
 <li>“Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen. Ergänze bei jedem Konzept in einem Satz, <em>warum es für den KI-Einsatz relevant ist</em>. Lücken sind willkommen: Sie zeigen, wo ihr beim Weiterhören besonders aufmerksam sein könnt.”</li>
-<li>2 Min individuell schreiben</li>
-<li>2 Min zu zweit vergleichen: “Wo sind die grössten Unterschiede?”</li>
-<li>Kurz im Plenum: “Was war überraschend schwierig zu erinnern?”</li>
+<li>3 Min individuell schreiben</li>
+<li>5 Min zu zweit vergleichen: “Wo sind die grössten Unterschiede? Was war überraschend schwierig zu erinnern?”</li>
 <li>Meta-Moment: “Diese Übung demonstriert genau das Prinzip, das sie testet.”</li>
 </ol>
 <p><strong>Übergang:</strong> “Jetzt die Frage: Was bedeutet das alles für KI?”</p>
 </section>
-<section id="teil2" class="level2">
-<h2 class="anchored" data-anchor-id="teil2">10:10–10:40: Teil 2 – KI &amp; Lernen (30 Min)</h2>
-<p><strong>Seite:</strong> <a href="../../02-ki-und-lernen/">KI &amp; Lernen</a></p>
-<section id="slides-was-bedeutet-das-für-ki-810-min-andrew" class="level3">
-<h3 class="anchored" data-anchor-id="slides-was-bedeutet-das-für-ki-810-min-andrew">Slides: Was bedeutet das für KI? (8–10 Min) — Andrew</h3>
+<section id="slides-was-bedeutet-das-für-ki-ca.-20-min-andrew" class="level3">
+<h3 class="anchored" data-anchor-id="slides-was-bedeutet-das-für-ki-ca.-20-min-andrew">Slides: Was bedeutet das für KI? (ca. 20 Min) — Andrew</h3>
 <p>Präsentiere die Slides. Kernbotschaften:</p>
 <ol type="1">
-<li><strong>Offloading vs.&nbsp;Outsourcing</strong>: Spektrum, nicht Binär. “Wird das Denken ausgelagert oder nur unterstützt?”</li>
-<li><strong>Evaluationsparadox</strong>: Kompetente Nutzung setzt Kompetenz voraus</li>
+<li><strong>Offloading vs.&nbsp;Outsourcing</strong>: Spektrum, nicht binär. “Wird das Denken ausgelagert oder nur unterstützt?” Verbindung zur Cognitive Load Theory.</li>
+<li><strong>Evaluationsparadox</strong>: Auf der Folie “Finde den Fehler” suchen die Teilnehmenden kurz selbst, dann auflösen. Kompetente Nutzung setzt Kompetenz voraus.</li>
 <li><strong>Lernen ≠ Leisten</strong>: KI-Output ≠ Lernergebnis</li>
-<li><strong>Schein-Kompetenz</strong>: Oberfläche ohne Substanz</li>
-<li><strong>“The Beach, Not the Ant”</strong>: Lernumgebung gestalten statt Studierende kontrollieren</li>
-<li><strong>Bounded Rationality</strong>: Studierende sind rational. Den Strand umgestalten.</li>
-<li><strong>Ungleiche Wirkung</strong>: Expertise Reversal Effect → Schwächere werden überproportional geschädigt</li>
-<li><strong>5 Leitfragen</strong>: Kurzübersicht als Brücke zu Teil 3</li>
+<li><strong>5 Leitfragen</strong> mit den vier Operationen (Abrufen, Generieren, Verknüpfen, Überwachen)</li>
+<li><strong>3 Diagnose-Fragen</strong>: Vorher, während, nachher</li>
 </ol>
 </section>
-<section id="diagnose-fragen-2-min-raphael" class="level3">
-<h3 class="anchored" data-anchor-id="diagnose-fragen-2-min-raphael">3 Diagnose-Fragen (2 Min) — Raphael</h3>
+<section id="diagnose-fragen-5-min-raphael" class="level3">
+<h3 class="anchored" data-anchor-id="diagnose-fragen-5-min-raphael">3 Diagnose-Fragen (5 Min) — Raphael</h3>
 <ol type="1">
-<li>Tabelle mit den Diagnose-Fragen kurz zeigen (auf der Seite unter den Slides)</li>
-<li>Aktivität: “Wähle eine Frage. Wie würdest du sie in deinem Fach einsetzen?”</li>
-<li>1 Min mit Nachbar:in austauschen</li>
+<li>Folie “3 Diagnose-Fragen” stehen lassen (die Tabelle steht auch auf der Seite unter den Slides)</li>
+<li>Aktivität: “Wähle eine Frage. Wie würdest du sie in deinem Fach einsetzen? Formuliere ein Beispiel.”</li>
+<li>Mit Nachbar:in austauschen</li>
 </ol>
 </section>
-<section id="worked-example-annotierte-bibliografie-1215-min-andrew" class="level3">
-<h3 class="anchored" data-anchor-id="worked-example-annotierte-bibliografie-1215-min-andrew">Worked Example: Annotierte Bibliografie (12–15 Min) — Andrew</h3>
+<section id="vorhersage-vor-der-analyse-3-min-andrew" class="level3">
+<h3 class="anchored" data-anchor-id="vorhersage-vor-der-analyse-3-min-andrew">Vorhersage vor der Analyse (3 Min) — Andrew</h3>
+<p>“Gleich analysieren wir die Aufgabe ‘Annotierte Bibliografie’. Bevor wir starten: Was passiert, wenn ein Studierender diese Aufgabe mithilfe eines LLM löst? Schreibt einen Satz auf.” Die eigene Vorhersage aktiviert das interne Modell und macht die spätere Analyse informativer.</p>
+</section>
+<section id="worked-example-annotierte-bibliografie-ca.-20-min-andrew" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-annotierte-bibliografie-ca.-20-min-andrew">Worked Example: Annotierte Bibliografie (ca. 20 Min) — Andrew</h3>
 <p><strong>Das ist das Herzstück von Teil 2. Gemeinsam durcharbeiten, nicht überspringen.</strong></p>
 <ol type="1">
-<li><strong>Vorhersage</strong> (1 Min): “Gleich analysieren wir die Aufgabe ‘Annotierte Bibliografie’. Bevor wir starten: Was passiert, wenn ein Studierender diese Aufgabe mithilfe eines LLM löst? Schreibt einen Satz auf.” Die eigene Vorhersage aktiviert das interne Modell und macht die spätere Analyse informativer.</li>
-<li>Aufgabe vorlesen: “Studierende suchen 5 Quellen…”</li>
-<li>Fragen 1-5 Schritt für Schritt durchgehen, bei jeder Frage kurz Reaktionen abfragen</li>
-<li><strong>PAUSE vor dem Redesign</strong> (2 Min): “Bevor ihr das Redesign seht: Wie würdet IHR diese Aufgabe umgestalten?” Teilnehmende notieren ihre Idee.</li>
-<li>Redesign-Tabelle zeigen und besprechen</li>
-<li>Drei Erkenntnisse herausarbeiten: Produkt ≠ Prozess, Offloading am richtigen Punkt, Versuch-dann-Prüfe</li>
-<li><strong>Rückkehr zur Vorhersage</strong> (1 Min): “Schaut euch eure Vorhersage von vorhin an. Wo lagt ihr richtig, wo habt ihr etwas über- oder unterschätzt?” Meta-Moment: “Die Lücke zwischen Vorhersage und Analyse IST der Lerneffekt. Ohne eigene Vorhersage hättet ihr die Analyse nur passiv gelesen.”</li>
+<li><strong>Kommentiert vorlesen</strong> (5 Min): Aufgabe, Lernziele, Fragen 1-5 und Diagnose Schritt für Schritt durchgehen, bei jeder Frage kurz Reaktionen abfragen</li>
+<li><strong>Selbsterklärung</strong> (3 Min): “Bevor ihr das Redesign seht: Wie würdet IHR diese Aufgabe umgestalten?” Teilnehmende notieren ihre Idee.</li>
+<li><strong>Redesign</strong> (3 Min): Redesign-Tabelle zeigen und die Phasen kommentieren</li>
+<li><strong>Was zeigt dieses Beispiel?</strong> (4 Min): Lernziele zuerst, dann Operationen; Offloading am richtigen Punkt; Erst selbst, dann KI</li>
+<li><strong>Reflexion</strong> (5 Min): “Welche Aspekte des Redesigns lösen das Problem ‘Auslagern an KI’ zuverlässig, welche verlagern es nur?” Bezug zu Geyers Polmodell und Programmatic Assessment (siehe Reflexions-Box auf der Seite).</li>
 </ol>
 </section>
-<section id="gedächtnis-aktivierung-kernkonzepte-sichern-1-min-raphael" class="level3">
-<h3 class="anchored" data-anchor-id="gedächtnis-aktivierung-kernkonzepte-sichern-1-min-raphael">Gedächtnis-Aktivierung: Kernkonzepte sichern (1 Min) — Raphael</h3>
+<section id="rückkehr-zur-vorhersage-3-min-andrew" class="level3">
+<h3 class="anchored" data-anchor-id="rückkehr-zur-vorhersage-3-min-andrew">Rückkehr zur Vorhersage (3 Min) — Andrew</h3>
+<p>“Schaut euch eure Vorhersage von vorhin an. Wo lagt ihr richtig, wo habt ihr etwas über- oder unterschätzt?” Meta-Moment: “Die Lücke zwischen Vorhersage und Analyse IST der Lerneffekt. Ohne eigene Vorhersage hättet ihr die Analyse nur passiv gelesen.”</p>
+</section>
+<section id="gedächtnis-aktivierung-kernkonzepte-sichern-2-min-raphael" class="level3">
+<h3 class="anchored" data-anchor-id="gedächtnis-aktivierung-kernkonzepte-sichern-2-min-raphael">Gedächtnis-Aktivierung: Kernkonzepte sichern (2 Min) — Raphael</h3>
 <p>Nach dem Worked Example (inkl. Rückkehr zur Vorhersage):</p>
 <ul>
 <li>“Bevor wir weitergehen, notiert in Stichworten: Was ist der Unterschied zwischen Offloading und Outsourcing? Und: Was ist das Evaluationsparadox in einem Satz?”</li>
 <li>Optional (wenn 30 Sekunden übrig): “Vergleicht eure Formulierungen kurz mit dem Nachbarn.”</li>
 </ul>
 <p><strong>Übergabe an Raphael.</strong> Andrew: “Im Worked Example habt ihr gesehen, wie die 5 Leitfragen eine Aufgabe Schritt für Schritt analysieren. Jetzt wendet ihr dasselbe auf eure eigene Aufgabe an. Danach fordert euer Partner eure Analyse als Advocatus Diaboli heraus. Am Ende habt ihr eine konkrete Analyse, eine Peer-Diagnose und einen 1-Satz-Redesign-Plan.”</p>
-<p><strong>Timing-Check:</strong> Du solltest bei ca. 10:40 sein.</p>
+<p><strong>Timing-Check:</strong> Du solltest bei ca. 15:20 sein.</p>
 <ul>
 <li><strong>Wenn du früher fertig bist:</strong> Mehr Diskussion beim Worked Example, oder eine der Nachlesen-Abschnitte kurz ansprechen (ungleiche Wirkung eignet sich gut).</li>
-<li><strong>Wenn du später dran bist:</strong> Die Aktivität zu den 3 Diagnose-Fragen kann entfallen (ist nur 1 Min). Das Worked Example nicht kürzen.</li>
+<li><strong>Wenn du später dran bist:</strong> Die Aktivität zu den 3 Diagnose-Fragen kann entfallen (spart 5 Min). Das Worked Example nicht kürzen.</li>
 </ul>
 </section>
 </section>
 <section id="buffer" class="level2">
-<h2 class="anchored" data-anchor-id="buffer">10:40–10:50: Buffer (10 Min)</h2>
-<p>Genuine Pause. Nichts geplant.</p>
+<h2 class="anchored" data-anchor-id="buffer">15:20–15:30: Flexible Zeit (10 Min)</h2>
+<p>Puffer, falls Teil 2 überzieht. Sonst früher in die Pause gehen. Keinen neuen Inhalt einschieben.</p>
 <ul>
-<li>Durchatmen. Wasser holen.</li>
-<li>Sicherstellen, dass alle ihre mitgebrachte Aufgabe griffbereit haben</li>
+<li>Vor der Pause sicherstellen, dass alle ihre mitgebrachte Aufgabe griffbereit haben</li>
 <li>Wer keine hat: <a href="../../03-praxis/fallstudien/">Fallstudien</a> als Ersatz verteilen (Tab “Leitfragen-Analyse (Teil 3)” verwenden)</li>
-<li>Falls du Zeit übrig hast: Das ist gut. Nutze sie nicht.</li>
 </ul>
 </section>
+<section id="pause2" class="level2">
+<h2 class="anchored" data-anchor-id="pause2">15:30–15:50: Pause (20 Min)</h2>
+</section>
 <section id="teil3" class="level2">
-<h2 class="anchored" data-anchor-id="teil3">10:50–11:25: Teil 3 – Vom Wissen zum Handeln (35 Min)</h2>
+<h2 class="anchored" data-anchor-id="teil3">15:50–16:30: Teil 3 – Vom Wissen zum Handeln (40 Min)</h2>
 <p><strong>Seite:</strong> <a href="../../03-praxis/">Vom Wissen zum Handeln</a> | <strong>Raphael moderiert durchgehend</strong></p>
-<section id="gedächtnis-aktivierung-2-min" class="level3">
-<h3 class="anchored" data-anchor-id="gedächtnis-aktivierung-2-min">Gedächtnis-Aktivierung (2 Min)</h3>
+<section id="gedächtnis-aktivierung-3-min" class="level3">
+<h3 class="anchored" data-anchor-id="gedächtnis-aktivierung-3-min">Gedächtnis-Aktivierung (3 Min)</h3>
 <ul>
 <li>“Versucht, die 5 Leitfragen aus dem Gedächtnis zu notieren. Es geht nicht um exakte Formulierungen, sondern um den Kern jeder Frage. Lücken sind willkommen: Sie zeigen euch, wo ihr bei der Anwendung besonders aufmerksam sein solltet.”</li>
 <li>Dann vergleichen mit den <a href="../../02-ki-und-lernen/5-leitfragen/">5 Leitfragen</a></li>
 <li>“Wo sind die grössten Unterschiede? Genau diese Stellen sind die produktivsten Lernmomente.”</li>
 </ul>
 </section>
-<section id="aktivität-think-pair-share-mit-advocatus-diaboli-33-min" class="level3">
-<h3 class="anchored" data-anchor-id="aktivität-think-pair-share-mit-advocatus-diaboli-33-min">Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (33 Min)</h3>
+<section id="aktivität-think-pair-share-mit-advocatus-diaboli-37-min" class="level3">
+<h3 class="anchored" data-anchor-id="aktivität-think-pair-share-mit-advocatus-diaboli-37-min">Aktivität: THINK-PAIR-SHARE mit Advocatus Diaboli (37 Min)</h3>
 <p><strong>THINK (10 Min, analog)</strong></p>
 <ul>
 <li>“Bildschirme für einen Moment schliessen. Analysiert eure Aufgabe auf Papier.”</li>
@@ -654,15 +652,15 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 <li>Soziale Arbeit: “Das ‘Beach, Not the Ant’-Prinzip entspricht dem systemischen Denken, das euer Fach prägt.”</li>
 </ul></li>
 </ul>
-<p><strong>PAIR: Advocatus Diaboli (12 Min)</strong></p>
+<p><strong>PAIR: Advocatus Diaboli (14 Min)</strong></p>
 <ul>
 <li>Paare bilden, Timer starten</li>
-<li>Person A stellt vor (2-3 Min): Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung</li>
-<li>Person B als Advocatus Diaboli (2-3 Min): “Könnte eine Studierende das Denken nach deiner Änderung immer noch delegieren? Wie?” und “Welche Diagnose-Frage würde sie bestehen, welche nicht?”</li>
-<li>Rollen tauschen (4-6 Min)</li>
+<li>Person A stellt vor (3 Min): Aufgabe, Analyse, grösste Schwachstelle, vorgeschlagene Änderung</li>
+<li>Person B als Advocatus Diaboli (3 Min): “Könnte eine Studierende das Denken nach deiner Änderung immer noch delegieren? Wie?” und “Welche Diagnose-Frage würde sie bestehen, welche nicht?”</li>
+<li>Rollen tauschen (6 Min)</li>
 <li>Gemeinsam (2 Min): Einen 1-Satz-Redesign pro Aufgabe formulieren</li>
 </ul>
-<p><strong>SHARE (5 Min)</strong></p>
+<p><strong>SHARE (7 Min)</strong></p>
 <ul>
 <li>2-3 Beispiele im Plenum</li>
 <li>Muster herausarbeiten: “Welche Schwachstellen tauchen wiederholt auf?”</li>
@@ -673,14 +671,14 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 <section id="konsolidierung-5-min-individuell" class="level3">
 <h3 class="anchored" data-anchor-id="konsolidierung-5-min-individuell">Konsolidierung (5 Min, individuell)</h3>
 <ul>
-<li>“Schreibe auf: Welche <em>eine</em> Änderung setzt ihr als erstes um? Und: Welches Konzept hat eure Haltung zu KI am meisten verändert?”</li>
+<li>“Schreibe auf: Welche <em>eine</em> Änderung an eurer Aufgabe setzt ihr als erstes um? Und: Welches Konzept hat eure Haltung zu KI am meisten verändert?”</li>
 <li>“Diese Notiz nehmt ihr mit. Sie ist euer Umsetzungsplan.”</li>
 </ul>
-<p><strong>Timing-Check:</strong> Du solltest bei ca. 11:25 sein. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.</p>
+<p><strong>Timing-Check:</strong> Du solltest bei ca. 16:30 sein. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.</p>
 </section>
 </section>
 <section id="overflow" class="level2">
-<h2 class="anchored" data-anchor-id="overflow">11:25–11:40: Buffer / Overflow (15 Min)</h2>
+<h2 class="anchored" data-anchor-id="overflow">16:30–16:40: Flexible Zeit / Overflow (10 Min)</h2>
 <ul>
 <li>Falls Teil 3 pünktlich fertig: Durchatmen, Raum für spontane Fragen, früher ins Closing starten</li>
 <li>Falls Teil 3 länger dauert: Diese Zeit absorbiert die Verzögerung</li>
@@ -688,13 +686,13 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 </ul>
 </section>
 <section id="abschluss" class="level2">
-<h2 class="anchored" data-anchor-id="abschluss">11:40–12:00: Transfer &amp; Abschluss (20 Min)</h2>
+<h2 class="anchored" data-anchor-id="abschluss">16:40–17:00: Transfer &amp; Abschluss (20 Min)</h2>
 <p><strong>Seite:</strong> <a href="../diskussion/">Transfer &amp; Abschluss</a> | <strong>Raphael moderiert, Andrew schliesst mit Take-Away</strong></p>
 <section id="was-nehme-ich-mit-6-min-individuell" class="level3">
 <h3 class="anchored" data-anchor-id="was-nehme-ich-mit-6-min-individuell">Was nehme ich mit? (6 Min, individuell)</h3>
 <ul>
 <li>“Welche <strong>Erkenntnis</strong> aus dem Workshop war am wichtigsten?”</li>
-<li>“Welche <strong>eine Änderung</strong> an einer Aufgabe setzt du als erstes um? Wann konkret?” (Kalendertermin einfordern)</li>
+<li>“Welche <strong>eine Änderung</strong> in deiner Lehre setzt du als erstes um? Wann konkret?” (Kalendertermin einfordern)</li>
 <li>“Wann bearbeitest du die <em>Rückkehr zu den Vorhersagen</em>?” (Kalendertermin einfordern)</li>
 <li>“Wie kannst du die <strong>5 Leitfragen</strong> in deiner Lehre einsetzen?”</li>
 </ul>
@@ -714,8 +712,8 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 <li>“Welche Momente waren am anstrengendsten? War die Anstrengung eher produktiv (Nachdenken, Verknüpfen) oder unproduktiv (Orientierungslosigkeit, unklare Anleitung)?” (1 Min)</li>
 </ul>
 </section>
-<section id="reflexion-3er-gruppen-5-min" class="level3">
-<h3 class="anchored" data-anchor-id="reflexion-3er-gruppen-5-min">Reflexion: 3er-Gruppen (5 Min)</h3>
+<section id="reflexion-3er-gruppen-6-min" class="level3">
+<h3 class="anchored" data-anchor-id="reflexion-3er-gruppen-6-min">Reflexion: 3er-Gruppen (6 Min)</h3>
 <ul>
 <li>1 Minute pro Person: produktive und unproduktive Anstrengungsmomente teilen</li>
 <li>Gemeinsam (3 Min): “Welche Elemente des Scaffolding lassen sich in der Heranführung an die Praxisaufgabe erkennen?”</li>
@@ -755,15 +753,6 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 </section>
 <section id="varianten" class="level2">
 <h2 class="anchored" data-anchor-id="varianten">Varianten</h2>
-<section id="wenn-nur-90-minuten-verfügbar" class="level3">
-<h3 class="anchored" data-anchor-id="wenn-nur-90-minuten-verfügbar">Wenn nur 90 Minuten verfügbar</h3>
-<ul>
-<li>Teil 1 auf 25 Min kürzen: Slides straffen, Fallstudien-Analyse auf 5 Min</li>
-<li>Teil 2 auf 20 Min: Slides + Worked Example (ohne Diagnose-Fragen-Aktivität)</li>
-<li>Teil 3 auf 25 Min: THINK (8 Min) + PAIR Advocatus Diaboli (10 Min) + kurze Konsolidierung (3 Min), ohne SHARE</li>
-<li>Abschluss auf 10 Min</li>
-</ul>
-</section>
 <section id="wenn-die-gruppe-sehr-ki-erfahren-ist" class="level3">
 <h3 class="anchored" data-anchor-id="wenn-die-gruppe-sehr-ki-erfahren-ist">Wenn die Gruppe sehr KI-erfahren ist</h3>
 <ul>
@@ -784,7 +773,7 @@ div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.c
 </section>
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Wiederverwendung</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a></div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
