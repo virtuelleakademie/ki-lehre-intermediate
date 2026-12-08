@@ -226,7 +226,7 @@ We need an example here -->
 :::{.column width="50%"}
 | Prinzip | Für Anfänger | Für Fortgeschrittene |
 |---------|--------------|----------------------|
-| **Worked Examples** | Reduziert kognitive Last | Redundante Information erzeugt extrinsische Last |
+| **Worked Examples** | Reduziert kognitive Last ("Scaffolding") | Redundante Information erzeugt extrinsische Last |
 | **Problem Solving** | Überfordert Arbeitsgedächtnis | Verfeinert und vernetzt bestehende Schemata |
 
 :::
