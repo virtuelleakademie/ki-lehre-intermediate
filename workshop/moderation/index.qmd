@@ -32,7 +32,7 @@ Minute-für-Minute Anleitung für die Durchführung des Workshops. Diese Seite e
 - WLAN-Zugang für Teilnehmende sicherstellen
 
 
-## 09:00--09:05: Einstieg (5 Min) {#einstieg}
+## 13:00--13:20: Einstieg (20 Min) {#einstieg}
 
 ### Generierungsaktivität (5 Min) — Raphael
 
@@ -51,7 +51,7 @@ Minute-für-Minute Anleitung für die Durchführung des Workshops. Diese Seite e
 **Übergang (Advance Organizer):** "In den nächsten 45 Minuten legen wir die Grundlage für eine Entscheidung, die ihr täglich trefft: Wann sollen eure Studierenden KI nutzen, und wann nicht? Ohne ein Verständnis der kognitiven Architektur lässt sich diese Frage nicht fundiert beantworten. Das klingt vielleicht theoretisch, aber in Teil 3 braucht ihr genau dieses Verständnis, um eure eigenen Aufgaben zu analysieren."
 
 
-## 09:05--09:50: Teil 1 -- Lernen verstehen (45 Min) {#teil1}
+## 13:20--14:05: Teil 1 -- Lernen verstehen (45 Min) {#teil1}
 
 **Seite:** [Wie Menschen lernen](../../01-lernen-verstehen/)
 
@@ -123,37 +123,35 @@ Diese Pausen kosten 1 Minute, erlauben aber die Auffrischung zerfallender Gedäc
 - "Schreibe einen Satz auf, bevor wir in die Pause gehen."
 - Das ist Konsolidierung vor dem Kontextwechsel.
 
-**Timing-Check:** Du solltest bei ca. 09:45--09:50 sein.
+**Timing-Check:** Du solltest bei ca. 14:00--14:05 sein.
 
 - **Wenn du früher fertig bist:** Fallstudien-Diskussion vertiefen oder Pro-Tip "Wie die Konzepte zusammenhängen" gemeinsam anschauen.
 - **Wenn du später dran bist:** Die Gedächtnis-Aktivierung kann auf 30 Sekunden gekürzt werden. Die Fallstudien-Analyse nicht kürzen, sie ist die wichtigste Anwendung.
 
 
-## 09:50--10:05: Pause (15 Min) {#pause}
+## 14:05--14:20: Pause (15 Min) {#pause}
 
 - Karten aus der Generierungsaktivität aufbewahren (brauchst du am Schluss)
 - Slides für Teil 2 laden
 - Browser-Tab auf [Teil 2](../../02-ki-und-lernen/) vorbereiten
 
 
-## 10:05--10:10: Gedächtnis-Aktivierung (5 Min) {#retrieval}
-
-**Seite:** [KI & Lernen](../../02-ki-und-lernen/) (ganz oben) | **Raphael**
-
-1. "Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen. Ergänze bei jedem Konzept in einem Satz, *warum es für den KI-Einsatz relevant ist*. Lücken sind willkommen: Sie zeigen, wo ihr beim Weiterhören besonders aufmerksam sein könnt."
-2. 2 Min individuell schreiben
-3. 2 Min zu zweit vergleichen: "Wo sind die grössten Unterschiede?"
-4. Kurz im Plenum: "Was war überraschend schwierig zu erinnern?"
-5. Meta-Moment: "Diese Übung demonstriert genau das Prinzip, das sie testet."
-
-**Übergang:** "Jetzt die Frage: Was bedeutet das alles für KI?"
-
-
-## 10:10--10:40: Teil 2 -- KI & Lernen (30 Min) {#teil2}
+## 14:20--15:20: Teil 2 -- KI & Lernen (60 Min) {#teil2}
 
 **Seite:** [KI & Lernen](../../02-ki-und-lernen/)
 
-### Slides: Was bedeutet das für KI? (8--10 Min) — Andrew
+### Gedächtnis-Aktivierung (8 Min) — Raphael {#retrieval}
+
+Ganz oben auf der Seite.
+
+1. "Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen. Ergänze bei jedem Konzept in einem Satz, *warum es für den KI-Einsatz relevant ist*. Lücken sind willkommen: Sie zeigen, wo ihr beim Weiterhören besonders aufmerksam sein könnt."
+2. 3 Min individuell schreiben
+3. 5 Min zu zweit vergleichen: "Wo sind die grössten Unterschiede? Was war überraschend schwierig zu erinnern?"
+4. Meta-Moment: "Diese Übung demonstriert genau das Prinzip, das sie testet."
+
+**Übergang:** "Jetzt die Frage: Was bedeutet das alles für KI?"
+
+### Slides: Was bedeutet das für KI? (ca. 20 Min) — Andrew
 
 Präsentiere die Slides. Kernbotschaften:
 
@@ -166,25 +164,25 @@ Präsentiere die Slides. Kernbotschaften:
 7. **Ungleiche Wirkung**: Expertise Reversal Effect → Schwächere werden überproportional geschädigt
 8. **5 Leitfragen**: Kurzübersicht als Brücke zu Teil 3
 
-### 3 Diagnose-Fragen (2 Min) — Raphael
+### 3 Diagnose-Fragen (5 Min) — Raphael
 
 1. Tabelle mit den Diagnose-Fragen kurz zeigen (auf der Seite unter den Slides)
-2. Aktivität: "Wähle eine Frage. Wie würdest du sie in deinem Fach einsetzen?"
-3. 1 Min mit Nachbar:in austauschen
+2. Aktivität: "Wähle eine Frage. Wie würdest du sie in deinem Fach einsetzen? Formuliere ein Beispiel."
+3. Mit Nachbar:in austauschen
 
-### Worked Example: Annotierte Bibliografie (12--15 Min) — Andrew
+### Worked Example: Annotierte Bibliografie (ca. 26 Min) — Andrew
 
 **Das ist das Herzstück von Teil 2. Gemeinsam durcharbeiten, nicht überspringen.**
 
-1. **Vorhersage** (1 Min): "Gleich analysieren wir die Aufgabe 'Annotierte Bibliografie'. Bevor wir starten: Was passiert, wenn ein Studierender diese Aufgabe mithilfe eines LLM löst? Schreibt einen Satz auf." Die eigene Vorhersage aktiviert das interne Modell und macht die spätere Analyse informativer.
+1. **Vorhersage** (3 Min): "Gleich analysieren wir die Aufgabe 'Annotierte Bibliografie'. Bevor wir starten: Was passiert, wenn ein Studierender diese Aufgabe mithilfe eines LLM löst? Schreibt einen Satz auf." Die eigene Vorhersage aktiviert das interne Modell und macht die spätere Analyse informativer.
 2. Aufgabe vorlesen: "Studierende suchen 5 Quellen..."
 3. Fragen 1-5 Schritt für Schritt durchgehen, bei jeder Frage kurz Reaktionen abfragen
-4. **PAUSE vor dem Redesign** (2 Min): "Bevor ihr das Redesign seht: Wie würdet IHR diese Aufgabe umgestalten?" Teilnehmende notieren ihre Idee.
+4. **PAUSE vor dem Redesign** (3 Min): "Bevor ihr das Redesign seht: Wie würdet IHR diese Aufgabe umgestalten?" Teilnehmende notieren ihre Idee.
 5. Redesign-Tabelle zeigen und besprechen
 6. Drei Erkenntnisse herausarbeiten: Produkt ≠ Prozess, Offloading am richtigen Punkt, Versuch-dann-Prüfe
-7. **Rückkehr zur Vorhersage** (1 Min): "Schaut euch eure Vorhersage von vorhin an. Wo lagt ihr richtig, wo habt ihr etwas über- oder unterschätzt?" Meta-Moment: "Die Lücke zwischen Vorhersage und Analyse IST der Lerneffekt. Ohne eigene Vorhersage hättet ihr die Analyse nur passiv gelesen."
+7. **Rückkehr zur Vorhersage** (3 Min): "Schaut euch eure Vorhersage von vorhin an. Wo lagt ihr richtig, wo habt ihr etwas über- oder unterschätzt?" Meta-Moment: "Die Lücke zwischen Vorhersage und Analyse IST der Lerneffekt. Ohne eigene Vorhersage hättet ihr die Analyse nur passiv gelesen."
 
-### Gedächtnis-Aktivierung: Kernkonzepte sichern (1 Min) — Raphael
+### Gedächtnis-Aktivierung: Kernkonzepte sichern (2 Min) — Raphael
 
 Nach dem Worked Example (inkl. Rückkehr zur Vorhersage):
 
@@ -193,13 +191,13 @@ Nach dem Worked Example (inkl. Rückkehr zur Vorhersage):
 
 **Übergabe an Raphael.** Andrew: "Im Worked Example habt ihr gesehen, wie die 5 Leitfragen eine Aufgabe Schritt für Schritt analysieren. Jetzt wendet ihr dasselbe auf eure eigene Aufgabe an. Danach fordert euer Partner eure Analyse als Advocatus Diaboli heraus. Am Ende habt ihr eine konkrete Analyse, eine Peer-Diagnose und einen 1-Satz-Redesign-Plan."
 
-**Timing-Check:** Du solltest bei ca. 10:40 sein.
+**Timing-Check:** Du solltest bei ca. 15:20 sein.
 
 - **Wenn du früher fertig bist:** Mehr Diskussion beim Worked Example, oder eine der Nachlesen-Abschnitte kurz ansprechen (ungleiche Wirkung eignet sich gut).
-- **Wenn du später dran bist:** Die Aktivität zu den 3 Diagnose-Fragen kann entfallen (ist nur 1 Min). Das Worked Example nicht kürzen.
+- **Wenn du später dran bist:** Die Aktivität zu den 3 Diagnose-Fragen kann entfallen (spart 5 Min). Das Worked Example nicht kürzen.
 
 
-## 10:40--10:50: Buffer (10 Min) {#buffer}
+## 15:20--15:30: Flexible Zeit (10 Min) {#buffer}
 
 Genuine Pause. Nichts geplant.
 
@@ -209,7 +207,10 @@ Genuine Pause. Nichts geplant.
 - Falls du Zeit übrig hast: Das ist gut. Nutze sie nicht.
 
 
-## 10:50--11:25: Teil 3 -- Vom Wissen zum Handeln (35 Min) {#teil3}
+## 15:30--15:50: Pause (20 Min) {#pause2}
+
+
+## 15:50--16:30: Teil 3 -- Vom Wissen zum Handeln (40 Min) {#teil3}
 
 **Seite:** [Vom Wissen zum Handeln](../../03-praxis/) | **Raphael moderiert durchgehend**
 
@@ -253,17 +254,17 @@ Genuine Pause. Nichts geplant.
 - "Schreibe auf: Welche *eine* Änderung setzt ihr als erstes um? Und: Welches Konzept hat eure Haltung zu KI am meisten verändert?"
 - "Diese Notiz nehmt ihr mit. Sie ist euer Umsetzungsplan."
 
-**Timing-Check:** Du solltest bei ca. 11:25 sein. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.
+**Timing-Check:** Du solltest bei ca. 16:25 sein. Die restlichen 5 Min sind Puffer. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.
 
 
-## 11:25--11:40: Buffer / Overflow (15 Min) {#overflow}
+## 16:30--16:40: Flexible Zeit / Overflow (10 Min) {#overflow}
 
 - Falls Teil 3 pünktlich fertig: Durchatmen, Raum für spontane Fragen, früher ins Closing starten
 - Falls Teil 3 länger dauert: Diese Zeit absorbiert die Verzögerung
 - Falls die Gruppe engagiert diskutiert: Muster-Diskussion hier vertiefen
 
 
-## 11:40--12:00: Transfer & Abschluss (20 Min) {#abschluss}
+## 16:40--17:00: Transfer & Abschluss (20 Min) {#abschluss}
 
 **Seite:** [Transfer & Abschluss](../diskussion/) | **Raphael moderiert, Andrew schliesst mit Take-Away**
 

@@ -10,14 +10,20 @@ Was bedeuten die Erkenntnisse aus der Lernforschung für den Einsatz von KI in d
 
 ## {{< bi file-slides >}} Slides
 
-::: {.active-processing}
-### Gedächtnis-Aktivierung (5 Min)
+::: {.facilitator}
+### Slides und Übergang zum Worked Example (ca. 35 Min)
 
-Bevor wir weitergehen: **Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen.** Ergänze bei jedem Konzept in einem Satz, *warum es für den KI-Einsatz in der Lehre relevant ist*.
+Präsentiere die Slides. Kernbotschaften: Offloading vs. Outsourcing, Evaluationsparadox, Lernen ≠ Leisten, 5 Leitfragen mit den vier Operationen (Abrufen, Generieren, Verknüpfen, Überwachen), 3 Diagnose-Fragen. Die Diagnose-Fragen sind in den Slides enthalten. Nach den Slides die Aktivität (unten) durchführen, dann direkt zum Worked Example übergehen.
+:::
+
+::: {.active-processing}
+### Gedächtnis-Aktivierung (8 Min)
+
+Bevor wir weitergehen: **Schreibe 3 zentrale Konzepte aus Teil 1 auf, ohne Notizen (3 Min).** Ergänze bei jedem Konzept in einem Satz, *warum es für den KI-Einsatz in der Lehre relevant ist*.
 
 Lücken sind willkommen: Sie zeigen dir, wo du beim Weiterhören besonders aufmerksam sein kannst.
 
-**Dann (2 Min):** Vergleicht zu zweit eure Konzepte. Wo sind die grössten Unterschiede? Was war überraschend schwierig zu erinnern?
+**Dann (5 Min):** Vergleicht zu zweit eure Konzepte. Wo sind die grössten Unterschiede? Was war überraschend schwierig zu erinnern?
 
 *Diese Übung demonstriert genau das Prinzip, das sie testet: Abrufpraxis nach einer Verzögerung. Dass es sich anstrengend anfühlt, signalisiert, dass Abrufprozesse aktiv sind, und genau diese Prozesse festigen das Gelernte.*
 :::
@@ -26,12 +32,6 @@ Lücken sind willkommen: Sie zeigen dir, wo du beim Weiterhören besonders aufme
 ### Was bedeutet das für KI?
 
 {{< revealjs file="../slides/ki-und-lernen/index.html" height="500px" class="ratio ratio-16x9" >}}
-
-::: {.facilitator}
-### Slides und Übergang zum Worked Example (ca. 10 Min)
-
-Präsentiere die Slides. Kernbotschaften: Offloading vs. Outsourcing, Evaluationsparadox, Lernen ≠ Leisten, 5 Leitfragen mit den vier Operationen (Abrufen, Generieren, Verknüpfen, Überwachen), 3 Diagnose-Fragen. Die Diagnose-Fragen sind in den Slides enthalten. Nach den Slides die Aktivität (unten) durchführen, dann direkt zum Worked Example übergehen.
-:::
 
 
 ### Wie erkennt man, wo auf dem Spektrum man steht?
@@ -85,9 +85,9 @@ Gleich analysieren wir gemeinsam eine typische Aufgabe ("Annotierte Bibliografie
 ## {{< bi lightbulb >}} Worked Example
 
 ::: {.facilitator}
-### Worked Example gemeinsam durchgehen (ca. 12 Min)
+### Worked Example gemeinsam durchgehen (ca. 20 Min)
 
-Dieses Beispiel Schritt für Schritt gemeinsam durcharbeiten. Jeden Schritt vorlesen oder zusammenfassen, dann kurz Reaktionen abfragen. Vor dem Redesign PAUSE für die Selbsterklärung (2 Min). Dann das Redesign zeigen und die drei Erkenntnisse besprechen.
+Dieses Beispiel Schritt für Schritt gemeinsam durcharbeiten. Jeden Schritt vorlesen oder zusammenfassen, dann kurz Reaktionen abfragen. Vor dem Redesign PAUSE für die Selbsterklärung (3 Min). Dann das Redesign zeigen und die drei Erkenntnisse besprechen.
 :::
 
 Bevor ihr die Leitfragen auf eure eigenen Aufgaben anwendet, schauen wir uns gemeinsam an, wie eine Analyse Schritt für Schritt aussehen könnte.
@@ -161,7 +161,7 @@ Alle vier Kernoperationen werden von KI übernommen. Das Lernen wird nicht unter
 :::
 
 ::: {.active-processing}
-### Selbsterklärung (2 Min)
+### Selbsterklärung (3 Min)
 
 **Bevor ihr das Redesign seht:** Notiert basierend auf der Diagnose, wie würdet *ihr* diese Aufgabe umgestalten? Was müsste sich ändern, damit der Denkprozess geschützt ist?
 
@@ -212,7 +212,7 @@ Die eigene Synthese (Phase 3) aktiviert Abrufen und Generieren. Der Vergleich mi
 :::
 
 ::: {.active-processing}
-### Rückkehr zur Vorhersage (1 Min)
+### Rückkehr zur Vorhersage (3 Min)
 
 Schau dir deine Vorhersage von vorhin an: Was passiert, wenn ein Studierender den Aufgabentext als Prompt eingibt?
 
@@ -222,7 +222,7 @@ Schau dir deine Vorhersage von vorhin an: Was passiert, wenn ein Studierender de
 :::
 
 ::: {.active-processing}
-### Gedächtnis-Aktivierung (1 Min)
+### Gedächtnis-Aktivierung (2 Min)
 
 Bevor wir weitergehen, notiere in Stichworten:
 

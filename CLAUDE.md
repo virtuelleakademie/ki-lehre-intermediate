@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-German-language Quarto website for a 180-minute (3 Stunden) BFH (Bern University of Applied Sciences) workshop on AI in higher education teaching. Part of a multi-workshop suite (beginner, intermediate, advanced, refresher). The workshop is pedagogically self-modeling: it teaches learning science principles while using those same principles in its delivery.
+German-language Quarto website for a 240-minute (4 Stunden) BFH (Bern University of Applied Sciences) workshop on AI in higher education teaching. Part of a multi-workshop suite (beginner, intermediate, advanced, refresher). The workshop is pedagogically self-modeling: it teaches learning science principles while using those same principles in its delivery.
 
 - **Site URL:** https://virtuelleakademie.github.io/ki-lehre-intermediate/
 - **Language:** German (content), English (code/config)
@@ -27,10 +27,10 @@ Python venv at `.venv/` with `requirements.txt` (Jupyter, OpenAI SDK).
 
 | Directory | Part | Duration | Focus |
 |-----------|------|----------|-------|
-| `workshop/` | Opening/Closing | — | Generation effect opening, discussion closing |
-| `01-lernen-verstehen/` | Teil 1 | 50 min | Learning science backbone (cognitive architecture, schemas, expertise) |
-| `02-ki-und-lernen/` | Teil 2 | 30 min | AI implications (cognitive offloading, evaluation paradox) |
-| `03-praxis/` | Teil 3 | 55 min | Assignment redesign via 5-question framework + agent design |
+| `workshop/` | Opening/Closing | 20 + 20 min | Generation effect opening, discussion closing |
+| `01-lernen-verstehen/` | Teil 1 | 45 min | Learning science backbone (cognitive architecture, schemas, expertise) |
+| `02-ki-und-lernen/` | Teil 2 | 60 min | AI implications (cognitive offloading, evaluation paradox) |
+| `03-praxis/` | Teil 3 | 40 min | Assignment redesign via 5-question framework + agent design |
 
 ### Slides
 
