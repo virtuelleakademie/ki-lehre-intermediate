@@ -4,35 +4,35 @@
     "href": "slides/wie-menschen-lernen/index.html#ki-steigert-produktivität",
     "title": "Wie Menschen lernen",
     "section": "KI steigert Produktivität",
-    "text": "KI steigert Produktivität\nKI verbessert Leistung bei kognitiven Aufgaben\n\nRoutineaufgaben werden schneller erledigt\nKreative Arbeit wird unterstützt\nQualität steigt (bei Expert:innen)\n\n\n\nDell’Acqua u. a. (2023); Toner-Rodgers (2025)"
+    "text": "KI steigert Produktivität\nKI verbessert Leistung bei kognitiven Aufgaben\n\nRoutineaufgaben werden schneller erledigt\nKreative Arbeit wird unterstützt\nQualität steigt (bei Expert:innen)\n\n\n\nBeispiele: - Mathematiker loesen mit KI-Hilfe Jahrtausendprobleme - Informatiker identifizieren & nutzen mit KI Schwarstellen in IT-Infrastruktur - Cui: Software-Entwickler in realen unternehmen mit KI produktiver\n\n\nCui u. a. (2024); Dell’Acqua u. a. (2023)"
   },
   {
-    "objectID": "slides/wie-menschen-lernen/index.html#aber-es-gibt-nebenwirkungen",
-    "href": "slides/wie-menschen-lernen/index.html#aber-es-gibt-nebenwirkungen",
+    "objectID": "slides/wie-menschen-lernen/index.html#aber-es-gibt-hinweise-auf-nebenwirkungen",
+    "href": "slides/wie-menschen-lernen/index.html#aber-es-gibt-hinweise-auf-nebenwirkungen",
     "title": "Wie Menschen lernen",
-    "section": "Aber es gibt Nebenwirkungen",
-    "text": "Aber es gibt Nebenwirkungen\n\nFähigkeitsatrophie: Eigene Fähigkeiten verkümmern bei dauerhafter KI-Nutzung\n\n\nOhne Training setzen Menschen KI für ungeeignete Aufgaben ein\n\n\n\nCui u. a. (2024)"
+    "section": "Aber es gibt Hinweise auf Nebenwirkungen",
+    "text": "Aber es gibt Hinweise auf Nebenwirkungen\n\nFähigkeitsatrophie: Eigene Fähigkeiten verkümmern bei dauerhafter KI-Nutzung\n\n\nOhne Training setzen Menschen KI für ungeeignete Aufgaben ein\n\n\n\n\nShen & Tamkin: Entwickler lernen Python-Bibliothek mit und ohne KI - mit schlechter im Verständnistest\nDell’Acqua: Jagged Frontier - scher vorherzusagen, was KI kann und was nicht CAVE: Dies ist anekdotisch. Es gibt noch keine gesicherte Evidenz (O’Neill 2026; Bartos et al. 2026)\n\n\n\nDell’Acqua u. a. (2023); Shen und Tamkin (2026)"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#section",
     "href": "slides/wie-menschen-lernen/index.html#section",
     "title": "Wie Menschen lernen",
     "section": "",
-    "text": "Sollten Lernende überhaupt produktiver sein?\n\n\nWas ist, wenn der kognitive Prozess beim Lernen wichtiger ist als das Ergebnis?"
+    "text": "Sollten Lernende überhaupt produktiver sein?\n\nWas ist, wenn der kognitive Prozess beim Lernen wichtiger ist als das Ergebnis?\n\n\nT: Was ist lernen?"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#experten-vs.-anfänger",
     "href": "slides/wie-menschen-lernen/index.html#experten-vs.-anfänger",
     "title": "Wie Menschen lernen",
     "section": "Experten vs. Anfänger",
-    "text": "Experten vs. Anfänger\n\n\n\n\n\nExperten haben besser organisierte Wissensstrukturen (Schemata), die Anfänger erst aufbauen müssen. Die kognitive Architektur ist bei allen Menschen gleich (Sweller 2023)."
+    "text": "Experten vs. Anfänger\n\n\n\n\n\nExperten haben besser organisierte Wissensstrukturen (Schemata), die Anfänger erst aufbauen müssen. Die kognitive Architektur ist bei allen Menschen gleich (Sweller 2023).\n\n\n\n\n\n\n\n\n\n\nStudie: Konstellationen memorieren. Experten vs. Novizen; reale vs. nicht-reale Konstellationen. Experten merken nur reale Konstellationen besser. –&gt; Keine bessere Hadware. T: Wenn nicht Hardware, was dann?"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#gleiche-hardware-unterschiedliche-software",
     "href": "slides/wie-menschen-lernen/index.html#gleiche-hardware-unterschiedliche-software",
     "title": "Wie Menschen lernen",
     "section": "Gleiche Hardware, unterschiedliche Software",
-    "text": "Gleiche Hardware, unterschiedliche Software\n\n\n\n\n\n\n\n\nDimension\nAnfänger\nExperten\n\n\n\n\nSehen\nEinzelne Teile\nBedeutungsvolle Muster\n\n\nVerarbeiten\nSchritt-für-Schritt\nAutomatische Prozeduren\n\n\nWissen\nIsolierte Fakten\nVernetzte Schemata"
+    "text": "Gleiche Hardware, unterschiedliche Software\n\n\n\n\n\n\n\n\nDimension\nAnfänger\nExperten\n\n\n\n\nSehen\nEinzelne Teile\nBedeutungsvolle Muster\n\n\nVerarbeiten\nSchritt-für-Schritt\nAutomatische Prozeduren\n\n\nWissen\nIsolierte Fakten\nVernetzte Schemata\n\n\n\n\n\nAussensicht. Beispiele: - Schach: Anfänger merken sich einzelne Figuren, Experten Muster - Chi, Feltovich & Glaser 1981: Physik-Textaufaben: Anfänger kategoriesieren nach Oberflächenmerkmalen (z.B. “schiefe Ebene”, “Feder”, …), Experten nach Tiefenstruktur (z.B. 2. Newtonsches Gesetz,…) T: Schemata sind hier das Zentrale."
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#gleiche-hardware-unterschiedliche-software-1",
@@ -46,21 +46,21 @@
     "href": "slides/wie-menschen-lernen/index.html#was-organisierte-schemata-ermöglichen",
     "title": "Wie Menschen lernen",
     "section": "Was organisierte Schemata ermöglichen",
-    "text": "Was organisierte Schemata ermöglichen\nGut vernetzte Schemata ermöglichen Transfer: Wissen auf neue, unbekannte Situationen anwenden.\n\nAnfänger sehen Oberflächenmerkmale. Experten erkennen die Tiefenstruktur und können Wissen auf neue Probleme übertragen.\n\n\n\n\n\nTransfer ist das eigentliche Ziel von Hochschulbildung. Wir unterrichten nicht, damit Studierende bekannte Aufgaben lösen. Wir unterrichten, damit sie mit unbekannten Situationen umgehen können."
+    "text": "Was organisierte Schemata ermöglichen\nGut vernetzte Schemata ermöglichen Transfer: Wissen auf neue, unbekannte Situationen anwenden.\n\nAnfänger sehen Oberflächenmerkmale. Experten erkennen die Tiefenstruktur und können Wissen auf neue Probleme übertragen.\n\n\n\n\n\nTransfer ist das eigentliche Ziel von Hochschulbildung. Wir unterrichten nicht, damit Studierende bekannte Aufgaben lösen. Wir unterrichten, damit sie mit unbekannten Situationen umgehen können.\n\n\n\n\n\nT: Wenn sie so zentral sind - wie erwerben wir Schemata?"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#das-nadelöhr-des-lernens",
     "href": "slides/wie-menschen-lernen/index.html#das-nadelöhr-des-lernens",
     "title": "Wie Menschen lernen",
     "section": "Das Nadelöhr des Lernens",
-    "text": "Das Nadelöhr des Lernens\nCognitive Load Theory (Sweller 2023)\n\n\n\n\n\n\n\n\n\nKernprinzip: Lernen erfordert Transfer vom Arbeits- ins Langzeitgedächtnis durch Schemabildung."
+    "text": "Das Nadelöhr des Lernens\nCognitive Load Theory (Sweller 2023)\n\n\n\n\n\n\n\n\n\nKernprinzip: Lernen erfordert Transfer vom Arbeits- ins Langzeitgedächtnis durch Schemabildung.\n\n\n\n\nKognitive Architektur anschauen. Sensorisches, Arbeits- und Langzeitgedächtnis. Arbeitsgedächtnis: 1. filtert (informationen von aussen) 2. ordnet & verknüpft (von beiden Seiten) Wichtig: Arbeitsgedächtnis ist kapazitätsbegrenzt. T: Was bedeutet das für Lernen?"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#zwei-quellen-kognitiver-belastung",
     "href": "slides/wie-menschen-lernen/index.html#zwei-quellen-kognitiver-belastung",
     "title": "Wie Menschen lernen",
     "section": "Zwei Quellen kognitiver Belastung",
-    "text": "Zwei Quellen kognitiver Belastung\n\n\nIntrinsisch\nKomplexität des Lernstoffs selbst (Elementinteraktivität)  Begrenzt steuerbar (z.B. durch Sequenzierung)\n\nExtrinsisch  Wie Material präsentiert wird\nDurch Design minimierbar\n\n\n\n\n\n\nDas Ziel: Raum schaffen für germane processing, die lernrelevante Verarbeitung, die Schemata aufbaut."
+    "text": "Zwei Quellen kognitiver Belastung\n\n\nIntrinsisch\nKomplexität des Lernstoffs selbst (Elementinteraktivität)  Begrenzt steuerbar (z.B. durch Sequenzierung)\n\nExtrinsisch  Wie Material präsentiert wird\nDurch Design minimierbar\n\n\n\n\n\n\nDas Ziel: Raum schaffen für germane processing, die lernrelevante Verarbeitung, die Schemata aufbaut.\n\n\n\n\n\nCognitive Load Theory (Sweller)"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#verteilung-der-kognitiven-belastung",
@@ -74,14 +74,14 @@
     "href": "slides/wie-menschen-lernen/index.html#das-lerndilemma",
     "title": "Wie Menschen lernen",
     "section": "Das Lerndilemma",
-    "text": "Das Lerndilemma\n\n\nDie Gesamtlast darf das Arbeitsgedächtnis nicht überfordern.\n\nAber: Lernrelevante Verarbeitung (germane processing) ist essentiell für Expertise-Entwicklung.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLösung: Extrinsische Last minimieren, um Raum für lernrelevante Verarbeitung zu schaffen.\n\n\n\n\n\nNicht jede schwierige Aufgabe ist komplex (Chen u. a. 2023)\n\n\n\n\n\n\n\n\n\nSchwierig, nicht komplex\nKomplex\n\n\n\n\nElementinteraktivität\nNiedrig\nHoch\n\n\nWas passiert\nViele Elemente, die unabhängig gelernt werden\nWenige Elemente, die alle gleichzeitig verarbeitet werden müssen\n\n\nBeispiel\nFachvokabular, Periodensystem, Quellenformate\nArgumentation aufbauen, Gleichung lösen, Fall analysieren\n\n\nKI-Empfehlung\nOffloading möglich\nOutsourcing verhindern\n\n\n\n\n\n\n\nDie Konsequenz: Schütze die komplexen Aufgabenanteile (hohe Elementinteraktivität) vor KI-Outsourcing. Die schwierigen Routineanteile (niedrige Elementinteraktivität) können delegiert werden.\n\n\n\n\nWe need an example here –&gt;"
+    "text": "Das Lerndilemma\n\n\nDie Gesamtlast darf das Arbeitsgedächtnis nicht überfordern.\n\nAber: Lernrelevante Verarbeitung (germane processing) ist essentiell für Expertise-Entwicklung.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLösung: Extrinsische Last minimieren, um Raum für lernrelevante Verarbeitung zu schaffen.\n\n\n\n\n\nT: Was ist also die richtige Belastung? Und: Wie wird sie erzeugt?\n\n\n\n–&gt;"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#der-expertise-reversal-effect",
     "href": "slides/wie-menschen-lernen/index.html#der-expertise-reversal-effect",
     "title": "Wie Menschen lernen",
     "section": "Der Expertise Reversal Effect",
-    "text": "Der Expertise Reversal Effect\nWas Anfängern hilft, schadet Experten, und umgekehrt (Kalyuga 2009)\n\n\n\n\n\n\n\n\n\n\nPrinzip\nFür Anfänger\nFür Fortgeschrittene\n\n\n\n\nWorked Examples\nReduziert kognitive Last (“Scaffolding”)\nRedundante Information erzeugt extrinsische Last\n\n\nProblem Solving\nÜberfordert Arbeitsgedächtnis\nVerfeinert und vernetzt bestehende Schemata\n\n\n\n\n\n\n\n\n\n\nPraktische Regel: Beginne mit hoher Unterstützung und reduziere sie graduell mit wachsender Expertise (Fading)."
+    "text": "Der Expertise Reversal Effect\nWas Anfängern hilft, schadet Experten, und umgekehrt (Kalyuga 2009)\n\n\n\n\n\n\n\n\n\n\nPrinzip\nFür Anfänger\nFür Fortgeschrittene\n\n\n\n\nWorked Examples\nReduziert kognitive Last (“Scaffolding”)\nRedundante Information erzeugt extrinsische Last\n\n\nProblem Solving\nÜberfordert Arbeitsgedächtnis\nVerfeinert und vernetzt bestehende Schemata\n\n\n\n\n\n\n\n\n\n\nPraktische Regel: Beginne mit hoher Unterstützung und reduziere sie graduell mit wachsender Expertise (Fading).\n\n\n\n\n\n\nRichtige Belastung hängt vom Vorwissen der Lernenden ab."
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#wie-expertise-entwickelt-wird",
@@ -123,21 +123,21 @@
     "href": "slides/wie-menschen-lernen/index.html#das-lernparadox-die-übersicht",
     "title": "Wie Menschen lernen",
     "section": "Das Lernparadox: Die Übersicht",
-    "text": "Das Lernparadox: Die Übersicht\n\n\n\n\nWir verwechseln Verarbeitungsflüssigkeit (wie leicht sich etwas anfühlt) mit Lernerfolg (Bjork 1994).\n\nProduktive Anstrengung fühlt sich schwierig an, signalisiert aber, dass lernrelevante Prozesse aktiv sind.\n\n\nWenn es sich anstrengend anfühlt, ist das meistens ein gutes Zeichen."
+    "text": "Das Lernparadox: Die Übersicht\n\n\n\n\nWir verwechseln Verarbeitungsflüssigkeit (wie leicht sich etwas anfühlt) mit Lernerfolg (Bjork 1994).\n\nProduktive Anstrengung fühlt sich schwierig an, signalisiert aber, dass lernrelevante Prozesse aktiv sind.\n\n\nWenn es sich anstrengend anfühlt, ist das meistens ein gutes Zeichen.\n\n\n\nDie Crux für die Lehre: nicht unproduktives Kämpfen mit Problem, sondern “productive Struggle”"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#was-wir-jetzt-wissen",
     "href": "slides/wie-menschen-lernen/index.html#was-wir-jetzt-wissen",
     "title": "Wie Menschen lernen",
     "section": "Was wir jetzt wissen",
-    "text": "Was wir jetzt wissen\nLernen = Schemabildung im Langzeitgedächtnis\nErfordert aktive kognitive Verarbeitung\nFühlt sich anstrengend an (metakognitive Falle)\nZiel: Transfer, also Wissen auf neue Situationen anwenden können\n\nJetzt die Frage: Was macht KI mit diesen Prozessen?"
+    "text": "Was wir jetzt wissen\nLernen = Schemabildung im Langzeitgedächtnis\nErfordert aktive kognitive Verarbeitung\nFühlt sich anstrengend an (metakognitive Falle)\nZiel: Transfer, also Wissen auf neue Situationen anwenden können\n\nJetzt die Frage: Was macht KI mit diesen Prozessen?\n\n\nFallstudien-Aktivität nicht vergessen!"
   },
   {
     "objectID": "slides/wie-menschen-lernen/index.html#bibliographie",
     "href": "slides/wie-menschen-lernen/index.html#bibliographie",
     "title": "Wie Menschen lernen",
     "section": "Bibliographie",
-    "text": "Bibliographie\n\n\nAnderson, John R. 1982. „Acquisition of Cognitive Skill“. Psychological Review (US) 89 (4): 369–406. https://doi.org/10.1037/0033-295X.89.4.369.\n\n\nBjork, Robert A. 1994. „Memory and Metamemory Considerations in the Training of Human Beings“. In Metacognition: Knowing about Knowing. The MIT Press. https://doi.org/10.7551/mitpress/4561.001.0001.\n\n\nChen, Ouhao, Fred Paas, und John Sweller. 2023. „A Cognitive Load Theory Approach to Defining and Measuring Task Complexity Through Element Interactivity“. Educational Psychology Review 35 (2): 63. https://doi.org/10.1007/s10648-023-09782-w.\n\n\nCui, Zheyuan (Kevin), Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, und Tobias Salz. 2024. „The Effects of Generative AI on High Skilled Work: Evidence from Three Field Experiments with Software Developers“. SSRN Scholarly Paper No. 4945566. Rochester, NY, Prepublished September 3. https://doi.org/10.2139/ssrn.4945566.\n\n\nDell’Acqua, Fabrizio, Edward McFowland, Ethan R. Mollick, u. a. 2023. „Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality“. SSRN Electronic Journal, Online-Vorab-Publikation. https://doi.org/10.2139/ssrn.4573321.\n\n\nKalyuga, Slava. 2009. „The Expertise Reversal Effect“. In Managing Cognitive Load in Adaptive Multimedia Learning. IGI Global Scientific Publishing. https://doi.org/10.4018/978-1-60566-048-6.ch003.\n\n\nRoediger, Henry L., und Andrew C. Butler. 2011. „The Critical Role of Retrieval Practice in Long-Term Retention“. Trends in Cognitive Sciences 15 (1): 20–27. https://doi.org/10.1016/j.tics.2010.09.003.\n\n\nSweller, John. 2023. „The Development of Cognitive Load Theory: Replication Crises and Incorporation of Other Theories Can Lead to Theory Expansion“. Educational Psychology Review 35 (4): 95. https://doi.org/10.1007/s10648-023-09817-2.\n\n\nToner-Rodgers, Aidan. 2025. „Artificial Intelligence, Scientific Discovery, and Product Innovation“. Prepublished Mai 20. https://doi.org/10.48550/arXiv.2412.17866."
+    "text": "Bibliographie\n\n\nAnderson, John R. 1982. „Acquisition of Cognitive Skill“. Psychological Review (US) 89 (4): 369–406. https://doi.org/10.1037/0033-295X.89.4.369.\n\n\nBjork, Robert A. 1994. „Memory and Metamemory Considerations in the Training of Human Beings“. In Metacognition: Knowing about Knowing. The MIT Press. https://doi.org/10.7551/mitpress/4561.001.0001.\n\n\nCui, Zheyuan (Kevin), Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, und Tobias Salz. 2024. „The Effects of Generative AI on High Skilled Work: Evidence from Three Field Experiments with Software Developers“. SSRN Scholarly Paper No. 4945566. Rochester, NY, Prepublished September 3. https://doi.org/10.2139/ssrn.4945566.\n\n\nDell’Acqua, Fabrizio, Edward McFowland, Ethan R. Mollick, u. a. 2023. „Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality“. SSRN Electronic Journal, Online-Vorab-Publikation. https://doi.org/10.2139/ssrn.4573321.\n\n\nKalyuga, Slava. 2009. „The Expertise Reversal Effect“. In Managing Cognitive Load in Adaptive Multimedia Learning. IGI Global Scientific Publishing. https://doi.org/10.4018/978-1-60566-048-6.ch003.\n\n\nRoediger, Henry L., und Andrew C. Butler. 2011. „The Critical Role of Retrieval Practice in Long-Term Retention“. Trends in Cognitive Sciences 15 (1): 20–27. https://doi.org/10.1016/j.tics.2010.09.003.\n\n\nShen, Judy Hanwen, und Alex Tamkin. 2026. „How AI Impacts Skill Formation“. Prepublished Februar 1. https://doi.org/10.48550/arXiv.2601.20245.\n\n\nSweller, John. 2023. „The Development of Cognitive Load Theory: Replication Crises and Incorporation of Other Theories Can Lead to Theory Expansion“. Educational Psychology Review 35 (4): 95. https://doi.org/10.1007/s10648-023-09817-2."
   },
   {
     "objectID": "resources/resources.html",
@@ -1165,28 +1165,28 @@
     "href": "slides/ki-und-lernen/index.html#offloading-vs.-outsourcing",
     "title": "KI & Lernen",
     "section": "Offloading vs. Outsourcing",
-    "text": "Offloading vs. Outsourcing\nDie entscheidende Unterscheidung\n\n\nCognitive Offloading\nTool reduziert Arbeitsgedächtnis-Last, während die Person denkt\nBeispiel: Taschenrechner bei Problemlösung\nLernrelevante Verarbeitung: erhalten\n\n\nCognitive Outsourcing\nTool übernimmt das Denken\nBeispiel: Taschenrechner beim Erlernen des Kopfrechnens\nLernrelevante Verarbeitung: eliminiert\n\n\n\n\n\n\nDie Frage ist nicht “Dürfen Studierende KI nutzen?”, sondern: Wird das Denken ausgelagert oder nur untrstützt?. Dies hängt vom Lernziel ab."
+    "text": "Offloading vs. Outsourcing\nDie entscheidende Unterscheidung\n\n\nCognitive Offloading\nTool reduziert Arbeitsgedächtnis-Last, während die Person denkt\nBeispiel: Taschenrechner bei Problemlösung\nLernrelevante Verarbeitung: erhalten\n\n\nCognitive Outsourcing\nTool übernimmt das Denken\nBeispiel: Taschenrechner beim Erlernen des Kopfrechnens\nLernrelevante Verarbeitung: eliminiert\n\n\n\n\n\n\nDie Frage ist nicht “Dürfen Studierende KI nutzen?”, sondern: Wird das Denken ausgelagert oder nur untrstützt?. Dies hängt vom Lernziel ab.\n\n\n\n\n\nAuch: “Assistance” (klassisches Problem d. Automatisierung, Industrialisierung) Lernzielabhängig - erinnerung an “Beginner”-Kurs"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#das-offloading-outsourcing-spektrum",
     "href": "slides/ki-und-lernen/index.html#das-offloading-outsourcing-spektrum",
     "title": "KI & Lernen",
     "section": "Das Offloading-Outsourcing-Spektrum",
-    "text": "Das Offloading-Outsourcing-Spektrum"
+    "text": "Das Offloading-Outsourcing-Spektrum\n\n\nIn der Visualisierung der Cognitive Load Theory können wir uns das so vorstellen…"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#clt-und-ki",
     "href": "slides/ki-und-lernen/index.html#clt-und-ki",
     "title": "KI & Lernen",
     "section": "CLT und KI",
-    "text": "CLT und KI\n\n\n\n\nKI optimiert für Produktion statt Lernen: Die Komplexität des Materials bleibt gleich, aber die Studierenden begegnen ihr nie.\n\nLernrelevante Verarbeitung wird nur eliminiert, wenn KI die Denkarbeit übernimmt (Outsourcing).\n\n\nWenn KI nach eigenem Versuch als Feedback-Werkzeug dient (Offloading), kann die lernrelevante Verarbeitung erhalten bleiben.\n\n\nDie Reihenfolge entscheidet: Versuch → dann → KI-Feedback"
+    "text": "CLT und KI\n\n\n\n\nKI optimiert für Produktion statt Lernen: Die Komplexität des Materials bleibt gleich, aber die Studierenden begegnen ihr nie.\n\nLernrelevante Verarbeitung wird nur eliminiert, wenn KI die Denkarbeit übernimmt (Outsourcing).\n\n\nWenn KI nach eigenem Versuch als Feedback-Werkzeug dient (Offloading), kann die lernrelevante Verarbeitung erhalten bleiben.\n\n\nDie Reihenfolge entscheidet: Versuch → dann → KI-Feedback\n\n\n\nFolientext, dann Reihenfolge fixt nicht alles Kommt auf Qualität des Versuchs an Aber tendenziell. So benutzt, kann KI lernen verbessern. T: Exkurs: Man könnte jetzt einwenden…"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#aber-können-studierende-nicht-einfach-prüfen-was-die-ki-liefert",
     "href": "slides/ki-und-lernen/index.html#aber-können-studierende-nicht-einfach-prüfen-was-die-ki-liefert",
     "title": "KI & Lernen",
     "section": "Aber können Studierende nicht einfach prüfen, was die KI liefert?",
-    "text": "Aber können Studierende nicht einfach prüfen, was die KI liefert?\n\nMachen wir den Test."
+    "text": "Aber können Studierende nicht einfach prüfen, was die KI liefert?\n\nMachen wir den Test.\n\n\nKonkrete Frage: Was müssen die Bediener der Maschine können (Automatisierung)?\nGrössere, philosophische Frage: Was wollen wir, dass sie noch können? (hier aussenvor) Teilaspekt: “domain-general critical thinking”\n\nT: Probieren wir es aus."
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#finde-den-fehler",
@@ -1200,21 +1200,21 @@
     "href": "slides/ki-und-lernen/index.html#der-fehler",
     "title": "KI & Lernen",
     "section": "Der Fehler",
-    "text": "Der Fehler\n\n“[…] weshalb kleine Studien die tatsächliche Effektgrösse tendenziell unterschätzen.”\n\nDas Gegenteil ist richtig: Kleine Studien, die signifikante Ergebnisse liefern, überschätzen die Effektgrösse systematisch. Nur ungewöhnlich grosse beobachtete Effekte schaffen es in kleinen Stichproben über die Signifikanzschwelle, daher sind die publizierten Effekte inflationiert [Winner’s Curse; Button u. a. (2013)].\n\nWarum du ihn wahrscheinlich nicht gefunden hast\nDir fehlen die Schemata in quantitativer Methodenlehre. Alles klingt plausibel und fachlich korrekt, aber ohne eigene Kriterien kannst du Richtiges nicht von Falschem unterscheiden.\nSo geht es deinen Studierenden mit KI-generierten Texten in ihrem Fach."
+    "text": "Der Fehler\n\n“[…] weshalb kleine Studien die tatsächliche Effektgrösse tendenziell unterschätzen.”\n\nDas Gegenteil ist richtig: Kleine Studien, die signifikante Ergebnisse liefern, überschätzen die Effektgrösse systematisch. Nur ungewöhnlich grosse beobachtete Effekte schaffen es in kleinen Stichproben über die Signifikanzschwelle, daher sind die publizierten Effekte inflationiert [Winner’s Curse; Button u. a. (2013)].\n\nWarum du ihn wahrscheinlich nicht gefunden hast\nDir fehlen die Schemata in quantitativer Methodenlehre. Alles klingt plausibel und fachlich korrekt, aber ohne eigene Kriterien kannst du Richtiges nicht von Falschem unterscheiden.\nSo geht es deinen Studierenden mit KI-generierten Texten in ihrem Fach.\n\n\nMessage nicht: Das ist unmöglich, sondern: Das ist schwer! vermutlich evolutionär nicht dafür entwickelt - viel Aufwand, seltene Fehler ohne akute Konsequenz für unser Leben."
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#das-evaluationsparadox",
     "href": "slides/ki-und-lernen/index.html#das-evaluationsparadox",
     "title": "KI & Lernen",
     "section": "Das Evaluationsparadox",
-    "text": "Das Evaluationsparadox\n\n“Studierende müssen lernen, KI-Outputs kritisch zu bewerten.”\n\nUm KI-Outputs beurteilen zu können, braucht man genau die Fachkompetenz, die das Lernen erst entwickeln soll.\n\n\n\n\n\nExpert:innen\nAnfänger:innen\n\n\n\n\nBewertungskriterien\nUnabhängig vorhanden\nFehlen\n\n\nKI-Fehler\nSofort erkennbar\nNicht erkennbar\n\n\n“Kritische Nutzung”\nEchte Evaluation\nOberflächliches Prüfen\n\n\n\n\n\n\n\n\nKompetente Nutzung setzt Kompetenz voraus\n\n\nExpert:innen können KI als Verstärker nutzen. Anfänger:innen riskieren dauerhafte Abhängigkeit. Das trifft Studierende mit schwachem Vorwissen überproportional (Cui u. a. 2024)."
+    "text": "Das Evaluationsparadox\n\n“Studierende müssen lernen, KI-Outputs kritisch zu bewerten.”\n\nUm KI-Outputs beurteilen zu können, braucht man genau die Fachkompetenz, die das Lernen erst entwickeln soll.\n\n\n\n\n\nExpert:innen\nAnfänger:innen\n\n\n\n\nBewertungskriterien\nUnabhängig vorhanden\nFehlen\n\n\nKI-Fehler\nSofort erkennbar\nNicht erkennbar\n\n\n“Kritische Nutzung”\nEchte Evaluation\nOberflächliches Prüfen\n\n\n\n\n\n\n\n\nKompetente Nutzung setzt Kompetenz voraus\n\n\nExpert:innen können KI als Verstärker nutzen. Anfänger:innen riskieren dauerhafte Abhängigkeit. Das trifft Studierende mit schwachem Vorwissen überproportional (Cui u. a. 2024).\n\n\n\n\n\n\nReminder Einführung: KI kann nicht fachliche Korrektheit. Heisst: Wenn fachliche Korrektheit gefragt, benötigen Bediener Fachwissen.\nT: Exkurs Ende. Zurück zu: “Was mach KI mit Lernen”"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#lernen-leisten",
     "href": "slides/ki-und-lernen/index.html#lernen-leisten",
     "title": "KI & Lernen",
     "section": "Lernen ≠ Leisten",
-    "text": "Lernen ≠ Leisten\nStudierende können mit KI korrekte Ergebnisse produzieren (leisten), ohne etwas gelernt zu haben (Bjork 1994). Die Folge: Schein-Kompetenz. Texte, die fachlich korrekt aussehen, aber ohne eigene kognitive Arbeit entstanden sind.\n\nDas sichtbare Problem ist akademische Integrität.\nDas eigentliche Problem liegt tiefer: Ohne eigene Verarbeitung entstehen keine Schemata. Ohne Schemata kein Transfer. Wenn Studierende später in neuen Situationen auf sich gestellt sind, fehlen ihnen die internen Ressourcen.\n\n\n\n\n\n\nDas Kernproblem ist nicht Plagiat\n\n\nDas Kernproblem ist, dass Studierende kompetent aussehen können, ohne kompetent zu sein. Die Lücke wird erst sichtbar, wenn die KI nicht mehr verfügbar ist.\n\n\n\n\n\nDieser Punkt ist zentral und wird von Lehrenden oft übersehen, weil die Plagiatsdiskussion so dominant ist. Wenn wir KI-Nutzung nur als Integritätsproblem framen (“Studierende schummeln”), dann behandeln wir das Symptom, nicht die Ursache.\nDer eigentliche Schaden: Studierende täuschen nicht nur uns, sie täuschen sich selbst. Sie erleben sich als kompetent, weil sie gute Ergebnisse abliefern. Aber die Wissensstrukturen, die sie bräuchten, um in neuen Situationen eigenständig zu handeln, wurden nie aufgebaut. Das ist tückischer als klassisches Plagiat, weil Plagiat bewusst geschieht. Hier merken Studierende oft gar nicht, dass sie nichts gelernt haben.\nPraktisch: Wenn ihr in eurer Lehre über KI-Policy nachdenkt, verschiebt den Fokus von “Wie erwischen wir Betrügende?” zu “Wie stellen wir sicher, dass die kognitive Arbeit bei den Studierenden bleibt?”"
+    "text": "Lernen ≠ Leisten\nStudierende können mit KI korrekte Ergebnisse produzieren (leisten), ohne etwas gelernt zu haben (Bjork 1994). Die Folge: Schein-Kompetenz. Texte, die fachlich korrekt aussehen, aber ohne eigene kognitive Arbeit entstanden sind.\n\nDas sichtbare Problem ist akademische Integrität.\nDas eigentliche Problem liegt tiefer: Ohne eigene Verarbeitung entstehen keine Schemata. Ohne Schemata kein Transfer. Wenn Studierende später in neuen Situationen auf sich gestellt sind, fehlen ihnen die internen Ressourcen.\n\n\n\n\n\n\nDas Kernproblem ist nicht Plagiat\n\n\nDas Kernproblem ist, dass Studierende kompetent aussehen können, ohne kompetent zu sein. Die Lücke wird erst sichtbar, wenn die KI nicht mehr verfügbar ist.\n\n\n\n\n\nDieser Punkt ist zentral und wird von Lehrenden oft übersehen, weil die Plagiatsdiskussion so dominant ist. Wenn wir KI-Nutzung nur als Integritätsproblem framen (“Studierende schummeln”), dann behandeln wir das Symptom, nicht die Ursache.\nDer eigentliche Schaden: Studierende täuschen nicht nur uns, sie täuschen sich selbst. Sie erleben sich als kompetent, weil sie gute Ergebnisse abliefern. Aber die Wissensstrukturen, die sie bräuchten, um in neuen Situationen eigenständig zu handeln, wurden nie aufgebaut. Das ist tückischer als klassisches Plagiat, weil Plagiat bewusst geschieht. Hier merken Studierende oft gar nicht, dass sie nichts gelernt haben.\nPraktisch: Wenn ihr in eurer Lehre über KI-Policy nachdenkt, verschiebt den Fokus von “Wie erwischen wir Betrügende?” zu “Wie stellen wir sicher, dass die kognitive Arbeit bei den Studierenden bleibt?”\n\n\nHatten bereits: Lernen vs. leisten Treibt viele um: Kompetenzprüfung Tiefer hinter Aussagen auf Folien: Validität & Verifier’s Law –&gt; Wenn Prüfung & Bewertung perfekt wären, wäre auch die tatsächliche Kompetenz erfasst. Aber: 1. Welt entwickelt sich - Expertise voraussetzung für Anpassung (Transfer). 2. Philiophische Frage von vorhin. Evtl. Exkurs: Physische Fitness, kognitive Fitness & Gesellschaft.\nT: Angenommen, wir wollen weiterhin menschliche Expertise in der Bereite…"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#wie-gestalten-wir-aufgaben-die-das-lernen-schützen",
@@ -1228,14 +1228,14 @@
     "href": "slides/ki-und-lernen/index.html#leitfrage-1",
     "title": "KI & Lernen",
     "section": "Leitfrage 1",
-    "text": "Leitfrage 1\nGeht es primär ums Lernen?\n\n\nNein\n\nDie Aufgabe dient der Produktion, nicht dem Kompetenzaufbau. KI-Unterstützung kann sinnvoll sein.\n\n\nJa\n\nDie kognitive Arbeit muss geschützt werden. Nächster Schritt: herausfinden, welche Denkarbeit die Aufgabe verlangt."
+    "text": "Leitfrage 1\nGeht es primär ums Lernen?\n\n\nNein\n\nDie Aufgabe dient der Produktion, nicht dem Kompetenzaufbau. KI-Unterstützung kann sinnvoll sein.\n\n\nJa\n\nDie kognitive Arbeit muss geschützt werden. Nächster Schritt: herausfinden, welche Denkarbeit die Aufgabe verlangt.\n\n\n\nAn Hochschule meistens Ja. Aber: Fachhochschule auch Mischfälle (z.B. in Praxisteilen)"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#leitfrage-2",
     "href": "slides/ki-und-lernen/index.html#leitfrage-2",
     "title": "KI & Lernen",
     "section": "Leitfrage 2",
-    "text": "Leitfrage 2\nWelche Denkarbeit verlangt die Aufgabe?\n\n\n\n\n\n\n\n\nOperation\nWas Studierende tun\nWozu es dient\n\n\n\n\nAbrufen\nWissen aus dem Gedächtnis aktivieren\nFestigt Schemata (Retrieval Practice)\n\n\nGenerieren\nEigenen Versuch produzieren\nBaut neue Verbindungen auf (Generation Effect)\n\n\nVerknüpfen\nVergleichen, einordnen, integrieren\nErweitert und vernetzt Schemata\n\n\nÜberwachen\nEigene Arbeit prüfen, Fehler erkennen\nStärkt metakognitive Kontrolle\n\n\n\n\nDiese Operationen sind das Lernen. Was davon wegfällt, fehlt im Kopf der Studierenden.\n\n\nDas ist der Kern der Analyse. Welche dieser vier Operationen verlangt eure Aufgabe? Die meisten Aufgaben erfordern mehrere davon. Die Frage ist: welche davon sind die, die das Lernen tragen? Das sind die Operationen, die ihr vor KI-Outsourcing schützen müsst.\nBeispiel Fallstudie Pflege: Studierende müssen Symptome abrufen, eine Differentialdiagnose generieren, Befunde verknüpfen, und ihr Urteil überwachen. Alle vier Operationen sind lernrelevant. Wenn KI die Diagnose liefert, werden Generieren und Verknüpfen eliminiert."
+    "text": "Leitfrage 2\nWelche Denkarbeit verlangt die Aufgabe?\n\n\n\n\n\n\n\n\nOperation\nWas Studierende tun\nWozu es dient\n\n\n\n\nAbrufen\nWissen aus dem Gedächtnis aktivieren\nFestigt Schemata (Retrieval Practice)\n\n\nGenerieren\nEigenen Versuch produzieren\nBaut neue Verbindungen auf (Generation Effect)\n\n\nVerknüpfen\nVergleichen, einordnen, integrieren\nErweitert und vernetzt Schemata\n\n\nÜberwachen\nEigene Arbeit prüfen, Fehler erkennen\nStärkt metakognitive Kontrolle\n\n\n\n\n\nDiese Operationen sind das Lernen. Was davon wegfällt, fehlt im Kopf der Studierenden.\n\n\nAbruf: Aktivierung ohne Anwendung; Generierung: Anwendung / Transfer (inklusive Abruf)\nDas ist der Kern der Analyse. Welche dieser vier Operationen verlangt eure Aufgabe? Die meisten Aufgaben erfordern mehrere davon. Die Frage ist: welche davon sind die, die das Lernen tragen? Das sind die Operationen, die ihr vor KI-Outsourcing schützen müsst.\nBeispiel Fallstudie Pflege: Studierende müssen Symptome abrufen, eine Differentialdiagnose generieren, Befunde verknüpfen, und ihr Urteil überwachen. Alle vier Operationen sind lernrelevant. Wenn KI die Diagnose liefert, werden Generieren und Verknüpfen eliminiert.\n\n\nBrown u. a. (2014)"
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#leitfrage-3",
@@ -1249,14 +1249,14 @@
     "href": "slides/ki-und-lernen/index.html#leitfrage-4",
     "title": "KI & Lernen",
     "section": "Leitfrage 4",
-    "text": "Leitfrage 4\nWerden noch Grundlagen aufgebaut?\n\n\nJa\n\nStudierende bauen noch Grundwissen auf. Die identifizierten Operationen müssen bei ihnen bleiben.\n\n\nNein\n\nStudierende haben bereits Schemata aufgebaut. Sie können KI-Output einordnen und gezielt nutzen, weil sie eigene Kriterien haben.\n\n\n\nFrage 4 moduliert die Strenge: Wenn Studierende schon Expertise haben, können sie KI als Verstärker nutzen. Wenn sie noch Grundlagen aufbauen, müssen die Kernoperationen geschützt werden."
+    "text": "Leitfrage 4\nWerden noch Grundlagen aufgebaut?\n\n\nJa\n\nStudierende bauen noch Grundwissen auf. Die identifizierten Operationen müssen bei ihnen bleiben.\n\n\nNein\n\nStudierende haben bereits Schemata aufgebaut. Sie können KI-Output einordnen und gezielt nutzen, weil sie eigene Kriterien haben.\n\n\n\nmoduliert die Strenge: schon Expertise –&gt; können KI als Verstärker nutzen. noch Grundlagen aufbauen –&gt; Kernoperationen schützen\n“Nein” heisst nicht automatisch: KI ist okay."
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#leitfrage-5",
     "href": "slides/ki-und-lernen/index.html#leitfrage-5",
     "title": "KI & Lernen",
     "section": "Leitfrage 5",
-    "text": "Leitfrage 5\nArbeiten Studierende zuerst selbst, bevor KI ins Spiel kommt?\n\n\nJa\n\nStudierende durchlaufen die Kernoperationen zuerst selbst, KI kommt danach. Die Reihenfolge ist bereits richtig.\n\n\nNein\n\nOhne eigenen Versuch gibt es nichts, woran KI-Feedback ansetzen kann. Reihenfolge einbauen: erst Versuch, dann KI.\n\n\n\nFrage 5 ist die Minimalanforderung für jede Aufgabe, bei der KI ins Spiel kommt. Auch wenn alle anderen Fragen beantwortet sind: Ohne die richtige Reihenfolge wird die lernrelevante Verarbeitung trotzdem umgangen."
+    "text": "Leitfrage 5\nArbeiten Studierende zuerst selbst, bevor KI ins Spiel kommt?\n\n\nJa\n\nStudierende durchlaufen die Kernoperationen zuerst selbst, KI kommt danach. Die Reihenfolge ist bereits richtig.\n\n\nNein\n\nOhne eigenen Versuch gibt es nichts, woran KI-Feedback ansetzen kann. Reihenfolge einbauen: erst Versuch, dann KI.\n\n\n\nMinimalanforderung für jede KI-Verwendung (Lernen) Ohne richtige Reihenfolge wird lernrelevante Verarbeitung umgangen.\nAuch hier: “Ja” heisst nicht automatisch: KI ist okay.\nInsgesamt geht es hier darum, Lernen zu erleichten. Für strikte Kompetenzüberprüfung wären andere Überlegungen erforderlich."
   },
   {
     "objectID": "slides/ki-und-lernen/index.html#diagnose-fragen",
@@ -1270,6 +1270,6 @@
     "href": "slides/ki-und-lernen/index.html#jetzt-seid-ihr-dran",
     "title": "KI & Lernen",
     "section": "Jetzt seid ihr dran",
-    "text": "Jetzt seid ihr dran\nIm nächsten Teil wendet ihr diese Leitfragen auf eure eigenen Aufgaben an.\n\nAuf der Website findet ihr ein Agent-Template: Studierende arbeiten zuerst selbst, dann gibt der Agent gezieltes Feedback.\n\n\n\n\n\nBjork, Robert A. 1994. „Memory and Metamemory Considerations in the Training of Human Beings“. In Metacognition: Knowing about Knowing. The MIT Press. https://doi.org/10.7551/mitpress/4561.001.0001.\n\n\nButton, Katherine S., John P. A. Ioannidis, Claire Mokrysz, u. a. 2013. „Power Failure: Why Small Sample Size Undermines the Reliability of Neuroscience“. Nature Reviews Neuroscience 14 (5): 365–76. https://doi.org/10.1038/nrn3475.\n\n\nCui, Zheyuan (Kevin), Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, und Tobias Salz. 2024. „The Effects of Generative AI on High Skilled Work: Evidence from Three Field Experiments with Software Developers“. SSRN Scholarly Paper No. 4945566. Rochester, NY, Prepublished September 3. https://doi.org/10.2139/ssrn.4945566."
+    "text": "Jetzt seid ihr dran\nIm nächsten Teil wendet ihr diese Leitfragen auf eure eigenen Aufgaben an.\n\nAuf der Website findet ihr ein Agent-Template: Studierende arbeiten zuerst selbst, dann gibt der Agent gezieltes Feedback.\n\n\n\n\n\nBjork, Robert A. 1994. „Memory and Metamemory Considerations in the Training of Human Beings“. In Metacognition: Knowing about Knowing. The MIT Press. https://doi.org/10.7551/mitpress/4561.001.0001.\n\n\nBrown, Peter C., Henry L. Roediger III, und Mark A. McDaniel. 2014. Make It Stick: The Science of Successful Learning. Belknap Press: An Imprint of Harvard University Press.\n\n\nButton, Katherine S., John P. A. Ioannidis, Claire Mokrysz, u. a. 2013. „Power Failure: Why Small Sample Size Undermines the Reliability of Neuroscience“. Nature Reviews Neuroscience 14 (5): 365–76. https://doi.org/10.1038/nrn3475.\n\n\nCui, Zheyuan (Kevin), Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, und Tobias Salz. 2024. „The Effects of Generative AI on High Skilled Work: Evidence from Three Field Experiments with Software Developers“. SSRN Scholarly Paper No. 4945566. Rochester, NY, Prepublished September 3. https://doi.org/10.2139/ssrn.4945566."
   }
 ]

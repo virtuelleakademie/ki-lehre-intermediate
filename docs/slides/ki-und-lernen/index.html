@@ -164,6 +164,18 @@
     }
   </style>
   <style>
+  div.callout-facilitator.callout {
+    border-left-color: #333333;
+  }
+  div.callout-facilitator.callout-style-default > .callout-header {
+    background-color: rgba(51, 51, 51, 0.13);
+  }
+  div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f46d';
+    background-image: none;
+  }
   div.callout-active-processing.callout {
     border-left-color: #9A4665;
   }
@@ -176,54 +188,6 @@
     content: '\f044';
     background-image: none;
   }
-  div.callout-group.callout {
-    border-left-color: #9A4665;
-  }
-  div.callout-group.callout-style-default > .callout-header {
-    background-color: rgba(154, 70, 101, 0.13);
-  }
-  div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f0c0';
-    background-image: none;
-  }
-  div.callout-nachlesen.callout {
-    border-left-color: #D4A03E;
-  }
-  div.callout-nachlesen.callout-style-default > .callout-header {
-    background-color: rgba(212, 160, 62, 0.13);
-  }
-  div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f518';
-    background-image: none;
-  }
-  div.callout-individual.callout {
-    border-left-color: #9A4665;
-  }
-  div.callout-individual.callout-style-default > .callout-header {
-    background-color: rgba(154, 70, 101, 0.13);
-  }
-  div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f007';
-    background-image: none;
-  }
-  div.callout-pair.callout {
-    border-left-color: #9A4665;
-  }
-  div.callout-pair.callout-style-default > .callout-header {
-    background-color: rgba(154, 70, 101, 0.13);
-  }
-  div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f500';
-    background-image: none;
-  }
   div.callout-pro-tip.callout {
     border-left-color: #D4A03E;
   }
@@ -234,18 +198,6 @@
   div.callout-pro-tip.callout-style-default .callout-icon::before, div.callout-pro-tip.callout-titled .callout-icon::before {
     font-family: 'Font Awesome 6 Free';
     content: '\e2ca';
-    background-image: none;
-  }
-  div.callout-facilitator.callout {
-    border-left-color: #333333;
-  }
-  div.callout-facilitator.callout-style-default > .callout-header {
-    background-color: rgba(51, 51, 51, 0.13);
-  }
-  div.callout-facilitator .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-  div.callout-facilitator.callout-style-default .callout-icon::before, div.callout-facilitator.callout-titled .callout-icon::before {
-    font-family: 'Font Awesome 6 Free';
-    content: '\f46d';
     background-image: none;
   }
   div.callout-agent-potential.callout {
@@ -270,6 +222,54 @@
   div.callout-reflect.callout-style-default .callout-icon::before, div.callout-reflect.callout-titled .callout-icon::before {
     font-family: 'Font Awesome 6 Free';
     content: '\f0eb';
+    background-image: none;
+  }
+  div.callout-pair.callout {
+    border-left-color: #9A4665;
+  }
+  div.callout-pair.callout-style-default > .callout-header {
+    background-color: rgba(154, 70, 101, 0.13);
+  }
+  div.callout-pair .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-pair.callout-style-default .callout-icon::before, div.callout-pair.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f500';
+    background-image: none;
+  }
+  div.callout-group.callout {
+    border-left-color: #9A4665;
+  }
+  div.callout-group.callout-style-default > .callout-header {
+    background-color: rgba(154, 70, 101, 0.13);
+  }
+  div.callout-group .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-group.callout-style-default .callout-icon::before, div.callout-group.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f0c0';
+    background-image: none;
+  }
+  div.callout-individual.callout {
+    border-left-color: #9A4665;
+  }
+  div.callout-individual.callout-style-default > .callout-header {
+    background-color: rgba(154, 70, 101, 0.13);
+  }
+  div.callout-individual .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-individual.callout-style-default .callout-icon::before, div.callout-individual.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f007';
+    background-image: none;
+  }
+  div.callout-nachlesen.callout {
+    border-left-color: #D4A03E;
+  }
+  div.callout-nachlesen.callout-style-default > .callout-header {
+    background-color: rgba(212, 160, 62, 0.13);
+  }
+  div.callout-nachlesen .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+  div.callout-nachlesen.callout-style-default .callout-icon::before, div.callout-nachlesen.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 6 Free';
+    content: '\f518';
     background-image: none;
   }
   </style>
@@ -331,11 +331,37 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>Auch: “Assistance” (klassisches Problem d.&nbsp;Automatisierung, Industrialisierung) Lernzielabhängig - erinnerung an “Beginner”-Kurs</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="das-offloading-outsourcing-spektrum" class="slide level2">
 <h2>Das Offloading-Outsourcing-Spektrum</h2>
 
-<img data-src="index_files/figure-revealjs/offloading-spectrum-1.png" width="1152" class="r-stretch"></section>
+<img data-src="index_files/figure-revealjs/offloading-spectrum-1.png" width="1152" class="r-stretch"><aside class="notes">
+<p>In der Visualisierung der Cognitive Load Theory können wir uns das so vorstellen…</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
 <section id="clt-und-ki" class="slide level2 smaller">
 <h2>CLT und KI</h2>
 <div class="columns">
@@ -353,11 +379,41 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 <p>Die Reihenfolge entscheidet: <strong>Versuch → dann → KI-Feedback</strong></p>
 </div>
 </div></div>
+<aside class="notes">
+<p>Folientext, dann Reihenfolge fixt nicht alles Kommt auf Qualität des Versuchs an Aber tendenziell. So benutzt, kann KI lernen verbessern. T: Exkurs: Man könnte jetzt einwenden…</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="aber-können-studierende-nicht-einfach-prüfen-was-die-ki-liefert" class="slide level2 center">
 <h2>Aber können Studierende nicht einfach prüfen, was die KI liefert?</h2>
 <div class="fragment">
 <p>Machen wir den Test.</p>
+<aside class="notes">
+<ol type="1">
+<li>Konkrete Frage: Was müssen die Bediener der Maschine können (Automatisierung)?</li>
+<li>Grössere, philosophische Frage: Was wollen wir, dass sie noch können? (hier aussenvor) Teilaspekt: “domain-general critical thinking”</li>
+</ol>
+<p>T: Probieren wir es aus.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </div>
 </section>
 <section id="finde-den-fehler" class="slide level2 smaller">
@@ -381,6 +437,19 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 <p>Dir fehlen die <strong>Schemata</strong> in quantitativer Methodenlehre. Alles klingt plausibel und fachlich korrekt, aber ohne eigene Kriterien kannst du Richtiges nicht von Falschem unterscheiden.</p>
 <p><strong>So geht es deinen Studierenden mit KI-generierten Texten in ihrem Fach.</strong></p>
 </div>
+<aside class="notes">
+<p>Message nicht: Das ist unmöglich, sondern: Das ist schwer! vermutlich evolutionär nicht dafür entwickelt - viel Aufwand, seltene Fehler ohne akute Konsequenz für unser Leben.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="das-evaluationsparadox" class="slide level2 smaller">
 <h2>Das Evaluationsparadox</h2>
@@ -431,6 +500,20 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 <!-- ## Das Evaluationsparadox: Der Kreislauf
 
 {{< include ../../resources/figures/fig-evaluation-paradox.qmd >}} -->
+<aside class="notes">
+<p>Reminder Einführung: KI kann nicht fachliche Korrektheit. Heisst: Wenn fachliche Korrektheit gefragt, benötigen Bediener Fachwissen.</p>
+<p>T: Exkurs Ende. Zurück zu: “Was mach KI mit Lernen”</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="lernen-leisten" class="slide level2 smaller">
 <h2>Lernen ≠ Leisten</h2>
@@ -467,6 +550,20 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
           overflow: hidden!important;
           display:block!important;
       }</style></aside>
+<aside class="notes">
+<p>Hatten bereits: Lernen vs.&nbsp;leisten Treibt viele um: Kompetenzprüfung Tiefer hinter Aussagen auf Folien: Validität &amp; Verifier’s Law –&gt; Wenn Prüfung &amp; Bewertung perfekt wären, wäre auch die tatsächliche Kompetenz erfasst. Aber: 1. Welt entwickelt sich - Expertise voraussetzung für Anpassung (Transfer). 2. Philiophische Frage von vorhin. Evtl. Exkurs: Physische Fitness, kognitive Fitness &amp; Gesellschaft.</p>
+<p>T: Angenommen, wir wollen weiterhin menschliche Expertise in der Bereite…</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="wie-gestalten-wir-aufgaben-die-das-lernen-schützen" class="slide level2 center">
 <h2>Wie gestalten wir Aufgaben, die das Lernen schützen?</h2>
@@ -489,6 +586,19 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 <p>Die kognitive Arbeit muss geschützt werden. Nächster Schritt: herausfinden, <em>welche</em> Denkarbeit die Aufgabe verlangt.</p>
 </div>
 </div></div>
+<aside class="notes">
+<p>An Hochschule meistens Ja. Aber: Fachhochschule auch Mischfälle (z.B. in Praxisteilen)</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="leitfrage-2" class="slide level2 smaller">
 <h2>Leitfrage 2</h2>
@@ -529,10 +639,12 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 </tr>
 </tbody>
 </table>
+
 <div class="fragment">
 <p>Diese Operationen <em>sind</em> das Lernen. Was davon wegfällt, fehlt im Kopf der Studierenden.</p>
 </div>
 <aside class="notes">
+<p>Abruf: Aktivierung ohne Anwendung; Generierung: Anwendung / Transfer (inklusive Abruf)</p>
 <p>Das ist der Kern der Analyse. Welche dieser vier Operationen verlangt eure Aufgabe? Die meisten Aufgaben erfordern mehrere davon. Die Frage ist: welche davon sind die, die das Lernen tragen? Das sind die Operationen, die ihr vor KI-Outsourcing schützen müsst.</p>
 <p>Beispiel Fallstudie Pflege: Studierende müssen Symptome abrufen, eine Differentialdiagnose generieren, Befunde verknüpfen, und ihr Urteil überwachen. Alle vier Operationen sind lernrelevant. Wenn KI die Diagnose liefert, werden Generieren und Verknüpfen eliminiert.</p>
 <style type="text/css">
@@ -546,7 +658,9 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
           overflow: hidden!important;
           display:block!important;
       }</style></aside>
-</section>
+<aside><div>
+<p><span class="citation" data-cites="brownMakeItStick2014">Brown u.&nbsp;a. (<a href="#/jetzt-seid-ihr-dran" role="doc-biblioref" onclick="">2014</a>)</span></p>
+</div></aside></section>
 <section id="leitfrage-3" class="slide level2">
 <h2>Leitfrage 3</h2>
 <h3 id="welche-dieser-operationen-würde-ki-übernehmen">Welche dieser Operationen würde KI übernehmen?</h3>
@@ -590,7 +704,8 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 </div>
 </div></div>
 <aside class="notes">
-<p>Frage 4 moduliert die Strenge: Wenn Studierende schon Expertise haben, können sie KI als Verstärker nutzen. Wenn sie noch Grundlagen aufbauen, müssen die Kernoperationen geschützt werden.</p>
+<p>moduliert die Strenge: schon Expertise –&gt; können KI als Verstärker nutzen. noch Grundlagen aufbauen –&gt; Kernoperationen schützen</p>
+<p>“Nein” heisst nicht automatisch: KI ist okay.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -619,7 +734,9 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 </div>
 </div></div>
 <aside class="notes">
-<p>Frage 5 ist die Minimalanforderung für jede Aufgabe, bei der KI ins Spiel kommt. Auch wenn alle anderen Fragen beantwortet sind: Ohne die richtige Reihenfolge wird die lernrelevante Verarbeitung trotzdem umgangen.</p>
+<p>Minimalanforderung für jede KI-Verwendung (Lernen) Ohne richtige Reihenfolge wird lernrelevante Verarbeitung umgangen.</p>
+<p>Auch hier: “Ja” heisst nicht automatisch: KI ist okay.</p>
+<p>Insgesamt geht es hier darum, Lernen zu erleichten. Für strikte Kompetenzüberprüfung wären andere Überlegungen erforderlich.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -694,6 +811,9 @@ Dr.&nbsp;Andrew Ellis &amp; Dr.&nbsp;Raphael Schween
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-bjorkMemoryMetamemoryConsiderations1994" class="csl-entry" role="listitem">
 Bjork, Robert A. 1994. <span>„Memory and Metamemory Considerations in the Training of Human Beings“</span>. In <em>Metacognition: <span>Knowing</span> about Knowing</em>. The MIT Press. <a href="https://doi.org/10.7551/mitpress/4561.001.0001">https://doi.org/10.7551/mitpress/4561.001.0001</a>.
+</div>
+<div id="ref-brownMakeItStick2014" class="csl-entry" role="listitem">
+Brown, Peter C., Henry L. Roediger III, und Mark A. McDaniel. 2014. <em>Make <span>It Stick</span>: <span>The Science</span> of <span>Successful Learning</span></em>. Belknap Press: An Imprint of Harvard University Press.
 </div>
 <div id="ref-buttonPowerFailureWhy2013" class="csl-entry" role="listitem">
 Button, Katherine S., John P. A. Ioannidis, Claire Mokrysz, u.&nbsp;a. 2013. <span>„Power Failure: Why Small Sample Size Undermines the Reliability of Neuroscience“</span>. <em>Nature Reviews Neuroscience</em> 14 (5): 365–76. <a href="https://doi.org/10.1038/nrn3475">https://doi.org/10.1038/nrn3475</a>.
