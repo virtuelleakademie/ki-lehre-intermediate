@@ -47,6 +47,14 @@ Analysiert in Paaren dieses Szenario-Paar mit den Konzepten aus Teil 1:
 **Euer Ergebnis:** Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird in A1 umgangen? (2) Wie stellt A2 diesen Mechanismus wieder her?
 :::
 
+::: {.pro-tip collapse="true"}
+#### Mögliche Antwort: A1 vs. A2
+
+**(1)** In A1 wird die **Wissenskompilation** umgangen: Die Studierenden übersetzen ihr Wissen über Syntax und Konzepte nie selbst in lauffähigen Code. Weil der KI-Code auf Anhieb funktioniert, erleben sie auch keine produktive Anstrengung.
+
+**(2)** A2 erzwingt den eigenen Versuch. Beim Schreiben und Scheitern findet die lernrelevante Verarbeitung statt, und die KI erklärt erst danach den Fehler, ohne die Lösung zu liefern. So wird die Diskrepanz zwischen erwartetem und tatsächlichem Verhalten zur Lerngelegenheit.
+:::
+
 ### Leitfragen-Analyse (Teil 3)
 
 ::: {.individual}
@@ -96,6 +104,16 @@ Dieses Szenario-Paar ist anders als Fallstudie A. Analysiert in Paaren:
 - **Schemabildung:** Was soll in diesem Modul *neu gelernt* werden, und was können die Studierenden schon?
 
 **Euer Ergebnis:** Formuliert gemeinsam in 2-3 Sätzen: (1) Warum schadet ein pauschales KI-Verbot in diesem Kontext? (2) Wie differenziert B2 sinnvoll?
+:::
+
+::: {.pro-tip collapse="true"}
+#### Mögliche Antwort: B1 vs. B2
+
+**(1)** Erfahrene Projektleiterinnen haben für den Statusbericht längst automatisierte Schemata. Das Verbot erzeugt dort **extrinsische Last** ohne Lerngewinn: Anstrengung, die nur mühsam ist, aber nichts Neues aufbaut. Das ist der **Expertise Reversal Effect**: Was bei Anfängern Lernen fördert (alles selbst produzieren), bindet bei Erfahrenen nur Kapazität. Die pauschale Regel unterscheidet nicht, wo noch Schemata aufgebaut werden.
+
+**(2)** B2 schützt die Risikoanalyse, bei der vertiefte Schemata entstehen sollen und die Anstrengung tatsächlich lernrelevant ist (**produktive Anstrengung**). Die Routine gibt sie an die KI ab (**offloading**). Die frei werdende Kapazität fliesst in die kritische Prüfung des KI-Outputs, die die Studierenden dank ihrer Erfahrung leisten können.
+
+Hier ist KI-Unterstützung für einen Teil der Aufgabe die richtige Antwort. Entscheidend ist nicht "KI ja oder nein", sondern welche Teile einer Aufgabe noch Lernen sind.
 :::
 
 ### Leitfragen-Analyse (Teil 3)
@@ -149,6 +167,14 @@ Analysiert in Paaren dieses Szenario-Paar mit den Konzepten aus Teil 1:
 **Euer Ergebnis:** Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird in C1 umgangen? (2) Wie stellt C2 diesen Mechanismus wieder her?
 :::
 
+::: {.pro-tip collapse="true"}
+#### Mögliche Antwort: C1 vs. C2
+
+**(1)** C1 umgeht die **lernrelevante Verarbeitung**: Einen fertigen Text zu überarbeiten heisst wiedererkennen und glätten, nicht eigene Argumente entwickeln. Deshalb entstehen keine Argumentationsschemata. Das ist der Trugschluss aus dem **Lernparadox**: "Wenn ich etwas produziere, lerne ich." Die sprachliche Glätte verstärkt die **metakognitive Falle**: Die Studierenden verwechseln die **Verarbeitungsflüssigkeit** mit eigenem Verständnis. Ohne entsprechende Schemata können sie im 3. Semester die argumentative Qualität des KI-Texts zudem kaum beurteilen.
+
+**(2)** C2 verlegt das eigene Denken vor die KI-Nutzung (Skizze, Erstentwurf ohne KI), sodass die produktive Anstrengung bei den Studierenden bleibt. Die mündliche Präsentation macht das eigene Verständnis überprüfbar. Die KI übernimmt nur Sprachkorrektur und Strukturfeedback, also Teile, die nicht das Kernlernziel sind.
+:::
+
 ### Leitfragen-Analyse (Teil 3)
 
 ::: {.individual}
@@ -200,6 +226,14 @@ Analysiert in Paaren dieses Szenario-Paar mit den Konzepten aus Teil 1:
 **Euer Ergebnis:** Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird in D1 umgangen? (2) Wie stellt D2 diesen Mechanismus wieder her?
 :::
 
+::: {.pro-tip collapse="true"}
+#### Mögliche Antwort: D1 vs. D2
+
+**(1)** D1 umgeht die eigene Hypothesenbildung: Die Studierenden wählen aus KI-Vorschlägen aus, statt selbst eine Differenzialdiagnose zu entwickeln. Damit entfällt die **lernrelevante Verarbeitung**, in der Schemata für klinisches Reasoning entstehen, denn das Verknüpfen von Symptomen, Befunden und Diagnosen erledigt die KI. Ohne solche Schemata sehen die Studierenden später nur die **Oberflächenmerkmale** eines Falls, nicht seine **Tiefenstruktur**, und können ihr Wissen nicht auf neue Fälle **transferieren**.
+
+**(2)** D2 verlangt zuerst eine begründete eigene Differenzialdiagnose (**produktive Anstrengung**). Der Vergleich mit der KI zeigt, wo die eigenen Lücken liegen, und die Frage "Was habe ich übersehen? Warum?" macht sie explizit, sodass das Schema korrigiert wird. Das bereitet auf Situationen ohne KI vor und baut die Kriterien auf, mit denen sich KI-Vorschläge später überhaupt beurteilen lassen.
+:::
+
 ### Leitfragen-Analyse (Teil 3)
 
 ::: {.individual}
@@ -226,7 +260,7 @@ Analysiere Szenario D1 (klinischer Kurs im 4. Semester) mit den 5 Leitfragen:
 
 ## Allgemeine Reflexionsfragen
 
-Nach der Analyse, für die Plenumsrunde:
+Nach der Analyse, zum Weiterdenken:
 
 1. Was unterscheidet die effektiven von den ineffektiven Szenarien?
 2. Gibt es ein gemeinsames **Designprinzip**, das alle effektiven Szenarien teilen?

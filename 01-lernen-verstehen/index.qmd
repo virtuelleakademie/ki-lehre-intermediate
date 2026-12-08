@@ -121,9 +121,17 @@ Nutzt die Konzepte aus Teil 1:
 - Cognitive Load Theory (extrinsisch vs. germane)
 - Expertise Reversal Effect
 
-**Euer Ergebnis:** Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird im ineffektiven Szenario umgangen? (2) Wie stellt das effektive Szenario diesen Mechanismus wieder her? Seid bereit, eure Antwort in 30 Sekunden im Plenum vorzustellen.
+**Euer Ergebnis:** Formuliert gemeinsam in 2-3 Sätzen: (1) Welcher kognitive Mechanismus wird im ineffektiven Szenario umgangen? (2) Wie stellt das effektive Szenario diesen Mechanismus wieder her?
+
+**Dann vergleichen:** Klappt unter eurer Fallstudie die *Mögliche Antwort* auf. Wo stimmt ihr überein? Wo habt ihr einen anderen Mechanismus benannt, und ist eure Begründung trotzdem stichhaltig?
 
 > [Fallstudien-Material](../03-praxis/fallstudien/) (nutze den Tab "Kognitive Analyse")
+:::
+
+::: {.facilitator}
+### Ergebnissicherung ohne Plenum
+
+Nach ca. 8 Min an den Vergleich mit der Musterlösung erinnern (1 Min). Dann in 30 Sekunden das gemeinsame Muster über alle Fallstudien benennen: "In A, C und D übernimmt die KI genau den Prozess, der Schemata aufbaut. Die effektiven Szenarien lassen KI erst nach dem eigenen Versuch zu. B zeigt die Kehrseite: Wo die Schemata schon da sind, darf KI die Routine übernehmen."
 :::
 
 ::: {.individual}

@@ -113,8 +113,9 @@ Diese Pausen kosten 1 Minute, erlauben aber die Auffrischung zerfallender Gedäc
 2. Material: [Fallstudien](../../03-praxis/fallstudien/) -- Tab **"Kognitive Analyse (Teil 1)"** verwenden. Die Teilnehmenden finden dort für jede Fallstudie passende Analyse-Fragen mit den Konzepten aus Teil 1. Der zweite Tab ("Leitfragen-Analyse") ist erst für Teil 3 relevant.
 3. Leitfrage vorlesen: "Welches Szenario erzeugt mehr Lernen? Warum? Nutzt die Analyse-Fragen auf der Seite."
 4. Konkretes Ergebnis verlangen: "Formuliert gemeinsam 2-3 Sätze: Welcher kognitive Mechanismus wird im ineffektiven Szenario umgangen, und wie stellt das effektive Szenario ihn wieder her?"
-5. Nach 8 Min: 2 Min Kurzaustausch im Plenum. 2-3 Paare stellen ihre Sätze vor (je 30 Sekunden). Idealerweise verschiedene Fallstudien hören.
-6. Falls die Gruppe Disziplinen enthält, die in den Fallstudien nicht vertreten sind (z.B. Pflege, Technik, Design, Soziale Arbeit): in der Plenumsphase gezielt nach diesen Perspektiven fragen.
+5. Nach ca. 8 Min: "Klappt unter eurer Fallstudie die *Mögliche Antwort* auf und vergleicht. Wo habt ihr einen anderen Mechanismus benannt?" (1 Min). Kein Plenum.
+6. Synthese (30 Sek): "In A, C und D übernimmt die KI genau den Prozess, der Schemata aufbaut. Die effektiven Szenarien lassen KI erst nach dem eigenen Versuch zu. B zeigt die Kehrseite: Wo die Schemata schon da sind, darf KI die Routine übernehmen."
+7. Falls die Gruppe Disziplinen enthält, die in den Fallstudien nicht vertreten sind (z.B. Pflege, Technik, Design, Soziale Arbeit): beim Rundgang während der Paararbeit gezielt nach Parallelen im eigenen Fach fragen.
 
 **Hinweis zur Fallstudien-Auswahl:** Fallstudie B (Projektmanagement) ist anders als die anderen drei, weil erfahrene Berufsleute involviert sind. Der Expertise Reversal Effect wird hier besonders greifbar. Wenn ein Paar schnell fertig ist, kann es B als Kontrast zu seinem ersten Szenario analysieren.
 
