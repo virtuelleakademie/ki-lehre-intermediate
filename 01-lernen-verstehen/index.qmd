@@ -24,9 +24,9 @@ Präsentiere die Slides (Richtwert: 25 Min). Zwei Mikropausen einbauen (je 30 Se
 
 **Zeitcheck nach den Slides:**
 
-- **Vor 09:35 fertig?** Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Vertrautheit ≠ Verständnis (1 Min) + Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)
-- **Um 09:40 fertig?** Arbeitsgedächtnis-Übung (3 Min) + Fallstudien-Analyse (10 Min) + Vertrautheit ≠ Verständnis (1 Min) + Wichtigste Erkenntnis (1 Min)
-- **Nach 09:40 fertig?** Nur Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)
+- **Vor 13:50 fertig?** Alle Aktivitäten: Arbeitsgedächtnis-Übung (3 Min) + Gedächtnis-Aktivierung (1 Min) + Vertrautheit ≠ Verständnis (1 Min) + Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)
+- **Um 13:55 fertig?** Arbeitsgedächtnis-Übung (3 Min) + Fallstudien-Analyse (10 Min) + Vertrautheit ≠ Verständnis (1 Min) + Wichtigste Erkenntnis (1 Min)
+- **Nach 13:55 fertig?** Nur Fallstudien-Analyse (10 Min) + Wichtigste Erkenntnis (1 Min)
 
 Die Fallstudien-Analyse ist die zentrale Transferaktivität und darf nicht gekürzt werden.
 :::
@@ -108,9 +108,11 @@ Die Lücke zwischen deiner Einschätzung und deiner tatsächlichen Erklärfähig
 ::: {.pair}
 ### Fallstudien-Analyse (10 Min)
 
-Analysiert in Paaren ein Szenario-Paar (z.B. A1 und A2, oder B1 und B2), ein effektives und ein ineffektives Beispiel für KI-Integration in der Lehre.
+Bildet 2er oder 3er-Gruppen für die Bearbeitung dieser Aufgabe.
+Entscheidet euch zunächst anhand der Themenübersicht für ein Fallstudien-Thema. 
+Lest euch dann die Fallstudie zu diesem Thema durch. Sie enthält ein Szenario-Paar mit einem effektiven und einem ineffektiven Beispiel für KI-Integration in der Lehre.
 
-**Leitfrage:** *Welches Szenario erzeugt mehr Lernen? Warum?*
+Diskutiert die **Frage**: *Welches Szenario erzeugt mehr Lernen? Warum?*
 
 Nutzt die Konzepte aus Teil 1:
 

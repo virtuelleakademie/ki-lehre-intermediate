@@ -12,8 +12,15 @@ Unter jedem Szenario-Paar findest du zwei Analyse-Perspektiven:
 - **Kognitive Analyse (Teil 1):** Analysiere die Szenarien mit den Konzepten der kognitiven Lernpsychologie (Arbeitsgedächtnis, Schemabildung, Desirable Difficulties, CLT, Expertise Reversal).
 - **Leitfragen-Analyse (Teil 3):** Analysiere die Szenarien systematisch mit den [5 Leitfragen](../../02-ki-und-lernen/5-leitfragen/).
 
+| Fallstudie | Kontext | Problematisch | Effektiv | Schwerpunkt |
+|------------|---------|---------------|----------|-------------|
+| [A: Programmierung](#fallstudie-a) | 2. Semester, Hausaufgabe | A1: KI als Problemlöser | A2: KI als Debugging-Partner | Wissenskompilation, zuerst selbst arbeiten |
+| [B: Projektmanagement](#fallstudie-b) | Berufsbegleitend, 5+ Jahre Erfahrung | B1: KI-Verbot im Berufsalltag | B2: KI als professionelles Werkzeug | Expertise Reversal, Lern- vs. Leistungskontext |
+| [C: Wissenschaftliches Schreiben](#fallstudie-c) | 3. Semester, Seminararbeit | C1: KI-gestütztes Schreiben | C2: Denken vor dem Schreiben | Generierungseffekt, metakognitive Falle |
+| [D: Medizinische Fallanalyse](#fallstudie-d) | 4. Semester, klinischer Kurs | D1: KI als Diagnose-Assistent | D2: Hypothese vor Konsultation | Vorhersagefehler, klinisches Reasoning |
 
-## Fallstudie A: Einführung in die Programmierung
+
+## Fallstudie A: Einführung in die Programmierung {#fallstudie-a}
 
 ### Szenario A1: "KI als Problemlöser"
 
@@ -64,7 +71,7 @@ Analysiere Szenario A1 (Programmieraufgabe als Hausaufgabe im 2. Semester) mit d
 ::::
 
 
-## Fallstudie B: Projektmanagement (Leistungskontext)
+## Fallstudie B: Projektmanagement (Leistungskontext) {#fallstudie-b}
 
 ### Szenario B1: "KI-Verbot im Berufsalltag"
 
@@ -115,7 +122,7 @@ Dieses Szenario ist anders als Fallstudie A. Analysiere es mit den 5 Leitfragen 
 ::::
 
 
-## Fallstudie C: Wissenschaftliches Schreiben
+## Fallstudie C: Wissenschaftliches Schreiben {#fallstudie-c}
 
 ### Szenario C1: "KI-gestütztes Schreiben"
 
@@ -166,7 +173,7 @@ Analysiere Szenario C1 (Seminararbeit im 3. Semester) mit den 5 Leitfragen:
 ::::
 
 
-## Fallstudie D: Medizinische Fallanalyse
+## Fallstudie D: Medizinische Fallanalyse {#fallstudie-d}
 
 ### Szenario D1: "KI als Diagnose-Assistent"
 
