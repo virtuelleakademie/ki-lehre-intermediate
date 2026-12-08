@@ -55,7 +55,7 @@ Minute-für-Minute Anleitung für die Durchführung des Workshops. Diese Seite e
 
 **Seite:** [Wie Menschen lernen](../../01-lernen-verstehen/)
 
-### Slides: Wie Menschen lernen (20--25 Min) — Andrew
+### Slides: Wie Menschen lernen (ca. 25 Min) — Andrew
 
 Präsentiere die Slides im Vollbild. Kernbotschaften:
 
@@ -148,32 +148,35 @@ Ganz oben auf der Seite.
 
 Präsentiere die Slides. Kernbotschaften:
 
-1. **Offloading vs. Outsourcing**: Spektrum, nicht Binär. "Wird das Denken ausgelagert oder nur unterstützt?"
-2. **Evaluationsparadox**: Kompetente Nutzung setzt Kompetenz voraus
+1. **Offloading vs. Outsourcing**: Spektrum, nicht binär. "Wird das Denken ausgelagert oder nur unterstützt?" Verbindung zur Cognitive Load Theory.
+2. **Evaluationsparadox**: Auf der Folie "Finde den Fehler" suchen die Teilnehmenden kurz selbst, dann auflösen. Kompetente Nutzung setzt Kompetenz voraus.
 3. **Lernen ≠ Leisten**: KI-Output ≠ Lernergebnis
-4. **Schein-Kompetenz**: Oberfläche ohne Substanz
-5. **"The Beach, Not the Ant"**: Lernumgebung gestalten statt Studierende kontrollieren
-6. **Bounded Rationality**: Studierende sind rational. Den Strand umgestalten.
-7. **Ungleiche Wirkung**: Expertise Reversal Effect → Schwächere werden überproportional geschädigt
-8. **5 Leitfragen**: Kurzübersicht als Brücke zu Teil 3
+4. **5 Leitfragen** mit den vier Operationen (Abrufen, Generieren, Verknüpfen, Überwachen)
+5. **3 Diagnose-Fragen**: Vorher, während, nachher
 
 ### 3 Diagnose-Fragen (5 Min) — Raphael
 
-1. Tabelle mit den Diagnose-Fragen kurz zeigen (auf der Seite unter den Slides)
+1. Folie "3 Diagnose-Fragen" stehen lassen (die Tabelle steht auch auf der Seite unter den Slides)
 2. Aktivität: "Wähle eine Frage. Wie würdest du sie in deinem Fach einsetzen? Formuliere ein Beispiel."
 3. Mit Nachbar:in austauschen
 
-### Worked Example: Annotierte Bibliografie (ca. 26 Min) — Andrew
+### Vorhersage vor der Analyse (3 Min) — Andrew
+
+"Gleich analysieren wir die Aufgabe 'Annotierte Bibliografie'. Bevor wir starten: Was passiert, wenn ein Studierender diese Aufgabe mithilfe eines LLM löst? Schreibt einen Satz auf." Die eigene Vorhersage aktiviert das interne Modell und macht die spätere Analyse informativer.
+
+### Worked Example: Annotierte Bibliografie (ca. 20 Min) — Andrew
 
 **Das ist das Herzstück von Teil 2. Gemeinsam durcharbeiten, nicht überspringen.**
 
-1. **Vorhersage** (3 Min): "Gleich analysieren wir die Aufgabe 'Annotierte Bibliografie'. Bevor wir starten: Was passiert, wenn ein Studierender diese Aufgabe mithilfe eines LLM löst? Schreibt einen Satz auf." Die eigene Vorhersage aktiviert das interne Modell und macht die spätere Analyse informativer.
-2. Aufgabe vorlesen: "Studierende suchen 5 Quellen..."
-3. Fragen 1-5 Schritt für Schritt durchgehen, bei jeder Frage kurz Reaktionen abfragen
-4. **PAUSE vor dem Redesign** (3 Min): "Bevor ihr das Redesign seht: Wie würdet IHR diese Aufgabe umgestalten?" Teilnehmende notieren ihre Idee.
-5. Redesign-Tabelle zeigen und besprechen
-6. Drei Erkenntnisse herausarbeiten: Produkt ≠ Prozess, Offloading am richtigen Punkt, Versuch-dann-Prüfe
-7. **Rückkehr zur Vorhersage** (3 Min): "Schaut euch eure Vorhersage von vorhin an. Wo lagt ihr richtig, wo habt ihr etwas über- oder unterschätzt?" Meta-Moment: "Die Lücke zwischen Vorhersage und Analyse IST der Lerneffekt. Ohne eigene Vorhersage hättet ihr die Analyse nur passiv gelesen."
+1. **Kommentiert vorlesen** (5 Min): Aufgabe, Lernziele, Fragen 1-5 und Diagnose Schritt für Schritt durchgehen, bei jeder Frage kurz Reaktionen abfragen
+2. **Selbsterklärung** (3 Min): "Bevor ihr das Redesign seht: Wie würdet IHR diese Aufgabe umgestalten?" Teilnehmende notieren ihre Idee.
+3. **Redesign** (3 Min): Redesign-Tabelle zeigen und die Phasen kommentieren
+4. **Was zeigt dieses Beispiel?** (4 Min): Lernziele zuerst, dann Operationen; Offloading am richtigen Punkt; Erst selbst, dann KI
+5. **Reflexion** (5 Min): "Welche Aspekte des Redesigns lösen das Problem 'Auslagern an KI' zuverlässig, welche verlagern es nur?" Bezug zu Geyers Polmodell und Programmatic Assessment (siehe Reflexions-Box auf der Seite).
+
+### Rückkehr zur Vorhersage (3 Min) — Andrew
+
+"Schaut euch eure Vorhersage von vorhin an. Wo lagt ihr richtig, wo habt ihr etwas über- oder unterschätzt?" Meta-Moment: "Die Lücke zwischen Vorhersage und Analyse IST der Lerneffekt. Ohne eigene Vorhersage hättet ihr die Analyse nur passiv gelesen."
 
 ### Gedächtnis-Aktivierung: Kernkonzepte sichern (2 Min) — Raphael
 
@@ -192,12 +195,10 @@ Nach dem Worked Example (inkl. Rückkehr zur Vorhersage):
 
 ## 15:20--15:30: Flexible Zeit (10 Min) {#buffer}
 
-Genuine Pause. Nichts geplant.
+Puffer, falls Teil 2 überzieht. Sonst früher in die Pause gehen. Keinen neuen Inhalt einschieben.
 
-- Durchatmen. Wasser holen.
-- Sicherstellen, dass alle ihre mitgebrachte Aufgabe griffbereit haben
+- Vor der Pause sicherstellen, dass alle ihre mitgebrachte Aufgabe griffbereit haben
 - Wer keine hat: [Fallstudien](../../03-praxis/fallstudien/) als Ersatz verteilen (Tab "Leitfragen-Analyse (Teil 3)" verwenden)
-- Falls du Zeit übrig hast: Das ist gut. Nutze sie nicht.
 
 
 ## 15:30--15:50: Pause (20 Min) {#pause2}
@@ -244,7 +245,7 @@ Genuine Pause. Nichts geplant.
 
 ### Konsolidierung (5 Min, individuell)
 
-- "Schreibe auf: Welche *eine* Änderung setzt ihr als erstes um? Und: Welches Konzept hat eure Haltung zu KI am meisten verändert?"
+- "Schreibe auf: Welche *eine* Änderung an eurer Aufgabe setzt ihr als erstes um? Und: Welches Konzept hat eure Haltung zu KI am meisten verändert?"
 - "Diese Notiz nehmt ihr mit. Sie ist euer Umsetzungsplan."
 
 **Timing-Check:** Du solltest bei ca. 16:30 sein. Falls du früher fertig bist: Muster-Diskussion vertiefen oder direkt zum Closing übergehen. Falls du später dran bist: SHARE auf 3 Min kürzen (1 Beispiel). Die Konsolidierung nicht kürzen, sie ist die Transfersicherung.
@@ -264,7 +265,7 @@ Genuine Pause. Nichts geplant.
 ### Was nehme ich mit? (6 Min, individuell)
 
 - "Welche **Erkenntnis** aus dem Workshop war am wichtigsten?"
-- "Welche **eine Änderung** an einer Aufgabe setzt du als erstes um? Wann konkret?" (Kalendertermin einfordern)
+- "Welche **eine Änderung** in deiner Lehre setzt du als erstes um? Wann konkret?" (Kalendertermin einfordern)
 - "Wann bearbeitest du die *Rückkehr zu den Vorhersagen*?" (Kalendertermin einfordern)
 - "Wie kannst du die **5 Leitfragen** in deiner Lehre einsetzen?"
 
@@ -283,7 +284,7 @@ Nicht im Workshop durchführen. Karten vom Anfang zurückgeben und darauf hinwei
 - "Hat der Austausch mit deinem Partner daran etwas verändert? Falls ja, was genau?" (1 Min)
 - "Welche Momente waren am anstrengendsten? War die Anstrengung eher produktiv (Nachdenken, Verknüpfen) oder unproduktiv (Orientierungslosigkeit, unklare Anleitung)?" (1 Min)
 
-### Reflexion: 3er-Gruppen (5 Min)
+### Reflexion: 3er-Gruppen (6 Min)
 
 - 1 Minute pro Person: produktive und unproduktive Anstrengungsmomente teilen
 - Gemeinsam (3 Min): "Welche Elemente des Scaffolding lassen sich in der Heranführung an die Praxisaufgabe erkennen?"
@@ -320,13 +321,6 @@ Ehrlich: Die erste Umstellung kostet Zeit. Die Analyse mit den 5 Leitfragen daue
 
 
 ## Varianten
-
-### Wenn nur 90 Minuten verfügbar
-
-- Teil 1 auf 25 Min kürzen: Slides straffen, Fallstudien-Analyse auf 5 Min
-- Teil 2 auf 20 Min: Slides + Worked Example (ohne Diagnose-Fragen-Aktivität)
-- Teil 3 auf 25 Min: THINK (8 Min) + PAIR Advocatus Diaboli (10 Min) + kurze Konsolidierung (3 Min), ohne SHARE
-- Abschluss auf 10 Min
 
 ### Wenn die Gruppe sehr KI-erfahren ist
 
