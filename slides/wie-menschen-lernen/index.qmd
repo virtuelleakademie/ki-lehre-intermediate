@@ -295,7 +295,7 @@ We need an example here --> -->
 :::
 :::
 
-::: {...}
+::: {.notes}
 - Richtige Belastung hängt vom Vorwissen der Lernenden ab.
 :::
 
