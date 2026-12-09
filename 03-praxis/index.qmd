@@ -56,7 +56,7 @@ Sicherstellen, dass alle eine Aufgabe haben. Wer keine mitgebracht hat, nutzt di
 **Dann identifiziere:**
 
 - Welche der identifizierten **Operationen** könnte KI übernehmen?
-- Welche **eine Änderung** würde diese Operationen schützen?
+- Welche ***eine* Änderung** würde diese Operationen schützen?
 
 **Notiere:**
 
@@ -95,7 +95,7 @@ Sicherstellen, dass alle eine Aufgabe haben. Wer keine mitgebracht hat, nutzt di
 
 Schreibe auf:
 
-1. **Welche eine Änderung** an meiner Aufgabe setze ich als erstes um? (Nicht "ich denke darüber nach", sondern "bei Aufgabe X baue ich Phase Y ein.")
+1. **Welche *eine* Änderung** an meiner Aufgabe setze ich als erstes um? (Nicht "ich denke darüber nach", sondern "bei Aufgabe X baue ich Phase Y ein.")
 2. **Welches Konzept** aus dem Workshop hat meine Haltung zu KI in der Lehre am meisten verändert?
 
 *Diese Notiz nimmst du mit. Sie ist dein Umsetzungsplan.*
