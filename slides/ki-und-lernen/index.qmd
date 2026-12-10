@@ -187,7 +187,7 @@ T: Exkurs Ende. Zurück zu:
 
 ## Lernen ≠ Leisten {.smaller}
 
-Studierende können mit KI korrekte Ergebnisse *produzieren* (leisten), ohne etwas *gelernt* zu haben [@bjorkMemoryMetamemoryConsiderations1994]. Die Folge: **Schein-Kompetenz**. Texte, die fachlich korrekt aussehen, aber ohne eigene kognitive Arbeit entstanden sind.
+Studierende können mit KI korrekte Ergebnisse *produzieren* (leisten), ohne etwas *gelernt* zu haben. Die Folge: **Schein-Kompetenz**. Texte, die fachlich korrekt aussehen, aber ohne eigene kognitive Arbeit entstanden sind.
 
 :::{.fragment}
 Das sichtbare Problem ist akademische Integrität. 
